@@ -65,6 +65,12 @@
   blurb: "A shadow puzzle: place blocks so two lamps throw the two pictures."
   privacy: https://legal.mytombrown.com/two-lights/privacy/
   soon: true
+- id: bloom
+  name: Bloom
+  icon: /assets/icons/bloom.png
+  blurb: "A garden puzzle: plant colored seeds and grow the picture."
+  privacy: https://legal.mytombrown.com/bloom/privacy/
+  soon: true
 - id: sightline
   name: "Sight Line: Color Pop"
   icon: /assets/icons/sightline.png
