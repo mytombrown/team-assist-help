@@ -53,7 +53,8 @@ related:
 
 - **Siri:** say **"Hey Siri, show Beef Tacos in Family Dinner Plans"** (use your recipe's name). The recipe's page opens.
 - **Not sure of the name?** Say **"Open a recipe in Family Dinner Plans"** and pick one from the list.
-- **Spotlight:** swipe down on the Home Screen, type the recipe's name, tap it.
+- **Spotlight:** swipe down on the Home Screen, type the recipe's name (or a word in it), tap it.
+- **Search from Siri or Spotlight:** search for a recipe in Family Dinner Plans and Meals opens, filtered to what matches.
 - **Have Siri read it to you:** say **"Get the recipe for Beef Tacos in Family Dinner Plans"** or **"What's in Beef Tacos in Family Dinner Plans"**. Siri says the ingredients, then the steps.
 - **Shortcuts app:** **Open Recipe** and **Get Recipe** are there to use in your own shortcuts.
 - **New recipes** show up in Siri and Spotlight a few seconds after you save them.
