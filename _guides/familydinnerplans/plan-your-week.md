@@ -45,4 +45,5 @@ related:
 - **Set times:** **Breakfast time**, **Lunch time**, **Dinner time**.
 - **On the Plan tab, tap Add to Calendar.** It adds the week's meals.
 - **After that,** new meals you plan go on the calendar right away.
+- **Each calendar meal holds the whole recipe:** ingredients, time, then steps. Open the event to cook from it, or read it on a Home View.
 - **The calendar and times are set on each phone,** not shared.
