@@ -3,7 +3,7 @@ title: "How do I plan the week?"
 app: familydinnerplans
 category: how-to
 order: 2
-tags: "plan, week, schedule, calendar, day, suggest, suggestions, AI, Apple Intelligence, add to calendar, next week, remove"
+tags: "plan, week, schedule, widget, tonight, home screen, calendar, day, suggest, suggestions, AI, Apple Intelligence, add to calendar, next week, remove"
 quick: "In the Plan tab, tap a slot on any day and pick a meal. Use the arrows to move between weeks."
 related:
   - add-meals
@@ -47,3 +47,11 @@ related:
 - **After that,** new meals you plan go on the calendar right away.
 - **Each calendar meal holds the whole recipe:** ingredients, time, then steps. Open the event to cook from it, or read it on a Home View.
 - **The calendar and times are set on each phone,** not shared.
+
+## See tonight's dinner on your Home Screen
+
+- **Add the widget:** touch and hold the Home Screen, tap **Edit** > **Add Widget**, find **Family Dinner Plans**, and pick **Tonight's Dinner**.
+- **It shows tonight's meal,** how long it takes, and the start time (your **Dinner time**).
+- **Tap it** to open the recipe.
+- **Nothing planned?** It says **Nothing planned**.
+- **Small size only,** so it also fits a Home View.
