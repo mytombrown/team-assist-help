@@ -15,7 +15,7 @@ related:
 
 ## What it is
 
-- **Pip's Arcade is DotVille,** a little paper town. On iPhone.
+- **Pip's Arcade is DotVille,** a little paper town. On iPhone, and Apple TV for TV Party.
 - **Every house is something to do.** Tap a house to go in.
 - **No ads.**
 - **This app used to be Squishy Sky Patrol.** Your Sky Patrol levels, stars and purchases are still here.
@@ -25,6 +25,8 @@ related:
 - **Sky Patrol:** fly a paper plane and pop grumpy clouds. See [Sky Patrol]({{ '/squishyskypatrol/sky-patrol/' | relative_url }}).
 - **Splat Defense:** build paint towers and splat the Blanks back into color. See [Splat Defense help]({{ '/squishysplatdefense/' | relative_url }}).
 - **Claw Machine:** grab a Dot for your room. See [Claw Machine]({{ '/squishyskypatrol/claw-machine/' | relative_url }}).
+- **Fishing Pond:** fish with Nika. Every catch pays tickets, even the silly ones.
+- **TV Party:** play on your Apple TV. See [TV Party](#tv-party) below.
 - **Prize Counter:** trade tickets for prizes. See [Tickets and prizes]({{ '/squishyskypatrol/tickets-and-prizes/' | relative_url }}).
 - **My Room:** your Dot bedroom. See [My Room]({{ '/squishyskypatrol/my-room/' | relative_url }}).
 - **All games** in a game takes you back to the town. **Home** in My Room does too.
@@ -45,6 +47,14 @@ related:
 - **Each day, one game is picked.** Earn 2 new stars in it.
 - **Done = 3 bonus stars** for Pip's closet.
 
+## TV Party
+
+- **Open Pip's Arcade on your Apple TV.** The TV is the arcade.
+- **Each phone is a controller.** Tap the **TV Party** sign in the town. Phones and TV must be on the same Wi-Fi.
+- **Two games:** Dot Bumpers (steer your Dot, grab tickets, bump Dots off the ring) and Ticket Catch.
+- **Tickets you win** land in your own phone's arcade.
+- **Game controllers** can play too.
+
 ## Saving
 
 - **Each game keeps its own lands, levels and stars,** saved to your own iCloud.
@@ -53,6 +63,7 @@ related:
 
 ## What's new
 
+- **Pip's Arcade 1.1 (build 19).** New Fishing Pond with Nika. New TV Party: play on your Apple TV, phones are the controllers. On a half-open iPhone Duo, the Claw Machine's glass is on the top screen and the buttons on the bottom.
 - **Fits the iPhone Duo (build 18).** Open or closed, DotVille fills the screen and nothing sits under the camera. In Splat Defense on the open screen, your hearts are on the right.
 - **New ticket pay (build 17).** Missions pay 1, 2 or 5 tickets for 1, 2 or 3 stars. An extra Claw win pays 1 ticket. Every prize costs about a quarter of what it did.
 - **The Claw Machine is harder (build 16).** On the Dot Pile, line the claw up dead centre: even then it wins about 1 in 4. Off-centre, the Dot almost always slips. The Learn to Grab lesson is still a sure win.
