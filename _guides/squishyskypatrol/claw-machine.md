@@ -3,7 +3,7 @@ title: "How does the Claw Machine work?"
 app: squishyskypatrol
 category: how-to
 order: 2
-tags: "iphone duo, duo, laptop, tug, hinge, claw machine, claw, grab, dot, dots, win, prize, lesson, bun bun, one a day, daily dot, tomorrow, tickets, slipped, back row, small, medium, large, grow, size, room"
+tags: "claw machine, claw, grab, dot, dots, win, prize, lesson, bun bun, one a day, daily dot, tomorrow, tickets, slipped, back row, small, medium, large, grow, size, room"
 quick: "Hold an arrow to slide the claw, then tap GRAB. The first Dot you win each day goes to your room. Win it again and it grows. More wins that day pay 1 ticket each."
 related:
   - my-room
@@ -36,11 +36,6 @@ related:
 
 - **Win the same Dot again** and it grows: **small, medium, large.**
 - **There are 10 Dots** to collect.
-
-## On an iPhone Duo
-
-- **Half open, like a laptop:** the glass is on the top screen, the big buttons on the bottom.
-- **Tug the screen** a little shut to GRAB.
 
 ## Next
 

@@ -54,7 +54,7 @@ related:
 
 ## What's new
 
-- **New: the Fishing Pond (1.1, build 19).** Fish with Nika. Catch fish… and a toilet. Every catch pays tickets. On an iPhone Duo half open, the screen is the rod. The Claw Machine splits too: glass on top, big buttons below, tug the screen to GRAB.
+- **New: the Fishing Pond (1.1, build 19).** Fish with Nika. Catch fish… and a toilet. Every catch pays tickets. On an iPhone Duo half open, the screen is the rod.
 - **Fits the iPhone Duo (build 18).** Open or closed, DotVille fills the screen and nothing sits under the camera. In Splat Defense on the open screen, your hearts are on the right.
 - **New ticket pay (build 17).** Missions pay 1, 2 or 5 tickets for 1, 2 or 3 stars. An extra Claw win pays 1 ticket. Every prize costs about a quarter of what it did.
 - **The Claw Machine is harder (build 16).** On the Dot Pile, line the claw up dead centre: even then it wins about 1 in 4. Off-centre, the Dot almost always slips. The Learn to Grab lesson is still a sure win.
