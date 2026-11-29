@@ -39,7 +39,7 @@ related:
 
 ## On an iPhone Duo
 
-- **Half open, like a laptop:** the glass is on the top screen, the big buttons on the bottom.
+- **Half open, like a laptop:** the whole claw machine is on the top screen — lights, glass and prize shelves. The big buttons are on the bottom.
 - **Tug the screen** a little shut to GRAB.
 
 ## Next
