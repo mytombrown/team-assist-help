@@ -17,6 +17,7 @@ related:
 - **Missions** are Sky Patrol levels, Splat Defense levels and the Claw Machine lesson.
 - **Beat your best:** you get the difference. 1 star to 3 stars pays 4 more.
 - **Claw Machine:** extra wins after the day's Dot pay 1 each.
+- **Fishing Pond:** every catch pays 1 to 5 (the toilet pays 3).
 - **The town says** "+ tickets!" when you come back with new ones.
 - **Tickets can never be bought.** There is no money in tickets.
 

@@ -3,8 +3,8 @@ title: "How do I get started?"
 app: squishyskypatrol
 category: getting-started
 order: 1
-tags: "start, first time, new, play, pip's arcade, arcade, dotville, town, houses, home screen, sky patrol, splat defense, claw machine, prize counter, my room, stars, pip, closet, outfit, hat, daily challenge, bonus stars, tickets, no ads, icloud"
-quick: "Pip's Arcade is DotVille, a town of games. Tap a house to play: Sky Patrol, Splat Defense or the Claw Machine. Stars dress up Pip. Tickets buy prizes. Everything you get goes in My Room."
+tags: "start, first time, new, play, pip's arcade, arcade, dotville, town, houses, home screen, sky patrol, splat defense, claw machine, fishing pond, fishing, prize counter, my room, stars, pip, closet, outfit, hat, daily challenge, bonus stars, tickets, no ads, icloud"
+quick: "Pip's Arcade is DotVille, a town of games. Tap a house to play: Sky Patrol, Splat Defense, the Claw Machine or the Fishing Pond. Stars dress up Pip. Tickets buy prizes. Everything you get goes in My Room."
 related:
   - sky-patrol
   - claw-machine
@@ -25,6 +25,7 @@ related:
 - **Sky Patrol:** fly a paper plane and pop grumpy clouds. See [Sky Patrol]({{ '/squishyskypatrol/sky-patrol/' | relative_url }}).
 - **Splat Defense:** build paint towers and splat the Blanks back into color. See [Splat Defense help]({{ '/squishysplatdefense/' | relative_url }}).
 - **Claw Machine:** grab a Dot for your room. See [Claw Machine]({{ '/squishyskypatrol/claw-machine/' | relative_url }}).
+- **Fishing Pond:** fish with Nika for tickets. See [Fishing Pond]({{ '/squishyskypatrol/fishing-pond/' | relative_url }}).
 - **Prize Counter:** trade tickets for prizes. See [Tickets and prizes]({{ '/squishyskypatrol/tickets-and-prizes/' | relative_url }}).
 - **My Room:** your Dot bedroom. See [My Room]({{ '/squishyskypatrol/my-room/' | relative_url }}).
 - **All games** in a game takes you back to the town. **Home** in My Room does too.
@@ -53,6 +54,7 @@ related:
 
 ## What's new
 
+- **New: the Fishing Pond (1.1, build 19).** Fish with Nika. Catch fish… and a toilet. Every catch pays tickets. On an iPhone Duo half open, the screen is the rod.
 - **Fits the iPhone Duo (build 18).** Open or closed, DotVille fills the screen and nothing sits under the camera. In Splat Defense on the open screen, your hearts are on the right.
 - **New ticket pay (build 17).** Missions pay 1, 2 or 5 tickets for 1, 2 or 3 stars. An extra Claw win pays 1 ticket. Every prize costs about a quarter of what it did.
 - **The Claw Machine is harder (build 16).** On the Dot Pile, line the claw up dead centre: even then it wins about 1 in 4. Off-centre, the Dot almost always slips. The Learn to Grab lesson is still a sure win.
