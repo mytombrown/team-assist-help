@@ -31,9 +31,21 @@ related:
 - **Special Events → Request a spot.** The trainer approves it.
 - **Request a 1-on-1:** pick a time that suits you. The trainer approves it.
 
+## Add to your calendar
+
+- **Tap the calendar button** on a booking. It goes on your phone's calendar.
+
 ## Cancel
 
 - **My bookings → Cancel booking.** The spot opens for someone else.
+
+## History
+
+- **The History tab** lists your past sessions.
+
+## Have an idea?
+
+- **Request a feature:** type your idea, add a screenshot if you like, tap **Send request**.
 
 ## Can't book?
 

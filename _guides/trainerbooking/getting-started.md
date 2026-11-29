@@ -28,6 +28,8 @@ related:
 - **Group size** caps a group. A filled spot shows **Full**.
 - **Location:** search Maps for the address. Venues you used show under **Recent venues**.
 - **Price** is optional and shown to parents.
+- **A session is one day.** Turn on **Repeats** to pick weekdays, a start date and an end date.
+- **Have an idea?** **Request a feature** sends it to us, with a screenshot if you like.
 
 ## Special events and 1-on-1s
 
