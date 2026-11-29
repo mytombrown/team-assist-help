@@ -26,6 +26,7 @@ related:
 - **Three of a color** in one row or column pop.
 - **Gaps are fine.** Empty squares between them still count.
 - **A tile in the way** blocks it. No pop.
+- **A row and a column that share a tile** pop as one. Every tile counts once, so a cross scores more than two small pops.
 - **Pops in a row** make a chain. A chain scores more.
 
 ## Strays
