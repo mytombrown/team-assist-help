@@ -51,8 +51,14 @@ related:
 
 - **Open Pip's Arcade on your Apple TV.** The TV is the arcade.
 - **Each phone is a controller.** Tap the **TV Party** sign in the town. Phones and TV must be on the same Wi-Fi.
-- **Two games:** Dot Bumpers (steer your Dot, grab tickets, bump Dots off the ring) and Ticket Catch.
-- **Tickets you win** land in your own phone's arcade.
+- **Pick a game.** The host picks on the phone, or use the Siri Remote.
+- **Dot Tag:** one Dot is IT. Steer into a Dot to tag it. Least time as IT wins.
+- **Ticket Catch:** slide left and right, catch the falling tickets.
+- **Dot Bumpers:** steer your Dot, grab tickets, bump Dots off the ring.
+- **Siri Remote:** Play/Pause pauses. Menu opens Resume, Pick another game, End the party.
+- **Left by mistake?** Tap TV Party again. You keep your Dot and your tickets.
+- **Two Apple TVs at home?** Your phone asks which one the first time.
+- **Tickets you win** land in your own phone's arcade, after every game.
 - **Game controllers** can play too.
 
 ## Saving
@@ -63,6 +69,7 @@ related:
 
 ## What's new
 
+- **TV Party, better (build 20).** Pick the game you want. New game: Dot Tag. The Siri Remote pauses and goes back. Leave and come back in without losing your tickets.
 - **Pip's Arcade 1.1 (build 19).** New Fishing Pond with Nika. New TV Party: play on your Apple TV, phones are the controllers. On a half-open iPhone Duo, the Claw Machine's glass is on the top screen and the buttons on the bottom.
 - **Fits the iPhone Duo (build 18).** Open or closed, DotVille fills the screen and nothing sits under the camera. In Splat Defense on the open screen, your hearts are on the right.
 - **New ticket pay (build 17).** Missions pay 1, 2 or 5 tickets for 1, 2 or 3 stars. An extra Claw win pays 1 ticket. Every prize costs about a quarter of what it did.
