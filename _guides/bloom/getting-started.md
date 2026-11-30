@@ -11,6 +11,7 @@ quick: "Put your seeds on the plots. Tap the watering can. Match the picture on 
 
 - **A garden puzzle.** On iPhone and iPad.
 - **Plant the seeds. Grow the picture.**
+- **Five worlds, 20 gardens each:** Classic, Rocks, Weeds, Vines, Water.
 - **Daily garden:** one new garden every day.
 
 ## Start playing
