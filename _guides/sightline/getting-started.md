@@ -3,7 +3,7 @@ title: "How do I play?"
 app: sightline
 category: getting-started
 order: 1
-tags: "play, start, first time, new, how to, rules, pop, line, row, column, stray, strays, ring, tray, tiles, drag, tap, score, best, level, chain, board full, game over, new game, look, looks, clean, glossy, glowing, sound, offline, puzzle"
+tags: "play, start, first time, new, how to, rules, pop, line, row, column, stray, strays, ring, tray, tiles, drag, tap, score, best, level, chain, board full, game over, new game, look, looks, clean, glossy, glowing, sound, offline, puzzle, xl, 8x8, big board, four tiles"
 quick: "Drag a tile from the tray onto the board, or tap it then tap a square. Three of a color in one row or column pop. Every 3 tiles, a stray lands on the ringed square. Board full = game over."
 related:
   - troubleshooting
@@ -14,6 +14,14 @@ related:
 - **A one-screen puzzle.** iPhone.
 - **6 by 6 board.** Three tiles in your tray at a time.
 - **Works with no internet.** No ads.
+
+## Sight Line XL
+
+- **In Endless, pick 6×6 or XL** at the top.
+- **XL is 8 by 8.** Four tiles in your tray. A stray lands every 4 tiles.
+- **XL scores count** toward your Endless best and the Endless leaderboard.
+- **Each board keeps its own game.** Switch and come back; it is still there.
+- **Today's board** is always 6 by 6.
 
 ## Place a tile
 
