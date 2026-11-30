@@ -36,6 +36,7 @@ related:
 - **A tile in the way** blocks it. No pop.
 - **A row and a column that share a tile** pop as one. Every tile counts once, so a cross scores more than two small pops.
 - **Pops in a row** make a chain. A chain scores more.
+- **Clear the board:** pop the last tile on it for **+1,000**. Every time. Stray rings don't count as tiles.
 
 ## Strays
 
