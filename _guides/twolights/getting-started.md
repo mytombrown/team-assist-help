@@ -9,7 +9,7 @@ quick: "Tap a floor square to add a block. Make both wall shadows match the two 
 
 ## What it is
 
-- **A shadow puzzle.** On iPhone.
+- **A shadow puzzle.** On iPhone and iPad.
 - **Two lamps, two walls, two pictures.** Build so both shadows match.
 - **Five worlds, 20 rooms each.** Each world adds one new rule.
 - **Tonight's room:** one new room every day.
