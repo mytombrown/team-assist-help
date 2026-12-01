@@ -44,7 +44,7 @@ related:
 - **Every 3 tiles,** a stray lands.
 - **The ring** shows where the next one lands.
 - **Level up:** more strays. From Level 4, strays match the level: Level 4 = 4, up to Level 10.
-- **XL from Level 4:** a 6th color joins.
+- **XL from Level 4:** a 6th color joins: orange.
 
 ## Game over
 
