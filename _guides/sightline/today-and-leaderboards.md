@@ -3,7 +3,7 @@ title: "Free trial, Today's board, leaderboards and iCloud"
 app: sightline
 category: getting-started
 order: 2
-tags: "trial, free trial, buy, purchase, price, full, unlock, restore, locked, today, daily, daily board, one try, streak, countdown, leaderboard, leaderboards, game center, trophy, rank, best score, icloud, sync, new phone, two phones, endless"
+tags: "trial, free trial, buy, purchase, price, full, unlock, restore, locked, today, daily, daily board, one try, streak, countdown, leaderboard, leaderboards, game center, trophy, rank, best score, icloud, sync, new phone, two phones, endless, achievements, badges, second try"
 quick: "Free for 3 days, then $2.99 once for Endless and all looks. Today is one board a day, the same for everyone, one try. The trophy opens the leaderboards. Your best score, Today results and settings follow your Apple ID."
 related:
   - getting-started
@@ -37,6 +37,11 @@ related:
 - **When a game ends,** you see where you stand and the top 3.
 - **See all in Game Center** opens Apple's full list.
 - **Not signed in to Game Center?** The game plays the same. No leaderboards.
+
+## Achievements
+
+- **27 Game Center achievements.** Streaks first, up to 100 days.
+- **30-day streak:** 2 tries on Today's board.
 
 ## iCloud
 

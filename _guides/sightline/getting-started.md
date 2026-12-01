@@ -35,13 +35,16 @@ related:
 - **Gaps are fine.** Empty squares between them still count.
 - **A tile in the way** blocks it. No pop.
 - **A row and a column that share a tile** pop as one. Every tile counts once, so a cross scores more than two small pops.
+- **Linked tiles pop too.** When a line pops, every same-color tile linked to it by sight pops with it.
 - **Pops in a row** make a chain. A chain scores more.
+- **Clear the board: +1,000.** Every time only stray rings are left.
 
 ## Strays
 
 - **Every 3 tiles,** a stray lands.
 - **The ring** shows where the next one lands.
-- **Level up:** more strays.
+- **Level up:** more strays. From Level 4, strays match the level: Level 4 = 4, up to Level 10.
+- **XL from Level 4:** a 6th color joins.
 
 ## Game over
 
