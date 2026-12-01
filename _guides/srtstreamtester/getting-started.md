@@ -25,13 +25,23 @@ related:
 
 The app opens on a 4-step walk-through.
 
-1. **Who connects to whom?** — tap **Caller**. You connect to an address someone gave you.
-2. **Where** — pick what you want to do, then type the **Host** and **Port**.
+1. **Who connects to whom?**
+   - **Caller** — you connect to an address someone gave you.
+   - **Listener** — the other side connects to you.
+2. **Where** — pick what you want to do, then the **Port** (and the **Host**, for Caller).
 3. **More options** — **Latency**, **Passphrase**, **Stream ID**. All optional.
-4. **Ready** — check the summary, then press **Connect**.
+4. **Ready** — check the summary, then press **Connect** (or **Start Listening**).
 
 - **Back** and **Next** move between steps.
-- **Listener** is greyed out. It says **Coming in a future update**.
+
+## Listener: let the other side connect to you
+
+- **Beta.** Listener is new in 1.2 and marked Beta in the app.
+- **Give the other side** the address the app shows — this device's address and port.
+- **Press Start Listening.** The status says **Listening on** that address.
+- **Caller leaves?** The app listens again on the same port. No need to press Start.
+- **Port taken?** It says **Could not listen on port N**. Pick another port and tell the other side.
+- **Passphrase set?** Only a caller with the same passphrase gets in.
 
 ## Show all settings
 
