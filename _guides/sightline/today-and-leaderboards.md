@@ -34,7 +34,7 @@ related:
 - **Two tabs:** Today and Endless. The top 10 and your own place.
 - **Endless:** your top Endless score, all time.
 - **Today:** today's scores. Starts over every day at 3 AM Central, with the new board.
-- **When a game ends,** you see where you stand and the top 3.
+- **When a game ends,** you see where you stand and the top 3. A new best shows there right away.
 - **See all in Game Center** opens Apple's full list.
 - **Not signed in to Game Center?** The game plays the same. No leaderboards.
 
