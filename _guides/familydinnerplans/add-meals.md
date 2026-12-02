@@ -3,7 +3,7 @@ title: "How do I add a meal or scan a recipe?"
 app: familydinnerplans
 category: how-to
 order: 1
-tags: "add meal, new meal, recipe, scan, photo, camera, ingredients, instructions, edit, delete, remove, import, OCR, Siri, Spotlight, voice, Shortcuts, open recipe, get recipe, read recipe"
+tags: "add meal, new meal, recipe, scan, photo, camera, web page, link, url, html, website, share, send, AirDrop, Messages, ingredients, instructions, edit, delete, remove, import, OCR, Siri, Spotlight, voice, Shortcuts, open recipe, get recipe, read recipe"
 quick: "In the Meals tab, tap Add Meal to type one in, or Scan Recipe to turn a photo of a recipe into a meal you can edit."
 related:
   - plan-your-week
@@ -32,6 +32,22 @@ related:
 - **Wait for "Reading recipe…".**
 - **A New Meal form opens** with the name, ingredients and steps filled in.
 - **Check it, fix anything wrong, tap Save.**
+
+## Add a recipe from a web page
+
+- **In the Meals tab, tap Scan Recipe.**
+- **Paste a Link:** paste the recipe's web address, tap **Add Recipe**.
+- **Web Page File:** pick a page you saved from Safari (.html or .webarchive).
+- **A New Meal form opens** with the name, time, servings, ingredients and steps filled in.
+- **Check it, tap Save.** Nothing saves until you do.
+- **Didn't work?** The app says why. Try the recipe's own page, or scan a photo of it.
+
+## Share a recipe
+
+- **Open the recipe, tap Share** (the box with the arrow).
+- **Pick Messages, Mail, AirDrop** or anything else.
+- **Anyone** gets the recipe as text and a recipe card picture.
+- **Someone with Family Dinner Plans** taps the attached recipe file. It opens in their app, filled in, photo too. They tap **Save**.
 
 ## Photo of a recipe page as a meal photo
 
