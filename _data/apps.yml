@@ -77,6 +77,12 @@
   blurb: "A one-screen puzzle: three of a color in line pop. Don't let the board fill up."
   privacy: https://legal.mytombrown.com/sight-line/privacy/
   soon: true
+- id: knowyourmusic
+  name: Know Your Music
+  icon: /assets/icons/knowyourmusic.png
+  blurb: "Hear a song, guess it. On your iPhone or your Apple TV with phones as controllers."
+  privacy: https://legal.mytombrown.com/know-your-music/privacy/
+  soon: true
 - id: squishyclocktown
   name: Squishy Clock Town
   icon: /assets/icons/squishyclocktown.png
