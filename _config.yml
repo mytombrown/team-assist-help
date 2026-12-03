@@ -103,6 +103,11 @@ kramdown:
   input: GFM
   hard_wrap: false
 
+# FDP-1910: universal links (shared recipes open in the app). Jekyll skips
+# dot-folders unless they are named here.
+include:
+  - .well-known
+
 exclude:
   - README.md
   - DEPLOY.md

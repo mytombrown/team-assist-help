@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["4WLKK96FYJ.com.mytombrown.familymealplanner"],
+        "components": [
+          { "/": "/familydinnerplans/recipe/*", "comment": "FDP-1910: a shared recipe opens in Family Dinner Plans" }
+        ]
+      }
+    ]
+  }
+}
