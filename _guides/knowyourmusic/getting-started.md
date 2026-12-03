@@ -24,11 +24,14 @@ related:
 
 ## Custom search
 
-- **Type a topic.** "Disney", "punk rock from the 80s".
+- **Type a topic.** "Disney animated movies", "punk rock from the 80s".
+- **Films and shows:** songs come only from those films' own soundtracks. "Disney animated" never plays Disney Channel or live action.
+- **iPhones with Apple Intelligence** read your words on the phone. Nothing leaves it.
 - **Song and Artist modes** offer **All** years, not only one decade.
 - **Year mode** stays one decade.
 
 ## Music
 
 - **Clips come from Apple Music.** With a subscription: full songs. Without: 30-second previews.
+- **"Getting the song…"** shows while a clip loads. The clock starts when the music does.
 - **Allow Apple Music** the first time it asks.
