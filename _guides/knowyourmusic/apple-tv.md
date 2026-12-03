@@ -3,8 +3,8 @@ title: "How do I play on Apple TV?"
 app: knowyourmusic
 category: getting-started
 order: 2
-tags: "apple tv, tv, qr, code, scan, join, controller, party, players, phone, lobby, wifi, room code"
-quick: "Open Know Your Music on the Apple TV. Everyone scans the QR code with their iPhone camera. Their phone is their controller."
+tags: "apple tv, tv, remote, siri remote, no phone, qr, code, scan, join, controller, party, players, phone, lobby, wifi, room code, custom search, disney, animated, broadway, all years"
+quick: "Open Know Your Music on the Apple TV. Pick Play with the remote (no phone) or Join with phones (everyone scans the QR code)."
 related:
   - getting-started
   - trial-and-unlock
@@ -13,16 +13,27 @@ related:
 ## Start
 
 - **Open Know Your Music** on the Apple TV.
+- **Pick how to play:** Play with the remote, or Join with phones.
+
+## Play with the remote
+
+- **No phone needed.**
+- **1 to 4 players.** Pass the remote: one turn each.
+- **Answers A to F are big cards.** Swipe to one, click it.
+
+## Join with phones
+
 - **Scan the QR code** with the iPhone camera.
 - **No app yet?** The code opens the App Store.
-- **The phone lands in that TV's lobby.** Start when everyone is in.
+- **Answer on your phone.** Same Wi-Fi as the TV.
 
-## Play
+## Pick the songs
 
-- **The TV plays the clip** and shows the question.
-- **Answer on your phone.**
-- **Same Wi-Fi** for the TV and the phones.
+- **Cards:** Disney, Animated films, Movie themes, Broadway and more.
+- **Or search anything.** Type it, or hold the mic button on the remote and say it.
+- **All years** works for a search in Song and Artist modes.
 
 ## Cost
 
+- **Same 3-day free trial and $0.99 unlock.** Nothing extra.
 - **A phone used as a controller is free.**
