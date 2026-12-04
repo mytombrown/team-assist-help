@@ -14,7 +14,7 @@ related:
 ## Add a meal by hand
 
 - **Open the Meals tab.**
-- **Tap Add Meal** (the **+** button).
+- **Tap +, then New Meal.**
 - **Type the Meal name.** This is the only thing you must fill in.
 - **Pick Main, Side, or Dessert** under the name. Older meals are Mains.
 - **Photo:** **Take Photo** or **Choose Photo**. Optional.
@@ -27,7 +27,7 @@ related:
 
 ## Scan a recipe
 
-- **In the Meals tab, tap Scan Recipe.**
+- **In the Meals tab, tap +, then From a Photo** (or the camera button).
 - **Pick Take Photo or Choose Photo.**
 - **Wait for "Reading recipe…".**
 - **A New Meal form opens** with the name, ingredients and steps filled in.
@@ -35,9 +35,9 @@ related:
 
 ## Add a recipe from a web page
 
-- **In the Meals tab, tap Scan Recipe.**
-- **Paste a Link:** paste the recipe's web address, tap **Add Recipe**.
-- **Web Page File:** pick a page you saved from Safari (.html or .webarchive).
+- **From Safari:** on the recipe page, tap **Share**, then **Family Dinner Plans**. The app opens with the recipe.
+- **From a copied link:** in the Meals tab, tap **+**, then **From a Web Link**, then **Paste**. Or type the address and tap **Add Recipe**.
+- **From a saved page:** tap **+**, then **From a Web Page File** (.html or .webarchive).
 - **A New Meal form opens** with the name, time, servings, ingredients and steps filled in.
 - **Check it, tap Save.** Nothing saves until you do.
 - **Didn't work?** The app says why. Try the recipe's own page, or scan a photo of it.
@@ -46,8 +46,10 @@ related:
 
 - **Open the recipe, tap Share** (the box with the arrow).
 - **Pick Messages, Mail, AirDrop** or anything else.
-- **Anyone** gets the recipe as text and a recipe card picture.
-- **Someone with Family Dinner Plans** taps the attached recipe file. It opens in their app, filled in, photo too. They tap **Save**.
+- **They get a recipe card picture and one link.**
+- **Someone with Family Dinner Plans** taps the link. The recipe opens in their app, filled in. They tap **Save**.
+- **Someone without the app** taps the link and reads the recipe on a web page.
+- **The recipe's photo** shows on the card picture.
 
 ## Photo of a recipe page as a meal photo
 
