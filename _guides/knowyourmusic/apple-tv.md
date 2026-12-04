@@ -20,6 +20,7 @@ related:
 - **No phone needed.**
 - **1 to 4 players.** Pass the remote: one turn each.
 - **Answers A to F are big cards.** Swipe to one, click it.
+- **After you pick:** "Right!" or "Not quite". The right card lights up. The song plays on, then the next round slides in.
 
 ## Join with phones
 

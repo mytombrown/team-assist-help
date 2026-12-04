@@ -26,12 +26,15 @@ related:
 
 - **Type a topic.** "Disney animated movies", "punk rock from the 80s".
 - **Films and shows:** songs come only from those films' own soundtracks. "Disney animated" never plays Disney Channel or live action.
+- **Only sung songs.** No score, instrumental or karaoke tracks.
 - **iPhones with Apple Intelligence** read your words on the phone. Nothing leaves it.
 - **Song and Artist modes** offer **All** years, not only one decade.
 - **Year mode** stays one decade.
 
 ## Music
 
-- **Clips come from Apple Music.** With a subscription: full songs. Without: 30-second previews.
+- **Clips come from Apple Music.** Every clip is the 30-second preview, with or without a subscription.
+- **The song stays secret.** Now Playing and Control Center show only "Know Your Music".
+- **Leave the app and the round pauses.** Come back and it picks up.
 - **"Getting the song…"** shows while a clip loads. The clock starts when the music does.
 - **Allow Apple Music** the first time it asks.
