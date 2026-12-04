@@ -20,7 +20,7 @@ related:
 - **Photo:** **Take Photo** or **Choose Photo**. Optional.
 - **Time & Servings:** set the time in minutes and how many it serves.
 - **Ingredients:** fill in **Qty**, **Unit**, **Ingredient**. Tap **Add Ingredient** for more rows.
-- **Amounts like ½ or 1½:** type **1/2** or **1 1/2**. The app shows them as fractions.
+- **Amounts like ½ or 1½:** type **1/2** or **1 1/2**. The app shows them as fractions. A range like **2-3** saves as **3**.
 - **Units show short:** tablespoon shows as **tbsp**, teaspoon **tsp**, pound **lb**, ounce **oz**. Same on the meal page, the edit form, scans and Groceries.
 - **Recipe & Cooking Instructions:** type the steps. Web links in it can be tapped.
 - **Tap Save.**
@@ -39,6 +39,7 @@ related:
 - **From a copied link:** in the Meals tab, tap **+**, then **From a Web Link**, then **Paste**. Or type the address and tap **Add Recipe**.
 - **From a saved page:** tap **+**, then **From a Web Page File** (.html or .webarchive).
 - **A New Meal form opens** with the name, time, servings, ingredients and steps filled in.
+- **Amounts like "2-2⅓ cups":** Qty shows the bigger amount (**2⅓**), so Groceries buys enough. Change it if you like.
 - **Check it, tap Save.** Nothing saves until you do.
 - **Didn't work?** The app says why. Try the recipe's own page, or scan a photo of it.
 
