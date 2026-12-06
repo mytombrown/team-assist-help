@@ -21,6 +21,8 @@ related:
 - **Right answer:** the choices still showing are your points.
 - **A wrong choice fades out** every few seconds. Answer fast.
 - **Your best** is kept per decade and mode.
+- **After an answer:** the big "+N" is this round. "Total N" is your score so far.
+- **The game ends on WINNER,** with confetti and a sound.
 
 ## Custom search
 

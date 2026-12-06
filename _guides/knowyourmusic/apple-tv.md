@@ -27,6 +27,15 @@ related:
 - **Scan the QR code** with the iPhone camera.
 - **No app yet?** The code opens the App Store.
 - **Answer on your phone.** Same Wi-Fi as the TV.
+- **Type your name** on the phone. It shows on the TV as you type. No need to press Return.
+
+## During the game
+
+- **No screen saver.** The TV stays awake in the lobby and the whole game.
+- **Sounds:** a pop when someone answers, a cue when the next question is coming.
+- **After each answer:** "+N this round" and "Total N" for each player.
+- **First right answer gets +1.** It shows "First! +1". A wrong answer never gets it, even if it was first.
+- **At the end:** WINNER, with confetti and a fanfare. Then the scoreboard.
 
 ## Pick the songs
 
