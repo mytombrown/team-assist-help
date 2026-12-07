@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Recipe — Family Dinner Plans</title>
+<script>
+  // FDP-1962: the app opens recipes here so Safari keeps them (this path is not
+  // a universal link). Forward to the reader; the recipe after "#" comes along
+  // and never reaches a server.
+  location.replace('/familydinnerplans/recipe/' + location.hash);
+</script>
+</head>
+<body>
+<p><a href="/familydinnerplans/recipe/">Open the recipe</a></p>
+</body>
+</html>
