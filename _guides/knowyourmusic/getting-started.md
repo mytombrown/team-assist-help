@@ -40,4 +40,10 @@ related:
 - **The song stays secret.** Now Playing and Control Center show only "Know Your Music".
 - **Leave the app and the round pauses.** Come back and it picks up.
 - **"Getting the song…"** shows while a clip loads. The clock starts when the music does.
+- **No quiet starts.** A clip starts at the song's first real sound.
 - **Allow Apple Music** the first time it asks.
+
+## End a game
+
+- **Tap ✕** (top left) during a game, then End game. Back to the decades.
+- **Keep playing** closes the question.

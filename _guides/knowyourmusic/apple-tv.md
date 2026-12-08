@@ -37,6 +37,17 @@ related:
 - **First right answer gets +1.** It shows "First! +1". A wrong answer never gets it, even if it was first.
 - **At the end:** WINNER, with confetti and a fanfare. Then the scoreboard.
 
+## A phone leaves
+
+- **The TV pauses** and says who left.
+- **They rejoin** (scan again or reopen the app): the round picks up.
+- **Or keep going:** tap "Keep playing without them" on the TV or any phone.
+
+## End a game
+
+- **On the TV:** press Back on the remote, then End game. Everyone goes back to the lobby.
+- **On a phone:** Leave asks first during a game.
+
 ## Pick the songs
 
 - **Cards:** Disney, Animated films, Movie themes, Broadway and more.
