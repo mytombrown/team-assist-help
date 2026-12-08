@@ -52,11 +52,11 @@ related:
 - **Someone without the app** taps the link and reads the recipe on a web page.
 - **The recipe's photo** shows on the card picture.
 
-## Open a recipe in Safari
+## Send a recipe to HomeView
 
-- **Open the recipe, tap the Safari button** (the compass, next to Share).
+- **Open the recipe, tap the HomeView button** (next to Share).
 - **Safari opens the recipe as a web page:** name, ingredients, times, steps.
-- **It stays in Safari.** Use Safari's own Share button to send it on.
+- **Top of the page: "Tap against your HomeView to transfer."** Do that to send it over.
 
 ## Photo of a recipe page as a meal photo
 
