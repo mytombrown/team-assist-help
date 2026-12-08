@@ -23,11 +23,17 @@
   li { margin: 4px 0; }
   .steps p { margin: 0 0 10px; }
   .note { color: #777; font-size: 14px; margin-top: 32px; }
+  .homeview { margin: 16px 0 0; padding: 12px 16px; border-radius: 12px; background: rgba(127,127,127,.12); font-weight: 600; text-align: center; }
   .error { padding: 16px; border-radius: 12px; background: rgba(127,127,127,.12); }
 </style>
 </head>
 <body>
 <header><img src="/assets/icons/familydinnerplans.png" alt="Family Dinner Plans">Family Dinner Plans</header>
+<!-- FDP-1978 (Tom 12/8): only when opened from the app's HomeView button. -->
+<p class="homeview" id="homeview" hidden>Tap against your HomeView to transfer</p>
+<script>
+  if (/[?&]homeview\b/.test(location.search)) document.getElementById('homeview').hidden = false;
+</script>
 <main id="recipe">
   <p class="error" id="status">Opening the recipe…</p>
 </main>

@@ -9,7 +9,9 @@
   // FDP-1962: the app opens recipes here so Safari keeps them (this path is not
   // a universal link). Forward to the reader; the recipe after "#" comes along
   // and never reaches a server.
-  location.replace('/familydinnerplans/recipe/' + location.hash);
+  // FDP-1978 (Tom 12/8): ?homeview marks the app's own tap, so the reader shows
+  // "Tap against your HomeView to transfer" here and not on shared links.
+  location.replace('/familydinnerplans/recipe/?homeview' + location.hash);
 </script>
 </head>
 <body>
