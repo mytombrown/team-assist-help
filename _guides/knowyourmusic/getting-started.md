@@ -23,7 +23,7 @@ related:
 - **Top score:** 100 in Year. 60 in Artist and Song (10 rounds, up to 6 points each).
 - **Your best** is kept per decade and mode.
 - **After an answer:** the big "+N" is this round. "Total N" is your score so far.
-- **The game ends on WINNER,** with confetti and a sound.
+- **The game ends on WINNER,** with fireworks, confetti and a cheer.
 
 ## Custom search
 

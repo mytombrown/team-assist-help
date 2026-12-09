@@ -35,7 +35,7 @@ related:
 - **Sounds:** a pop when someone answers, a cue when the next question is coming.
 - **After each answer:** "+N this round" and "Total N" for each player.
 - **First right answer gets +1.** It shows "First! +1". A wrong answer never gets it, even if it was first.
-- **At the end:** WINNER, with confetti and a fanfare. Then the scoreboard.
+- **At the end:** WINNER, with fireworks, confetti, a cheer and the winner's name big. The scores come up after a few seconds.
 
 ## A phone leaves
 
@@ -45,7 +45,7 @@ related:
 
 ## End a game
 
-- **On the TV:** press Back on the remote, then End game. Everyone goes back to the lobby.
+- **On the TV:** press Back on the remote (or pick End game on screen), then End game. Works any time in a game. Everyone goes back to the lobby.
 - **On a phone:** Leave asks first during a game.
 
 ## Pick the songs
