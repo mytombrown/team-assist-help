@@ -16,6 +16,7 @@ related:
 - **20 levels** on the big 8x8 board. 4 tiles a round.
 - **Walls** (striped squares) block lines. Three of a color only pop with no wall between them.
 - **Pop the goal** before the board fills. The bar shows how close you are.
+- **Gets harder as you go.** Later levels start with more dots, and more dots drop each round.
 - **Stars:** win in fewer trays for more. Up to 3 a level.
 - **Levels always opens where you left off,** with a fresh board.
 - **Replay a level:** tap the **Level** chip and pick it.
@@ -46,6 +47,7 @@ related:
 ## iCloud
 
 - **Your levels, stars and power-ups** follow your Apple ID, like your scores.
+- **Played ahead on another device?** Open Levels and it moves to the level you reached.
 
 ## Next
 
