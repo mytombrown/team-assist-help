@@ -19,6 +19,7 @@ related:
 - **Stars:** win in fewer trays for more. Up to 3 a level.
 - **Levels always opens where you left off,** with a fresh board.
 - **Replay a level:** tap the **Level** chip and pick it.
+- **Change the look** at the bottom of the screen, in Levels too.
 
 ## Power-ups
 
