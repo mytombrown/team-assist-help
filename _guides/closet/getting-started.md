@@ -1,0 +1,43 @@
+---
+title: "How do I get started?"
+app: closet
+category: getting-started
+order: 1
+tags: "start, first time, new, add, photo, camera, photos, outfit, piece, tags, colors, type, notes, search, filter, favorites, pick for me, weather, plan, plan a day, copy outfit, trips, packing, packing list, icloud, ipad, privacy"
+quick: "Tap + to photo an outfit. The phone tags the type and colors. Search, or tap Pick for me."
+---
+
+## What it is
+
+- **Your closet on your phone.** Photo each outfit, find it later.
+- **Outfits and pieces.** Whole outfits are the usual. Settings picks which one Add starts on.
+
+## Add an outfit
+
+- **Tap +.** Take a photo, or choose one from Photos.
+- **The phone tags it:** type (dress, jeans, coat…) and main colors.
+- **Fix or add tags.** Season, where to, favorite, notes.
+- **Tap Save.**
+
+## Find one
+
+- **Search** any color, type or note word.
+- **Tap a chip** to filter. Favorites has its own chip.
+
+## Pick for me
+
+- **Tap Pick for me.** It picks from what fits today's weather.
+- **Tap a chip** to change the weather or where you're going.
+- **Wear this** logs it for today. **Pick another** for a new one.
+
+## Plan and trips
+
+- **Plan:** put an outfit on a day. It shows the forecast and warns you if the outfit doesn't fit it.
+- **Copy outfit:** start a new outfit from one you have.
+- **Trips:** pick the days, plan each day, tick off the packing list.
+
+## Privacy
+
+- **Photos and tags stay on your phone** and in your own iCloud.
+- **Tagging is done on the phone.** Nothing is sent anywhere.
+- **Same iCloud on iPhone and iPad?** Your closet matches on both.

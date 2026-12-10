@@ -129,6 +129,11 @@
   icon: /assets/icons/filesweep.png
   blurb: Find duplicates, or files by type or name, on your Mac. Move or delete them.
   soon: true
+- id: closet
+  name: My Closet
+  icon: /assets/icons/closet.png
+  blurb: Photo each outfit, find it by color or type, and let it pick one for today.
+  soon: true
 - id: overlaystudio
   name: Overlay Studio
   icon: /assets/icons/overlaystudio.png
