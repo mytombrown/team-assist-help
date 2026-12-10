@@ -8,7 +8,7 @@ layout: default
 <div class="hero">
   <h1>{{ gapp.name }} Help</h1>
   {% if gapp.soon %}<p><span class="soon">Coming soon</span> Not on the App Store yet.</p>{% endif %}
-  <p>{{ gapp.blurb }}</p>
+  <p>{{ gapp.blurb }}{% if gapp.about %} <a href="{{ gapp.about }}">What it does</a>{% endif %}</p>
   <p>Open a question for the quick answer. Want something shown as a video? <a href="{{ '/request-a-video/' | relative_url }}">Request one</a>.</p>
 </div>
 
