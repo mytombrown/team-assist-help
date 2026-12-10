@@ -110,6 +110,7 @@
   name: SRT Stream Tester
   icon: /assets/icons/srtstreamtester.png
   blurb: "Test an SRT video link: watch or send a stream and see link health."
+  about: https://mytombrown.com/srt-stream-tester/
   privacy: https://legal.mytombrown.com/srt-stream-tester/privacy/
 - id: recap
   name: Recap
