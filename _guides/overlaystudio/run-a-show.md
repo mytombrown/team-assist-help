@@ -3,6 +3,8 @@ title: "How do I run a show?"
 app: overlaystudio
 category: how-to
 order: 2
+video: /assets/videos/overlaystudio/run-a-show.mp4
+video_caption: "Running a show: preview, take it to air, take it out."
 tags: "play, take, out, on air, preview, program, button, edit words, space, clear all, auto advance, loop, spell check"
 quick: "In Play, click a button to put it in Preview, then press Space to Take it to Program. Double-click a button to change its words."
 related:

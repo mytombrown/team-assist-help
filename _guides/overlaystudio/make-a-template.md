@@ -3,6 +3,8 @@ title: "How do I make a template?"
 app: overlaystudio
 category: how-to
 order: 1
+video: /assets/videos/overlaystudio/make-a-template.mp4
+video_caption: "Making a template: text, a shape, styling and a transition."
 tags: "create, template, text, shape, image, png, alpha, shadow, outline, glow, gradient, transition, in, out, vertical, 9:16, rename, undo"
 quick: "In Create, click + New template, add text, shapes and images, then click anything on the canvas to style it. In and Out sets its transitions."
 related:

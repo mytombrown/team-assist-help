@@ -3,6 +3,8 @@ title: "How do I import a Photoshop file?"
 app: overlaystudio
 category: how-to
 order: 5
+video: /assets/videos/overlaystudio/import-photoshop.mp4
+video_caption: "Importing a Photoshop file as a template."
 tags: "photoshop, psd, psb, layers, import, text layer, mask, group, effects"
 quick: "In Create, click Import Photoshop… and pick a PSD or PSB. Each layer comes in as its own item in a new template, and text layers stay editable."
 related:

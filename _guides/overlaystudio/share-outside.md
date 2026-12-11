@@ -3,6 +3,8 @@ title: "How do I share a feed outside my network?"
 app: overlaystudio
 category: how-to
 order: 4
+video: /assets/videos/overlaystudio/share-outside.mp4
+video_caption: "Turning on an outside link, then turning it off."
 tags: "outside, remote, cloudflare, tunnel, internet, public link, share, key, qr code, firewall"
 quick: "In Play, click Feed links and turn on Share outside my network. Copy the Outside link. It works anywhere, and stops when you turn the switch off."
 related:

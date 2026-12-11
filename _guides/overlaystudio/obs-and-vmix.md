@@ -3,6 +3,8 @@ title: "How do I add it to OBS or vMix?"
 app: overlaystudio
 category: how-to
 order: 3
+video: /assets/videos/overlaystudio/obs-and-vmix.mp4
+video_caption: "Copying the Program link to add in OBS or vMix."
 tags: "obs, vmix, browser source, web browser, link, feed, url, program, 720, 1080, 4k, 1920, 3840, vertical, 9:16, 16:9, format, size, frame rate, network, transparent"
 quick: "In Play, click Feed links and copy the Program link. Add it to OBS as a Browser source or to vMix as a Web Browser input."
 related:

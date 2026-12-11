@@ -20,6 +20,14 @@ layout: default
     {{ page.quick | markdownify }}
   </div>
 
+  {% if page.video %}
+  <figure class="howto-video">
+    <video src="{{ page.video | relative_url }}" autoplay muted loop playsinline controls preload="metadata"
+      aria-label="{{ page.video_caption | default: page.title }}"></video>
+    {% if page.video_caption %}<figcaption>{{ page.video_caption }}</figcaption>{% endif %}
+  </figure>
+  {% endif %}
+
   <div class="detail">
     {{ content }}
   </div>
