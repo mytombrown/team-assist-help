@@ -3,7 +3,7 @@ title: "How do I book a session?"
 app: trainerbooking
 category: getting-started
 order: 2
-tags: "parent, athlete, book, booking, scan, code, add a trainer, schedule, full, cancel, special event, request a spot, 1-on-1, lesson, my bookings, my info, taken off, denied, reason, age, birthday, no age"
+tags: "parent, athlete, book, booking, scan, code, add a trainer, schedule, full, cancel, special event, request a spot, 1-on-1, lesson, my bookings, my info, taken off, denied, reason, age, birthday, no age, today, orange, glow, highlight"
 quick: "Tap Add a trainer and scan their code. Tap Book a Session, pick a time and athlete, then Book it."
 related:
   - getting-started
@@ -25,6 +25,7 @@ related:
 - **Book a Session:** pick a time, pick who's training, tap **Book it**.
 - **Full** means every spot is taken.
 - **Training Schedule** shows the next two weeks.
+- **Today glows orange.** Today's sessions and events stand out.
 
 ## Events and 1-on-1s
 
