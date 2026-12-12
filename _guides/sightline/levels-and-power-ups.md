@@ -4,7 +4,7 @@ app: sightline
 category: getting-started
 order: 3
 tags: "levels, level, walls, wall, goal, stars, star, trays, power-up, power-ups, powerup, shuffle, paint, hammer, blast, store, star store, power pack, mega pack, buy, purchase, streak, free power-up, level list, replay"
-quick: "20 levels on the big board. Walls block lines. Pop the goal before the board fills. Fewer trays = more stars. Stars buy power-ups. Power-ups work in Levels only."
+quick: "50 levels on the big board. Walls block lines. Pop the goal before the board fills. Fewer trays = more stars. Stars buy power-ups. Power-ups work in Levels only."
 related:
   - getting-started
   - today-and-leaderboards
@@ -13,10 +13,11 @@ related:
 ## Levels
 
 - **Tap Levels** at the top. Free for everyone.
-- **20 levels** on the big 8x8 board. 4 tiles a round.
+- **50 levels** on the big 8x8 board. 4 tiles a round.
 - **Walls** (striped squares) block lines. Three of a color only pop with no wall between them.
 - **Pop the goal** before the board fills. The bar shows how close you are.
 - **Gets harder as you go.** Later levels start with more dots, and more dots drop each round.
+- **Levels 21-50 are hard.** You will usually need a power-up to win them.
 - **Stars:** win in fewer trays for more. Up to 3 a level.
 - **Levels always opens where you left off,** with a fresh board.
 - **Replay a level:** tap the **Level** chip and pick it.
@@ -47,6 +48,7 @@ related:
 ## iCloud
 
 - **Your levels, stars and power-ups** follow your Apple ID, like your scores.
+- **iPhone and iPad.** Sight Line runs on both, on the same Apple ID.
 - **Played ahead on another device?** Open Levels and it moves to the level you reached.
 
 ## Next
