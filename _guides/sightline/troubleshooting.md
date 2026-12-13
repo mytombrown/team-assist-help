@@ -40,10 +40,10 @@ related:
 - **iCloud on:** Settings, your name, iCloud.
 - **Give it a minute.** Then open Sight Line again.
 
-## I bought Sight Line Full but it is locked
+## Something says it is locked
 
-- **Open the card:** tap Endless.
-- **Tap Restore purchase.** Same Apple ID as when you bought it.
+- **Nothing is locked from build 16.** Sight Line is free to play.
+- **Update** to the newest build.
 
 ## Contact support
 

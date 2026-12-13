@@ -1,23 +1,22 @@
 ---
-title: "Free trial, Today's board, leaderboards and iCloud"
+title: "Free to play, Today's board, leaderboards and iCloud"
 app: sightline
 category: getting-started
 order: 2
-tags: "trial, free trial, buy, purchase, price, full, unlock, restore, locked, today, daily, daily board, one try, streak, countdown, leaderboard, leaderboards, game center, trophy, rank, best score, icloud, sync, new phone, two phones, endless, achievements, badges, second try"
-quick: "Free for 3 days, then $2.99 once for Endless and all looks. Today is one board a day, the same for everyone, one try. The trophy opens the leaderboards. Your best score, Today results and settings follow your Apple ID."
+tags: "free, free to play, trial, free trial, buy, purchase, price, full, unlock, locked, today, daily, daily board, one try, streak, countdown, leaderboard, leaderboards, game center, trophy, rank, best score, icloud, sync, new phone, two phones, endless, achievements, badges, second try"
+quick: "Free to play: every mode and every look. Today is one board a day, the same for everyone, one try. The trophy opens the leaderboards. Your best score, Today results and settings follow your Apple ID."
 related:
   - getting-started
   - troubleshooting
 ---
 
-## Free trial and Sight Line Full
+## Free to play
 
-- **After the walkthrough:** tap **Start free trial**. 3 days of everything, free.
-- **After 3 days:** Endless and the Glossy and Glowing looks need **Sight Line Full**.
-- **$2.99, once.** No subscription. Yours for good.
-- **Today's board is always free.** Streak and leaderboard too.
+- **Everything is free.** Today, Endless, XL, Levels and all three looks.
+- **No trial, no unlock.** Nothing to buy to play.
+- **Power Pack** ($2.99) is the only purchase: 5 of each power-up, for Levels.
 - **No ads.** Ever.
-- **New phone, same Apple ID?** Tap **Restore purchase** on the card.
+- **Build 15 and older** had a 3-day trial and Sight Line Full. Gone from build 16.
 
 ## Today's board
 
