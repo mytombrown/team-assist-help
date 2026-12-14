@@ -3,7 +3,7 @@ title: "How do I get started as a trainer?"
 app: trainerbooking
 category: getting-started
 order: 1
-tags: "trainer, set up, account, sessions, group, private, schedule, code, qr, my code, special events, camps, clinics, 1-on-1, lessons, requests, bookings, reports, export, csv, venue, location, address, price, alerts, deny, take off, remove athlete, reason, plan, subscribe, free trial, 30 days, monthly, yearly, android, server, update"
+tags: "trainer, set up, account, calendar, add to calendar, sessions, group, private, schedule, code, qr, my code, special events, camps, clinics, 1-on-1, lessons, requests, bookings, reports, export, csv, venue, location, address, price, alerts, deny, take off, remove athlete, reason, plan, subscribe, free trial, 30 days, monthly, yearly, android, server, update"
 quick: "Tap I'm a trainer and set up your account. Add sessions on the Schedule tab. Show parents your code on My Code."
 related:
   - parents
@@ -46,6 +46,13 @@ related:
 
 - **Bookings** lists who is coming to each session.
 - **Reports** shows day, week or month. **Export** makes a spreadsheet file.
+
+## Add to your calendar
+
+- **Tap the calendar button** to put it on your phone's calendar.
+- **Bookings:** on any session or 1-on-1 someone booked.
+- **Requests:** on an event once you approve someone, and on a booked 1-on-1.
+- **Check it and tap Add.** Nothing is added until you do.
 
 ## Your plan
 
