@@ -26,10 +26,11 @@ related:
 ## Power-ups
 
 - **Levels only.** Today's board, Endless and the leaderboards never see them.
-- **Shuffle:** new tiles in your tray.
-- **Paint:** change one tile's color.
-- **Hammer:** knock out one tile or one wall.
-- **Blast:** pop a tile and 2 next to it in line, any colors.
+- **The buttons sit under your tray.** Each icon is drawn from the game's own tiles, and changes with the look.
+- **Shuffle** (two tiles trading places): new tiles in your tray.
+- **Paint** (a drop of color on a tile): change one tile's color.
+- **Hammer** (a cracked wall): knock out one tile or one wall.
+- **Blast** (three tiles in a line, bursting): pop a tile and 2 next to it in line, any colors.
 - **Board full?** Tap **Use a power-up** to make room.
 
 ## The star store
