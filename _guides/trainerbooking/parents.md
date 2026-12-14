@@ -23,6 +23,7 @@ related:
 ## Book
 
 - **Book a Session:** pick a time, pick who's training, tap **Book it**.
+- **Only sessions coming up are listed.** Past ones are in **History**.
 - **Full** means every spot is taken.
 - **Training Schedule** shows the next two weeks.
 - **Today glows orange.** Today's sessions and events stand out.
@@ -47,6 +48,10 @@ related:
 ## Have an idea?
 
 - **Request a feature:** type your idea, add a screenshot if you like, tap **Send request**.
+
+## More than one iPhone or iPad?
+
+- **Same Apple ID, same account.** Open the app on the other device. Your trainers and bookings are there.
 
 ## Can't book?
 

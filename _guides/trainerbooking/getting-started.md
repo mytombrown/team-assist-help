@@ -26,6 +26,7 @@ related:
 - **Schedule tab → Sessions → Add.**
 - **Pick group or private,** ages, days, start times and length.
 - **Group size** caps a group. A filled spot shows **Full**.
+- **Past sessions and events** move under **Past** at the bottom. Tap one to open it.
 - **Location:** search Maps for the address. Venues you used show under **Recent venues**.
 - **Price** is optional and shown to parents.
 - **A session is one day.** Turn on **Repeats** to pick weekdays, a start date and an end date.
@@ -52,6 +53,12 @@ related:
 - **Parents never pay** for the app.
 - **My Code → Your plan** shows your plan.
 - **If your plan ends,** parents still see your page but cannot book. Bookings shows a red banner. Tap **Subscribe**.
+- **TestFlight builds never ask you to pay.**
+
+## More than one iPhone or iPad?
+
+- **Same Apple ID, same account.** Open the app on your other device; it is already set up.
+- **Booking alerts reach every device** on your account.
 
 ## Updating from an earlier build
 
