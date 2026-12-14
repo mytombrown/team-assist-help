@@ -16,7 +16,6 @@ related:
 - **No trial, no unlock.** Nothing to buy to play.
 - **Power Pack** ($2.99) is the only purchase: 5 of each power-up, for Levels.
 - **No ads.** Ever.
-- **Build 15 and older** had a 3-day trial and Sight Line Full. Gone from build 16.
 
 ## Today's board
 
