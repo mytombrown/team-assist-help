@@ -39,7 +39,7 @@ related:
 
 ## Achievements
 
-- **27 Game Center achievements.** Streaks first, up to 100 days.
+- **Future feature.** Game Center achievements come in a later version.
 - **30-day streak:** 2 tries on Today's board.
 
 ## iCloud
