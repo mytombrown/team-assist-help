@@ -11,7 +11,7 @@ related:
 
 ## What it is
 
-- **A one-screen puzzle.** iPhone.
+- **A one-screen puzzle.** iPhone and iPad.
 - **6 by 6 board.** Three tiles in your tray at a time.
 - **Works with no internet.** No ads.
 
