@@ -83,4 +83,6 @@ related:
 - **Have Siri read it to you:** say **"Get the recipe for Beef Tacos in Family Dinner Plans"** or **"What's in Beef Tacos in Family Dinner Plans"**. Siri says the ingredients, then the steps.
 - **Shortcuts app:** **Open Recipe** and **Get Recipe** are there to use in your own shortcuts.
 - **New recipes** show up in Siri and Spotlight a few seconds after you save them.
+- **Save a recipe with Siri** (iOS 27.3 or later): give Siri a recipe web link or a photo of a recipe. It goes straight into Meals.
+- **Settings → Ask Siri → What Siri Can Do** lists what you can say, with examples (iOS 27.3 or later).
 - **Siri didn't do it?** Open **Settings → About → Siri log**. It lists each step Siri took. Tap Share to send it.
