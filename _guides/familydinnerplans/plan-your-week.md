@@ -3,7 +3,7 @@ title: "How do I plan the week?"
 app: familydinnerplans
 category: how-to
 order: 2
-tags: "plan, week, schedule, widget, tonight, home screen, calendar, day, suggest, suggestions, AI, Apple Intelligence, add to calendar, next week, remove"
+tags: "plan, week, schedule, widget, tonight, home screen, calendar, day, suggest, suggestions, AI, Apple Intelligence, add to calendar, next week, remove, siri, ask siri, voice, what's for dinner"
 quick: "In the Plan tab, tap a slot on any day and pick a meal. Use the arrows to move between weeks."
 related:
   - add-meals
@@ -37,6 +37,12 @@ related:
 - **It picks from your own meals** to fill the empty slots, with a reason for each.
 - **Tap Add** on the ones you want. Tap **Done** when finished.
 - **Only on devices with Apple Intelligence.** Otherwise the button does not show.
+
+## Ask Siri
+
+- **Needs iOS 27.3 or later** and Apple Intelligence on.
+- **Ask Siri what's for dinner** today or any day. Breakfast and lunch too.
+- **Ask Siri to add a recipe to a night.** It goes on the family calendar if one is connected.
 
 ## Put the week on your calendar
 

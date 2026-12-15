@@ -3,7 +3,7 @@ title: "How do I make a grocery list?"
 app: familydinnerplans
 category: how-to
 order: 3
-tags: "grocery, groceries, shopping, list, ingredients, store, check off, refresh, build list"
+tags: "grocery, groceries, shopping, list, ingredients, store, check off, refresh, build list, siri, ask siri, voice"
 quick: "Plan meals for the week, then open Groceries and tap Build Grocery List. Tap an item to check it off."
 related:
   - plan-your-week
@@ -22,6 +22,12 @@ related:
 
 - **Tap an item** to check it off. Tap again to uncheck.
 - **The header** shows how many are left, or **All done!**
+
+## Ask Siri
+
+- **Needs iOS 27.3 or later** and Apple Intelligence on.
+- **Ask Siri** to add things to this week's list, or read what's still to buy.
+- **Things Siri adds** say "Added with Siri". Check them off like any other.
 
 ## Change the week or update the list
 
