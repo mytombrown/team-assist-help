@@ -40,6 +40,7 @@ quick: "Tap + to photo an outfit. The phone tags the type and colors. Search, or
 
 - **Needs iOS 27.3 or later** and Apple Intelligence on.
 - **Ask Siri** to find an outfit, put one on a day, copy one, read a trip's packing list, or open a trip.
+- **Gear icon → Ask Siri → What Siri Can Do** lists what you can say, with examples.
 
 ## Privacy
 
