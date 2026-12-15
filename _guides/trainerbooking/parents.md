@@ -42,6 +42,7 @@ related:
 - **Needs iOS 27.3 or later** and Apple Intelligence on.
 - **Ask Siri** to book a session, cancel a booking, tell you your next session or today's sessions, or ask for a 1-on-1.
 - **Siri checks with you** before it cancels anything.
+- **Person icon (top left) → What Siri can do** lists what you can say, with examples.
 
 ## Cancel
 

@@ -59,6 +59,7 @@ related:
 - **Needs iOS 27.3 or later** and Apple Intelligence on.
 - **Ask Siri** for today's schedule or your next session.
 - **Mark attendance:** tell Siri an athlete booked today was there, or missed.
+- **My Code → What Siri can do** lists what you can say, with examples.
 
 ## Your plan
 
