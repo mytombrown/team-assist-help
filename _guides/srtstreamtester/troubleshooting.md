@@ -47,6 +47,10 @@ The app says why under the button and in the **Event Log**.
 - **Camera permission denied** — turn on Camera for SRT Tester in Settings.
 - **Microphone permission denied** — turn on Microphone for SRT Tester in Settings.
 
+## An RTSP camera won't connect
+
+- **Run the RTSP check:** first setup screen → **Check an RTSP feed**. It names the step that fails and the fix. See [check an RTSP feed]({{ '/srtstreamtester/check-an-rtsp-feed/' | relative_url }}).
+
 ## Contact support
 
 - **Email** [{{ site.support_email }}](mailto:{{ site.support_email }}).
