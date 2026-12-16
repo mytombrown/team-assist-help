@@ -3,7 +3,7 @@ title: "How do I add a meal or scan a recipe?"
 app: familydinnerplans
 category: how-to
 order: 1
-tags: "add meal, new meal, recipe, scan, photo, camera, web page, link, url, html, website, share, send, AirDrop, Messages, ingredients, instructions, edit, delete, remove, import, OCR, Siri, Spotlight, voice, Shortcuts, open recipe, get recipe, read recipe"
+tags: "add meal, new meal, recipe, scan, photo, camera, web page, link, url, html, website, share, send, AirDrop, Messages, ingredients, instructions, edit, delete, remove, import, OCR, Siri, Spotlight, voice, Shortcuts, open recipe, get recipe, read recipe, HomeView, show on HomeView"
 quick: "In the Meals tab, tap Add Meal to type one in, or Scan Recipe to turn a photo of a recipe into a meal you can edit."
 related:
   - plan-your-week
@@ -57,6 +57,7 @@ related:
 - **Open the recipe, tap the HomeView button** (next to Share).
 - **Safari opens the recipe as a web page:** name, ingredients, times, steps.
 - **Top of the page: "Tap against your HomeView to transfer."** Do that to send it over.
+- **Or ask Siri** (iOS 27.3 or later): **"Show Beef Tacos on HomeView in Family Dinner Plans"**. The same page opens, no taps in the app. Then tap your phone against HomeView.
 
 ## Photo of a recipe page as a meal photo
 
