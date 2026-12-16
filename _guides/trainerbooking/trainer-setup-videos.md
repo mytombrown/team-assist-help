@@ -3,8 +3,8 @@ title: "How do I set up Trainer Booking as a trainer?"
 app: trainerbooking
 category: getting-started
 order: 2
-tags: "start, setup, first launch, trainer, video, how-to, account, plan, free month, session, group, private, 1-on-1, event, camp, code, bookings, check in, requests, deny, reports, export"
-quick: "Watch the 11 short videos below, in order. Make your account, start your free month, add your sessions, then send parents your code. Each video shows the taps, with the steps written along the bottom."
+tags: "start, setup, first launch, trainer, video, how-to, account, plan, free trial, session, group, private, 1-on-1, event, camp, code, bookings, check in, requests, deny, reports, export"
+quick: "Follow the 11 short steps below, in order. Make your account (your 30-day free trial starts with it), add your sessions, then send parents your code. Each video shows the taps, with the steps written along the bottom."
 related:
   - getting-started
 ---
@@ -13,7 +13,7 @@ related:
 
 <ol class="vsteps-index">
   <li><a href="#step-1">Create your trainer account</a></li>
-  <li><a href="#step-2">Start your free month</a></li>
+  <li><a href="#step-2">Your free trial</a></li>
   <li><a href="#step-3">Add a group session</a></li>
   <li><a href="#step-4">Add private lessons</a></li>
   <li><a href="#step-5">Take 1-on-1 requests</a></li>
@@ -40,15 +40,14 @@ related:
 </section>
 
 <section class="vstep" id="step-2" markdown="1">
-## Step 2 · Start your free month
+## Step 2 · Your free trial
 
-- **Tap My Code**, then **Your plan**. (It also opens right after Step 1.)
-- **Tap Start free** on **Monthly** or **Yearly**.
-- **Tap Done.**
+- **Your free trial starts with your account.** 30 days. No card. Nothing is billed.
+- **Parents can book you** right away.
+- **Your plan** opens right after Step 1. It shows three options: **Free trial**, **Monthly**, **Yearly**.
+- **Tap Done** to stay on the free trial.
 
-<p class="vfeature"><strong>Good to know:</strong> parents are always free. You pay after 30 days. Until you start, parents can see your page but cannot book.</p>
-
-<figure class="howto-video"><video src="{{ '/assets/video/trainerbooking/02-free-month.mp4' | relative_url }}" poster="{{ '/assets/video/trainerbooking/02-free-month.jpg' | relative_url }}" controls playsinline muted preload="none" aria-label="Video: start your free month"></video></figure>
+<p class="vfeature"><strong>Good to know:</strong> parents are always free. With 7 days left, the app tells you. Pick Monthly or Yearly then to keep bookings open; it is billed that day.</p>
 </section>
 
 <section class="vstep" id="step-3" markdown="1">

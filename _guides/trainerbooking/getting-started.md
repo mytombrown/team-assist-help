@@ -63,10 +63,13 @@ related:
 
 ## Your plan
 
-- **The first 30 days are free.** Then $9.99 a month or $99.99 a year.
+- **Three options:** Free trial, Monthly ($9.99) or Yearly ($99.99).
+- **The free trial starts with your account.** 30 days, no card, nothing billed.
+- **7 days before it ends,** the app tells you, and Bookings shows an orange strip.
+- **Monthly or Yearly is billed the day you pick it.** It renews until you cancel.
 - **Parents never pay** for the app.
-- **My Code → Your plan** shows your plan.
-- **If your plan ends,** parents still see your page but cannot book. Bookings shows a red banner. Tap **Subscribe**.
+- **My Code → Your plan** shows your plan and the days left.
+- **If your trial or plan ends,** parents still see your page but cannot book. Bookings shows a red banner. Tap it and pick a plan.
 - **TestFlight builds never ask you to pay.**
 
 ## More than one iPhone or iPad?
