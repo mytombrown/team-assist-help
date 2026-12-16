@@ -15,7 +15,7 @@ quick: "Tap + to photo an outfit. The phone tags the type and colors. Search, or
 ## Add an outfit
 
 - **Tap +.** Take a photo, or choose one from Photos.
-- **The phone tags it:** type (dress, jeans, coat…) and main colors.
+- **The phone tags it:** type (top, skirt, shorts, pants, dress, jacket…) and main colors.
 - **Fix or add tags.** Season, where to, favorite, notes.
 - **Tap Save.**
 
@@ -46,4 +46,5 @@ quick: "Tap + to photo an outfit. The phone tags the type and colors. Search, or
 
 - **Photos and tags stay on your phone** and in your own iCloud.
 - **Tagging is done on the phone.** Nothing is sent anywhere.
+- **Clothing types** come from a small model on the phone, taught with public photos. [Photo credits](/closet/credits/).
 - **Same iCloud on iPhone and iPad?** Your closet matches on both.
