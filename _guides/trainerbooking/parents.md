@@ -23,7 +23,7 @@ related:
 ## Book
 
 - **Book a Session:** pick a time, pick who's training, tap **Book it**.
-- **Only sessions coming up are listed.** Past ones are in **History**.
+- **Only sessions coming up are listed.** Past ones, and past requests, are in **History**.
 - **Full** means every spot is taken.
 - **Training Schedule** shows the next two weeks.
 - **Today glows green.** Today's sessions and events stand out.
@@ -52,6 +52,7 @@ related:
 ## History
 
 - **The History tab** lists your past sessions.
+- **Past 1-on-1 and event requests** move off Home to History, with how each ended.
 
 ## Have an idea?
 
