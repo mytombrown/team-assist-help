@@ -16,6 +16,7 @@ quick: "Tap + to photo an outfit. The phone tags the type and colors. Search, or
 
 - **Tap +.** Take a photo, or choose one from Photos.
 - **The phone tags it:** type (top, skirt, shorts, pants, dress, jacket…) and main colors.
+- **Colors come from the clothes only.** Hair and skin are skipped. In a group photo it reads the person in front.
 - **Fix or add tags.** Season, where to, favorite, notes.
 - **Tap Save.**
 
