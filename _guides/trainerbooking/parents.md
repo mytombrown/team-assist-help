@@ -59,6 +59,7 @@ related:
 ## More than one iPhone or iPad?
 
 - **Same Apple ID, same account.** Open the app on the other device. Your trainers and bookings are there.
+- **Also a trainer?** Your bookings and History show on the other device too.
 
 ## Can't book?
 
