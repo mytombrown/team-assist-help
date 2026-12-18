@@ -3,7 +3,7 @@ title: "How do I book a session?"
 app: trainerbooking
 category: getting-started
 order: 2
-tags: "parent, athlete, siri, ask siri, voice, book, booking, scan, code, add a trainer, schedule, full, cancel, special event, request a spot, 1-on-1, lesson, my bookings, my info, taken off, denied, reason, age, birthday, no age, today, green, glow, highlight, private, taken, history, past requests, declined, no answer"
+tags: "parent, athlete, siri, ask siri, voice, book, booking, scan, code, add a trainer, schedule, full, cancel, special event, request a spot, 1-on-1, lesson, my bookings, my info, taken off, denied, reason, age, birthday, no age, today, green, glow, highlight, private, taken, history, past requests, declined, no answer, month, filter, delete"
 quick: "Tap Add a trainer and scan their code. Tap Book a Session, pick a time and athlete, then Book it."
 related:
   - getting-started
@@ -53,6 +53,9 @@ related:
 
 - **The History tab** lists your past sessions.
 - **Past 1-on-1 and event requests** move off Home to History, with how each ended.
+- **By month, newest first.** Each month shows how many sessions and how many attended. Tap an older month to open it.
+- **Filter** by trainer or athlete when you have more than one.
+- **Delete a row:** swipe left, tap **Delete**, confirm. On iPhone and iPad it leaves History on your other devices too; on Android, that phone only. Your trainer's record does not change.
 
 ## Have an idea?
 
