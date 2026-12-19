@@ -3,7 +3,7 @@ title: "How do I get started?"
 app: closet
 category: getting-started
 order: 1
-tags: "siri, ask siri, voice, start, first time, new, add, photo, camera, photos, outfit, piece, tags, colors, type, notes, search, filter, favorites, pick for me, weather, plan, plan a day, copy outfit, trips, packing, packing list, icloud, ipad, privacy"
+tags: "siri, ask siri, voice, start, first time, new, add, photo, camera, photos, outfit, piece, tags, colors, type, notes, search, filter, favorites, pick for me, weather, plan, plan a day, copy outfit, trips, packing, place, forecast, high, low, weather app, packing list, icloud, ipad, privacy"
 quick: "Tap + to photo an outfit. The phone tags the type and colors. Search, or tap Pick for me."
 ---
 
@@ -36,6 +36,9 @@ quick: "Tap + to photo an outfit. The phone tags the type and colors. Search, or
 - **Plan:** put an outfit on a day. It shows the forecast and warns you if the outfit doesn't fit it.
 - **Copy outfit:** start a new outfit from one you have.
 - **Trips:** pick the days, plan each day, tick off the packing list.
+- **Where you're going:** start typing a place, tap one from the list.
+- **Trip weather:** each day shows the weather icon, High and Low. Tap it to open Apple's Weather app.
+- **Too far out?** The day says when its forecast arrives.
 
 ## Ask Siri
 
@@ -47,5 +50,6 @@ quick: "Tap + to photo an outfit. The phone tags the type and colors. Search, or
 
 - **Photos and tags stay on your phone** and in your own iCloud.
 - **Tagging is done on the phone.** Nothing is sent anywhere.
+- **Weather and place search come from Apple.** Only the place name is asked about.
 - **Clothing types** come from a small model on the phone, taught with public photos. [Photo credits](/closet/credits/).
 - **Same iCloud on iPhone and iPad?** Your closet matches on both.
