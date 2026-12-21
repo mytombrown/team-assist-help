@@ -48,15 +48,13 @@ related:
 ## Looks
 
 - **One game, many looks.** Same missions, weapons and enemies in each.
-- **3034:** real-time 3D. Free.
-- **16-Bit:** pixel art. $1.99, once.
+- **3034:** modern 3D. Glowing ships, real light and depth. Free.
+- **16-Bit:** retro pixel art. Chunky pixels, like a 90s game console. $1.99, once.
+- **Classic:** big flat blocks, like the first home consoles. $1.99, once.
+- **Vector:** glowing line art, like an 80s arcade cabinet. $1.99, once.
 - **Mission 1 is free to try** in any look.
 - **Switch:** tap a look card on the title screen. Slide the row to see all four. Each card shows a picture of that look.
 - **iPad and iPhone Duo:** space fills the whole screen. Thin lines mark the play area. iPad is upright only.
-- **3034:** modern 3D. Glowing ships, real light and depth.
-- **16-Bit:** retro pixel art. Chunky pixels, like a 90s game console.
-- **Classic:** big flat blocks, like the first home consoles.
-- **Vector:** glowing line art, like an 80s arcade cabinet.
 - **Buy:** tap **BUY LOOKS** on the title. Apple handles the payment.
 - **New phone or reinstalled?** Tap **RESTORE** on the Looks screen.
 - **One save, one leaderboard**, whatever look you fly. Scoring is the same in every look. Highest score wins.

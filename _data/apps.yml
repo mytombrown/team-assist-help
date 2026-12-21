@@ -51,9 +51,9 @@
 - id: novapatrol
   name: Nova Patrol
   icon: /assets/icons/novapatrol.png
-  blurb: "A 16-bit space shooter: drag your ship, clear five galaxies, beat ten bosses."
+  blurb: "A 3D space shooter: drag your ship, clear five galaxies, beat ten bosses. Free, no ads. Three retro looks to buy."
   privacy: https://legal.mytombrown.com/nova-patrol/privacy/
-  soon: true
+  appstore: https://apps.apple.com/app/id6834919978
 - id: riftwardens
   name: Rift Wardens
   icon: /assets/icons/riftwardens.png
