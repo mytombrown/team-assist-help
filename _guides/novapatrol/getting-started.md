@@ -48,6 +48,14 @@ related:
 ## Looks
 
 - **One game, many looks.** Same missions, weapons and enemies in each.
+
+<div class="shots">
+<figure><img src="{{ '/assets/novapatrol/02-helios-fight.jpg' | relative_url }}" alt="3034 look: 3D ship over planets" loading="lazy"><figcaption>3034 (free)</figcaption></figure>
+<figure><img src="{{ '/assets/novapatrol/04-16bit-ember.jpg' | relative_url }}" alt="16-Bit look: pixel art" loading="lazy"><figcaption>16-Bit</figcaption></figure>
+<figure><img src="{{ '/assets/novapatrol/05-classic-frost.jpg' | relative_url }}" alt="Classic look: flat blocks" loading="lazy"><figcaption>Classic</figcaption></figure>
+<figure><img src="{{ '/assets/novapatrol/06-vector-forge.jpg' | relative_url }}" alt="Vector look: glowing lines" loading="lazy"><figcaption>Vector</figcaption></figure>
+</div>
+
 - **3034:** modern 3D. Glowing ships, real light and depth. Free.
 - **16-Bit:** retro pixel art. Chunky pixels, like a 90s game console. $1.99, once.
 - **Classic:** big flat blocks, like the first home consoles. $1.99, once.
@@ -60,6 +68,11 @@ related:
 - **One save, one leaderboard**, whatever look you fly. Scoring is the same in every look. Highest score wins.
 
 ## The galaxies
+
+<div class="shots two">
+<figure><img src="{{ '/assets/novapatrol/galaxies.jpg' | relative_url }}" alt="Galaxy map: Helios Run up to Void Core" loading="lazy"><figcaption>The galaxy map</figcaption></figure>
+<figure><img src="{{ '/assets/novapatrol/01-title.jpg' | relative_url }}" alt="Title screen with the look cards" loading="lazy"><figcaption>Pick a look on the title</figcaption></figure>
+</div>
 
 - **Helios Run:** the basics. Drones, darts, fighters, gunships, asteroids, gold carriers.
 - **Ember Nebula:** mines. They burst into shots if you let them get close.
@@ -92,6 +105,9 @@ related:
 ## Bosses
 
 - **Two in every galaxy:** at missions 5 and 10.
+
+<img class="wide-shot" src="{{ '/assets/novapatrol/bosses.jpg' | relative_url }}" alt="The ten bosses" loading="lazy">
+
 - **Helios Run:** The Warden, Void Marshal.
 - **Ember Nebula:** Cinder, Forge Titan.
 - **Frost Veil:** Icebreaker, Glacier Queen.
