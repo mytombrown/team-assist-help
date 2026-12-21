@@ -3,7 +3,7 @@ title: "How do I get started?"
 app: novapatrol
 category: getting-started
 order: 1
-tags: "ranks, friends, crystal, crystals, start, first time, new, play, look, looks, 3034, 16-bit, retro, pixel, classic, vector, blocks, line art, ipad, duo, buy, purchase, restore, 1.99, weapons, missiles, lance beam, arc, orbitals, lives, galaxy, galaxies, mission, missions, map, stars, hull, score, high score, total score, game center, leaderboard, power-up, rapid fire, wing drones, speed up, shield, nova bomb, boss, bosses, helios run, ember nebula, frost veil, hive cluster, void core, mine, seeker, lancer, warper, galaxy pack, packs, deep field, first light, 4.99, cruiser, flak, rail, brood, rift, flare, behind, icloud, sync, new phone, credits, achievements, achievement, unlock, flawless"
+tags: "ranks, friends, crystal, crystals, start, first time, new, play, look, looks, 3034, 16-bit, retro, pixel, classic, vector, blocks, line art, ipad, duo, buy, purchase, restore, 1.99, weapons, missiles, lance beam, arc, orbitals, lives, galaxy, galaxies, mission, missions, map, stars, hull, score, high score, total score, game center, leaderboard, power-up, rapid fire, wing drones, speed up, shield, nova bomb, boss, bosses, helios run, ember nebula, frost veil, hive cluster, void core, mine, seeker, lancer, warper, galaxy pack, packs, deep field, first light, 4.99, cruiser, flak, rail, brood, rift, flare, behind, icloud, sync, new phone, credits, achievements, achievement, unlock, flawless, daily, daily mission, daily board, today, reminder, reminders, notification, notifications, retro looks, retro pack, bundle, pack achievements"
 quick: "Tap Play, pick a galaxy, pick a planet. Drag the ship with one thumb — it fires by itself. 50 missions in 5 galaxies, a boss at missions 5 and 10 of each."
 related:
   - troubleshooting
@@ -13,8 +13,9 @@ related:
 
 - **A 3D space shooter.** On iPhone.
 - **Free. No ads.** The whole game is free in the 3034 look.
-- **Extra looks:** $1.99 each, bought once: 16-Bit, Classic, Vector.
+- **Extra looks:** $1.99 each, bought once: 16-Bit, Classic, Vector. Or all three as the **Retro Looks** pack, $4.99 (version 1.1).
 - **50 missions in 5 galaxies.** 10 bosses.
+- **Daily Mission (version 1.1):** one mission a day, the same for everyone, with its own leaderboard.
 - **Two galaxy packs:** $4.99 each, bought once. 5 more galaxies in each.
 - **Progress follows you.** Scores, stars and credits save to your own iCloud. Another iPhone on the same Apple ID picks up where you left off.
   - **iCloud off** for the app: progress stays on this phone only.
@@ -64,6 +65,7 @@ related:
 - **Switch:** tap a look card on the title screen. Slide the row to see all four. Each card shows a picture of that look.
 - **iPad and iPhone Duo:** space fills the whole screen. Thin lines mark the play area. iPad is upright only.
 - **Buy:** tap **BUY LOOKS** on the title. Apple handles the payment.
+- **Retro Looks pack (version 1.1):** 16-Bit, Classic and Vector together, $4.99, once. Its card sits at the top of the Looks screen. Already own all three? The card hides.
 - **New phone or reinstalled?** Tap **RESTORE** on the Looks screen.
 - **One save, one leaderboard**, whatever look you fly. Scoring is the same in every look. Highest score wins.
 
@@ -92,13 +94,13 @@ related:
 
 ## Galaxy packs
 
-- **After mission 50** the game goes on.
+- **More galaxies after the free 50.**
 - **Deep Field:** galaxies 6 to 10. The far side of the black hole. $4.99, once.
 - **First Light:** galaxies 11 to 15. The road to the white hole. The hardest missions. $4.99, once.
 - **Each pack:** 50 missions, 10 bosses, a new enemy in every galaxy. Works in every look you own.
 - **Buy:** tap **Play** and scroll down to **Galaxy Packs**. Each pack is one card with its five galaxies inside. Tap **BUY**.
 - **Each stands alone.** You do not need one to buy the other.
-- **Opens when** you own it and have cleared mission 50.
+- **Opens the moment you buy it** (version 1.1). Its missions still go in order. (Version 1.0: it opens once you have also cleared mission 50.)
 - **Pack scores stay off the Overall Score leaderboard.** It counts missions 1 to 50.
 - **New phone or reinstalled?** Tap **RESTORE PURCHASES** under the packs.
 
@@ -126,11 +128,30 @@ related:
 - **Yellow crystals add 10 right away.** Grab one and a **+10** pops up on the score. Grab a few fast and they add up (+30). The total at the end is the same.
 - **Total score** = each mission's best, added up.
 
+## Daily Mission (version 1.1)
+
+- **One of the 50 free missions each day.** The same one for everyone.
+- **All 50 come round** before any repeats. Never the same one two days running.
+- **The card on the title screen** shows today's mission, its galaxy, the time left and your best today. Tap it to fly.
+- **The look changes as you fly.** Every 20 seconds it flips to another look — even ones you have not bought. Only in the Daily.
+- **Fly it as often as you like.** Your best counts.
+- **New Daily at midnight UTC** (6 PM Central in winter).
+- **Not reached that mission yet?** You can still fly it. You keep the credits; it does not open later missions early.
+- **Daily board:** tap the trophy on the Daily card, or **DAILY BOARD** after a run.
+
+## Daily reminders (version 1.1)
+
+- **After your first Daily** the game asks once: remind you when a new one starts?
+- **Yes:** a reminder comes each day, naming that day's mission.
+- **Made on your phone.** Nothing is sent anywhere.
+- **Turn off:** tap **DAILY REMINDER: ON** after a Daily (it turns OFF), or Settings > Notifications > Nova Patrol.
+
 ## Ranks
 
 - **Tap RANKS** on the title screen.
-- **Overall Score:** the top 25, then your own row.
-- **Everyone or Friends:** switch at the top.
+- **Overall or Daily (version 1.1):** switch at the top. Daily starts fresh every day.
+- **The top 25, then your own row.**
+- **Everyone or Friends:** switch under it.
 - **Not signed in to Game Center?** The screen says so. Sign in under Settings > Game Center.
 
 ## Achievements
@@ -145,6 +166,9 @@ related:
 - **Every Boss:** beat every boss.
 - **Flawless:** clear a mission without losing a life.
 - **Nova!:** set off a Nova Bomb.
+- **Daily Pilot (version 1.1):** fly a Daily Mission.
+- **Daily Week (version 1.1):** fly the Daily 7 days in a row.
+- **Galaxy pack achievements (version 1.1):** each pack has 4 of its own — Arrival, Flawless, Bosses, Cleared. They show only once you own that pack. Progress you already made in it counts.
 - **Not signed in?** They save on the phone and go up when you sign in.
 
 ## Next
