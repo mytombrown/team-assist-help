@@ -3,7 +3,7 @@ title: "How do I get started as a trainer?"
 app: trainerbooking
 category: getting-started
 order: 1
-tags: "trainer, set up, account, siri, ask siri, voice, attendance, calendar, add to calendar, sessions, group, private, schedule, code, qr, my code, special events, camps, clinics, 1-on-1, lessons, requests, bookings, reports, export, csv, venue, location, address, price, alerts, deny, take off, remove athlete, reason, plan, subscribe, free trial, 30 days, monthly, yearly, android, server, update"
+tags: "trainer, set up, account, siri, ask siri, voice, attendance, calendar, add to calendar, sessions, group, private, schedule, code, qr, my code, special events, camps, clinics, 1-on-1, lessons, requests, bookings, reports, export, csv, venue, location, address, price, alerts, deny, take off, remove athlete, reason, plan, subscribe, free trial, 60 days, monthly, yearly, android, server, update"
 quick: "Tap I'm a trainer and set up your account. Add sessions on the Schedule tab. Show parents your code on My Code."
 related:
   - parents
@@ -64,7 +64,7 @@ related:
 ## Your plan
 
 - **Three options:** Free trial, Monthly ($9.99) or Yearly ($99.99).
-- **The free trial starts with your account.** 30 days, no card, nothing billed.
+- **The free trial starts with your account.** 60 days, no card, nothing billed.
 - **7 days before it ends,** the app tells you, and Bookings shows an orange strip.
 - **Monthly or Yearly is billed the day you pick it.** It renews until you cancel.
 - **Parents never pay** for the app.

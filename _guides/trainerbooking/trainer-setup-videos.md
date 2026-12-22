@@ -4,7 +4,7 @@ app: trainerbooking
 category: getting-started
 order: 2
 tags: "start, setup, first launch, trainer, video, how-to, account, plan, free trial, session, group, private, 1-on-1, event, camp, code, bookings, check in, requests, deny, reports, export"
-quick: "Follow the 11 short steps below, in order. Make your account (your 30-day free trial starts with it), add your sessions, then send parents your code. Each video shows the taps, with the steps written along the bottom."
+quick: "Follow the 11 short steps below, in order. Make your account (your 60-day free trial starts with it), add your sessions, then send parents your code. Each video shows the taps, with the steps written along the bottom."
 related:
   - getting-started
 ---
@@ -42,7 +42,7 @@ related:
 <section class="vstep" id="step-2" markdown="1">
 ## Step 2 · Your free trial
 
-- **Your free trial starts with your account.** 30 days. No card. Nothing is billed.
+- **Your free trial starts with your account.** 60 days. No card. Nothing is billed.
 - **Parents can book you** right away.
 - **Your plan** opens right after Step 1. It shows three options: **Free trial**, **Monthly**, **Yearly**.
 - **Tap Done** to stay on the free trial.
