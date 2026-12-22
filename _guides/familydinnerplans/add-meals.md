@@ -39,6 +39,8 @@ related:
 - **From a copied link:** in the Meals tab, tap **+**, then **From a Web Link**, then **Paste**. Or type the address and tap **Add Recipe**.
 - **From a saved page:** tap **+**, then **From a Web Page File** (.html or .webarchive).
 - **A New Meal form opens** with the name, time, servings, ingredients and steps filled in.
+- **The page's food picture** comes in as the meal photo, when the page has one.
+- **The page's link** is kept at the end of the steps: **Recipe from:** and the address. Tap it on the meal page to open the page.
 - **Amounts like "2-2⅓ cups":** Qty shows the bigger amount (**2⅓**), so Groceries buys enough. Change it if you like.
 - **Check it, tap Save.** Nothing saves until you do.
 - **Didn't work?** The app says why. Try the recipe's own page, or scan a photo of it.
@@ -84,6 +86,6 @@ related:
 - **Have Siri read it to you:** say **"Get the recipe for Beef Tacos in Family Dinner Plans"** or **"What's in Beef Tacos in Family Dinner Plans"**. Siri says the ingredients, then the steps.
 - **Shortcuts app:** **Open Recipe** and **Get Recipe** are there to use in your own shortcuts.
 - **New recipes** show up in Siri and Spotlight a few seconds after you save them.
-- **Save a recipe with Siri** (iOS 27.3 or later): give Siri a recipe web link or a photo of a recipe. It goes straight into Meals.
+- **Save a recipe with Siri** (iOS 27.3 or later): give Siri a recipe web link or a photo of a recipe. It goes straight into Meals. From a web link, the page's link and food picture come too.
 - **Settings → Ask Siri → What Siri Can Do** lists what you can say, with examples (iOS 27.3 or later).
 - **Siri didn't do it?** Open **Settings → About → Siri log**. It lists each step Siri took. Tap Share to send it.
