@@ -3,7 +3,7 @@ title: "How do I get started as a trainer?"
 app: trainerbooking
 category: getting-started
 order: 1
-tags: "trainer, set up, account, siri, ask siri, voice, attendance, calendar, add to calendar, sessions, group, private, schedule, code, qr, my code, special events, camps, clinics, 1-on-1, lessons, requests, bookings, reports, export, csv, venue, location, address, price, alerts, deny, take off, remove athlete, reason, plan, subscribe, free trial, 60 days, monthly, yearly, android, server, update"
+tags: "trainer, set up, account, siri, ask siri, voice, attendance, calendar, add to calendar, sessions, group, private, schedule, code, qr, my code, special events, camps, clinics, 1-on-1, lessons, requests, bookings, reports, export, csv, venue, location, address, price, alerts, deny, take off, remove athlete, reason, plan, subscribe, free trial, 60 days, monthly, yearly, android, server, update, delete account, close account"
 quick: "Tap I'm a trainer and set up your account. Add sessions on the Schedule tab. Show parents your code on My Code."
 related:
   - parents
@@ -70,12 +70,20 @@ related:
 - **Parents never pay** for the app.
 - **My Code → Your plan** shows your plan and the days left.
 - **If your trial or plan ends,** parents still see your page but cannot book. Bookings shows a red banner. Tap it and pick a plan.
-- **TestFlight builds never ask you to pay.**
+- **TestFlight builds never ask you to pay.** You can still look at the plans on **My Code → Your plan**.
 
 ## More than one iPhone or iPad?
 
 - **Same Apple ID, same account.** Open the app on your other device; it is already set up.
 - **Booking alerts reach every device** on your account.
+
+## Delete my account
+
+- **My Code → Delete my account.** The app asks before it deletes.
+- **It deletes** your page, code, sessions, events, reports and the bookings families made with you.
+- **Families with a session ahead** get an alert.
+- **It works right away, on all your devices.** It can't be undone.
+- **Paying for a plan?** Cancel it with Apple too. Deleting your account does not stop the billing.
 
 ## Updating from an earlier build
 
