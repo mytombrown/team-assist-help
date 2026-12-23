@@ -67,6 +67,16 @@ related:
 - **Extract Ingredients & Instructions:** fills the form from the photo.
 - **Use as Meal Photo:** keeps it as the picture only.
 
+## Position a recipe's photo
+
+- **Open the recipe. Tap the arrows** in the corner of the photo.
+- **Drag the picture** until the food sits where you want it. **Pinch** to zoom.
+- **The small picture under it** shows how it looks in your lists.
+- **Tap Done.** The recipe, the Meals list, the week plan and shared cards all show that part.
+- **Reset** centers it again. **Cancel** changes nothing.
+- **Adding a photo?** Tap **Position Photo** under it in the form.
+- **Your picture is not cropped.** You can move it again any time.
+
 ## Edit or delete a meal
 
 - **Edit:** tap the meal, then tap **Edit**.
