@@ -3,7 +3,7 @@ title: "How do I get started as a trainer?"
 app: trainerbooking
 category: getting-started
 order: 1
-tags: "trainer, set up, account, siri, ask siri, voice, attendance, calendar, add to calendar, sessions, group, private, schedule, code, qr, my code, special events, camps, clinics, 1-on-1, lessons, requests, bookings, reports, export, csv, venue, location, address, price, alerts, deny, take off, remove athlete, reason, plan, subscribe, free trial, 60 days, monthly, yearly, android, server, update, delete account, close account"
+tags: "trainer, set up, account, siri, ask siri, voice, attendance, calendar, add to calendar, sessions, group, private, schedule, code, qr, my code, special events, camps, clinics, 1-on-1, lessons, requests, bookings, reports, export, csv, venue, location, address, price, alerts, deny, take off, remove athlete, reason, plan, subscribe, free trial, 60 days, monthly, yearly, android, server, update, delete account, close account, website, web page, embed, link"
 quick: "Tap I'm a trainer and set up your account. Add sessions on the Schedule tab. Show parents your code on My Code."
 related:
   - parents
@@ -76,6 +76,17 @@ related:
 
 - **Same Apple ID, same account.** Open the app on your other device; it is already set up.
 - **Booking alerts reach every device** on your account.
+
+## My schedule on my website
+
+- **My Code → My schedule on my website.** Turn on **Show my schedule on the web**.
+- **Copy the line for my website.** Paste it once where your site takes an embed or HTML.
+- **It keeps itself up to date.** Change a session in the app and your site changes too.
+- **No place to paste it?** Use the link instead: a button on your site, a text or your Instagram bio.
+- **A parent taps a session** and gets a page that opens the app on your schedule, or helps them get the app. On a computer it shows a QR code to scan.
+- **It shows** open sessions, places, ages, prices and spots left.
+- **It never shows** athletes, parents or who booked. A 1-on-1 time that is booked is not listed.
+- **Turn it off any time.** Your site then shows nothing.
 
 ## Delete my account
 
