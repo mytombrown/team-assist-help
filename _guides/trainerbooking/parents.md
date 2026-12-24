@@ -57,9 +57,13 @@ related:
 - **Filter** by trainer or athlete when you have more than one.
 - **Delete a row:** swipe left, tap **Delete**, confirm. On iPhone and iPad it leaves History on your other devices too; on Android, that phone only. Your trainer's record does not change.
 
-## Have an idea?
+## Have an idea, or something went wrong?
 
-- **Request a feature:** type your idea, add a screenshot if you like, tap **Send request**.
+- **Person icon (top left) → Request a feature or report an issue.** It goes to us, not to your trainer.
+- **Report an issue:** say what you tapped, what happened and what you expected.
+- **Add a screenshot or recording** if you can. Check that it shows only what you want us to see.
+- **Recordings** are sent without sound and deleted after 90 days.
+- **Tap Send.**
 
 ## More than one iPhone or iPad?
 

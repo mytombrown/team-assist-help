@@ -30,7 +30,6 @@ related:
 - **Location:** search Maps for the address. Venues you used show under **Recent venues**.
 - **Price** is optional and shown to parents.
 - **A session is one day.** Turn on **Repeats** to pick weekdays, a start date and an end date.
-- **Have an idea?** **Request a feature** sends it to us, with a screenshot if you like.
 
 ## Special events and 1-on-1s
 
@@ -88,6 +87,14 @@ related:
 - **It never shows** athletes, parents or who booked. A 1-on-1 time that is booked is not listed.
 - **Turn it off any time.** Your site then shows nothing.
 - **Using sample data?** You can look at this screen there, but it only turns on for your own trainer page.
+
+## Have an idea, or something went wrong?
+
+- **My Code → Request a feature or report an issue.** It goes to us, not to parents.
+- **Report an issue:** say what you tapped, what happened and what you expected.
+- **Add a screenshot or recording** if you can. Check that it shows only what you want us to see.
+- **Recordings** are sent without sound and deleted after 90 days.
+- **Tap Send.**
 
 ## Delete my account
 
