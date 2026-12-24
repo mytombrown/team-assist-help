@@ -44,6 +44,11 @@ related:
 
 - **Own that rift first.** Then buy the tower with XP.
 
+## The board zoomed in and back out
+
+- **Fixed in 0.1 (3).** Update the app in TestFlight.
+- **Still see it?** Send us a screen recording.
+
 ## The phone gets warm at 4x
 
 - **Tap the speed button** to go back to 2x or 1x.
