@@ -87,6 +87,7 @@ related:
 - **It shows** open sessions, places, ages, prices and spots left.
 - **It never shows** athletes, parents or who booked. A 1-on-1 time that is booked is not listed.
 - **Turn it off any time.** Your site then shows nothing.
+- **Using sample data?** You can look at this screen there, but it only turns on for your own trainer page.
 
 ## Delete my account
 
