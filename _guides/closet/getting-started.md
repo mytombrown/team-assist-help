@@ -3,8 +3,8 @@ title: "How do I get started?"
 app: closet
 category: getting-started
 order: 1
-tags: "siri, ask siri, voice, start, first time, new, add, photo, camera, photos, outfit, piece, tags, colors, type, notes, search, filter, favorites, pick for me, weather, plan, plan a day, copy outfit, trips, packing, place, forecast, high, low, weather app, packing list, icloud, ipad, privacy"
-quick: "Tap + to photo an outfit. The phone tags the type and colors. Search, or tap Pick for me."
+tags: "siri, ask siri, voice, start, first time, new, add, photo, camera, photos, outfit, piece, tags, colors, type, notes, search, filter, favorites, pick for me, weather, plan, plan a day, duplicate, make into pieces, pieces, cut out, new outfit, sort, own order, occasion, zoom, day, night, trips, packing, place, forecast, high, low, weather app, packing list, icloud, ipad, privacy"
+quick: "Tap + to photo an outfit. The phone tags the type and colors. Search, filter, or tap Pick for me."
 ---
 
 ## What it is
@@ -17,13 +17,28 @@ quick: "Tap + to photo an outfit. The phone tags the type and colors. Search, or
 - **Tap +.** Take a photo, or choose one from Photos.
 - **The phone tags it:** type (top, skirt, shorts, pants, dress, jacket…) and main colors.
 - **Colors come from the clothes only.** Hair and skin are skipped. In a group photo it reads the person in front.
-- **Fix or add tags.** Season, where to, favorite, notes.
+- **Fix or add tags.** Occasion, weather, pieces, color, favorite, notes.
+- **Your words are remembered.** Type a new one once, then tap it next time.
 - **Tap Save.**
 
 ## Find one
 
-- **Search** any color, type or note word.
-- **Tap a chip** to filter. Favorites has its own chip.
+- **Search** any color, piece or note word.
+- **Filter** by occasion, weather, pieces and color, several at once.
+- **Sort** by newest, A to Z, or your own order.
+- **Zoom:** open an outfit, tap the photo, then pinch or double-tap.
+
+## Make into pieces
+
+- **Open an outfit, tap Make into pieces.** The phone cuts the photo into its pieces.
+- **For each piece:** keep it, rename it, skip it, or pick one you already have.
+- **Best photo:** one person, arms out from the body, hands empty.
+- **Gaps?** An arm or bag in front of clothes leaves a gap in that piece.
+
+## New outfit from pieces
+
+- **Go to Pieces, tap New outfit from pieces.** Tap the pieces you want.
+- **See them together,** then save it as an outfit.
 
 ## Pick for me
 
@@ -33,8 +48,8 @@ quick: "Tap + to photo an outfit. The phone tags the type and colors. Search, or
 
 ## Plan and trips
 
-- **Plan:** put an outfit on a day. It shows the forecast and warns you if the outfit doesn't fit it.
-- **Copy outfit:** start a new outfit from one you have.
+- **Plan:** put an outfit on a day. A day can hold more than one: Day, Night or your own label. It shows the forecast and warns you if the outfit doesn't fit it.
+- **Duplicate:** in the "..." menu, starts a new outfit from one you have.
 - **Trips:** pick the days, plan each day, tick off the packing list.
 - **Where you're going:** start typing a place, tap one from the list.
 - **Trip weather:** each day shows the weather icon, High and Low. Tap it to open Apple's Weather app.
