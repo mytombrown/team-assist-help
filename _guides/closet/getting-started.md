@@ -33,7 +33,9 @@ quick: "Tap + to photo an outfit. The phone tags the type and colors. Search, fi
 - **Open an outfit, tap Make into pieces.** The phone cuts the photo into its pieces.
 - **For each piece:** keep it, rename it, skip it, or pick one you already have.
 - **Best photo:** one person, arms out from the body, hands empty.
-- **Gaps?** An arm or bag in front of clothes leaves a gap in that piece.
+- **Arm in front?** It stays in the picture, so the piece has no hole in it.
+- **Cut before this build?** Tap Make into pieces again on that outfit for the cleaner cut.
+- **Sandals** get no color. Pick it yourself.
 
 ## New outfit from pieces
 
