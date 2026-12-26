@@ -56,7 +56,7 @@
   appstore: https://apps.apple.com/app/id6834919978
 - id: riftwardens
   name: Rift Wardens
-  icon: /assets/icons/riftwardens.png
+  icon: /assets/icons/riftwardens.png?v=2
   blurb: "3D tower defense: four rifts, 80 levels, plus the top-down Classic game inside. Rift One is free."
   privacy: https://legal.mytombrown.com/rift-wardens/privacy/
   soon: true
