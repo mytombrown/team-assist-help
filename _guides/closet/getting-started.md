@@ -3,7 +3,7 @@ title: "How do I get started?"
 app: closet
 category: getting-started
 order: 1
-tags: "siri, ask siri, voice, start, first time, new, add, photo, camera, photos, outfit, piece, tags, colors, type, notes, search, filter, favorites, pick for me, weather, plan, plan a day, duplicate, make into pieces, pieces, cut out, new outfit, sort, own order, occasion, zoom, day, night, trips, packing, place, forecast, high, low, weather app, packing list, icloud, ipad, privacy"
+tags: "siri, ask siri, voice, start, first time, new, add, photo, camera, photos, outfit, piece, tags, colors, type, notes, search, filter, favorites, pick for me, weather, plan, plan a day, duplicate, pieces, add a piece, hanger, laid flat, new outfit, sort, own order, occasion, zoom, day, night, trips, packing, place, forecast, high, low, weather app, packing list, icloud, ipad, privacy"
 quick: "Tap + to photo an outfit. The phone tags the type and colors. Search, filter, or tap Pick for me."
 ---
 
@@ -28,14 +28,11 @@ quick: "Tap + to photo an outfit. The phone tags the type and colors. Search, fi
 - **Sort** by newest, A to Z, or your own order.
 - **Zoom:** open an outfit, tap the photo, then pinch or double-tap.
 
-## Make into pieces
+## Add a piece
 
-- **Open an outfit, tap Make into pieces.** The phone cuts the photo into its pieces.
-- **For each piece:** keep it, rename it, skip it, or pick one you already have.
-- **Best photo:** one person, arms out from the body, hands empty.
-- **Arm in front?** It stays in the picture, so the piece has no hole in it.
-- **Cut before this build?** Tap Make into pieces again on that outfit for the cleaner cut.
-- **Sandals** get no color. Pick it yourself.
+- **Photo just the clothes.** One thing at a time, laid flat or on a hanger.
+- **Go to Pieces, tap +,** and pick Piece at the top.
+- **The phone cuts it off the background and labels it:** what it is, and its color. Fix either one, then Save.
 
 ## New outfit from pieces
 
