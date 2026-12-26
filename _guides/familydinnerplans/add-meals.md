@@ -3,7 +3,7 @@ title: "How do I add a meal or scan a recipe?"
 app: familydinnerplans
 category: how-to
 order: 1
-tags: "add meal, new meal, recipe, scan, photo, camera, web page, link, url, html, website, share, send, AirDrop, Messages, ingredients, instructions, edit, delete, remove, import, OCR, Siri, Spotlight, voice, Shortcuts, open recipe, get recipe, read recipe, HomeView, show on HomeView"
+tags: "add meal, new meal, recipe, scan, photo, camera, web page, link, url, html, website, share, send, AirDrop, Messages, ingredients, instructions, edit, delete, remove, import, OCR, Siri, Spotlight, voice, Shortcuts, open recipe, get recipe, read recipe, HomeView, show on HomeView, tiles, grid, iPad, iPhone Duo, unfolded, wide screen"
 quick: "In the Meals tab, tap Add Meal to type one in, or Scan Recipe to turn a photo of a recipe into a meal you can edit."
 related:
   - plan-your-week
@@ -80,8 +80,15 @@ related:
 ## Edit or delete a meal
 
 - **Edit:** tap the meal, then tap **Edit**.
-- **Delete:** swipe left on the meal in the list.
+- **Delete:** swipe left on the meal in the list. In tiles, touch and hold the meal, then tap **Delete**.
 - **Deleting a meal** also removes it from any planned days, and their calendar events.
+
+## Tiles on an iPad or an open iPhone Duo
+
+- **Meals, Plan and Groceries show as tiles** when the screen is wide.
+- **Tap a meal tile** to open the recipe.
+- **Touch and hold a meal tile** to delete it.
+- **Close the Duo,** or use a regular iPhone, and you get the lists.
 
 ## Find a meal
 
