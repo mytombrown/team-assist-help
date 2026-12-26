@@ -1,59 +1,65 @@
 ---
-title: "Something isn't working — what do I do?"
+title: "Something isn't working. What do I do?"
 app: riftwardens
 category: help
 order: 1
-tags: "restore, restore purchases, bought, purchase, price, problem, help, not working, no sound, too hard, stuck, lost, base, rift locked, board locked, tower locked, xp, cap, can't upgrade, slow, hot, battery, speed, support, contact"
-quick: "Board too hard? Read Vale's report and build the tower it names. Rift locked? Tap it to buy it ($0.99, or all 4 for $2.99); bought before? Tap RESTORE PURCHASES. Can't upgrade? Raise the tower's level on the TOWERS screen. Still stuck? Email support."
+tags: "restore, bought, purchase, problem, help, not working, no sound, too hard, stuck, lost, locked, xp, cap, can't upgrade, slow, choppy, lag, hot, battery, game center, leaderboard, support, contact, store not available, progress gone"
+quick: "Choppy? Turn Softer picture on. Bought something and it is locked? Tap Restore purchases. Still stuck? Email support."
 related:
-  - getting-started
+  - buying
+  - settings
+  - towers
 ---
+
+## It runs choppy
+
+- **Open the menu** in a level. Turn **Softer picture** on.
+- **Still choppy?** Turn **Effects** off.
+- **Close other apps** and let a hot phone cool down.
+
+## I bought it and it is still locked
+
+- **Tap Restore purchases** on the buy screen.
+- **Use the same Apple Account** you bought it with.
+- **3D rifts and Classic rifts are apart.** Check that you are in the right game.
+
+## "The store is not available right now"
+
+- **Check your internet**, then open the buy screen again.
+- **Screen Time** can block purchases. Look in **Settings**, then **Screen Time**.
+
+## A level is too hard
+
+- **Put towers on bends** and on high ground.
+- **Armored ones getting through?** Add Mortars. Pulse loses half its damage on armor.
+- **Flyers getting through?** Put two Pulse towers by the base.
+- **Losing towers?** Add Repair, and take it to level 2.
+- **Rift Four?** Keep them cold. Cold plants cannot attack or heal.
+- **More tips:** [Which tower should I build]({{ '/riftwardens/towers/' | relative_url }}).
+
+## A level is locked
+
+- **Beat the level before it** in the same rift.
 
 ## No sound
 
 - **Check the silent switch** and the volume.
+- **In a level:** open the menu and check **Sound**.
 
-## A board is too hard
+## My stars are gone
 
-- **Read Vale's report.** It names the tower that beats the new enemy.
-- **Build near bends.** Enemies stay in range longer.
-- **Kill Bloaters early**, far from your base. They burst into Crawlers.
-- **Spend your XP** on the **TOWERS** screen. Higher levels open more upgrades.
-- **Replay an earlier board** for more XP.
+- **Stars and scores live on the device.** Deleting the app deletes them.
+- **What you bought** comes back with **Restore purchases**.
 
-## A rift is locked
+## Classic: "Lvl cap" on an upgrade
 
-- **Grave, Fang, Iron and Hive are bought.** $0.99 each, or all 4 for $2.99.
-- **Tap the rift** to see its buy card.
+- **Tap TOWERS** on the Classic screen, then **MAX TO LEVEL**.
 
-## I bought a rift and it's locked
+## The world leaderboard is missing
 
-- **Tap a locked rift**, then **RESTORE PURCHASES**.
-- **Same Apple ID** you bought it with.
-
-## Endless is locked
-
-- **Pass Dust Plains** first.
-
-## An upgrade says "Lvl cap"
-
-- **The tower's level** stops that path.
-- **Raise it:** **TOWERS** on the title screen, then **MAX TO LEVEL**.
-
-## A tower says "OPENS WITH" a rift
-
-- **Own that rift first.** Then buy the tower with XP.
-
-## The board zoomed in and back out
-
-- **Fixed in 0.1 (3).** Update the app in TestFlight.
-- **Still see it?** Send us a screen recording.
-
-## The phone gets warm at 4x
-
-- **Tap the speed button** to go back to 2x or 1x.
+- **Sign in to Game Center** in iPhone **Settings**, then open the Daily again.
 
 ## Contact support
 
 - **Email** [{{ site.support_email }}](mailto:{{ site.support_email }}).
-- **Say** your phone, the rift and board, and what you tapped.
+- **Say** your phone or iPad, the rift and level, and what you tapped.

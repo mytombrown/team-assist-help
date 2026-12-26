@@ -57,7 +57,7 @@
 - id: riftwardens
   name: Rift Wardens
   icon: /assets/icons/riftwardens.png
-  blurb: "Tower defense: five rifts, eight towers, zombies, aliens and giant bugs."
+  blurb: "3D tower defense: four rifts, 80 levels, plus the top-down Classic game inside. Rift One is free."
   privacy: https://legal.mytombrown.com/rift-wardens/privacy/
   soon: true
 - id: twolights
