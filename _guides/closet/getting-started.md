@@ -3,7 +3,7 @@ title: "How do I get started?"
 app: closet
 category: getting-started
 order: 1
-tags: "siri, ask siri, voice, start, first time, new, add, photo, camera, photos, outfit, piece, tags, colors, type, notes, search, filter, favorites, pick for me, weather, plan, plan a day, duplicate, pieces, add a piece, hanger, laid flat, new outfit, sort, own order, occasion, zoom, day, night, trips, packing, place, forecast, high, low, weather app, packing list, icloud, ipad, privacy"
+tags: "siri, ask siri, voice, start, first time, new, add, photo, camera, photos, outfit, piece, tags, colors, type, notes, search, filter, favorites, pick for me, weather, plan, plan a day, duplicate, pieces, add a piece, purse, bag, cut out, background, draw around, hanger, laid flat, new outfit, sort, own order, occasion, zoom, day, night, trips, packing, place, forecast, high, low, weather app, packing list, icloud, ipad, privacy"
 quick: "Tap + to photo an outfit. The phone tags the type and colors. Search, filter, or tap Pick for me."
 ---
 
@@ -33,6 +33,8 @@ quick: "Tap + to photo an outfit. The phone tags the type and colors. Search, fi
 - **Photo just the clothes.** One thing at a time, laid flat or on a hanger.
 - **Go to Pieces, tap +,** and pick Piece at the top.
 - **The phone cuts it off the background and labels it:** what it is, and its color. Fix either one, then Save.
+- **Not cut out, or cut wrong?** Tap **Draw around it** (or **Fix the cut-out**) and circle it with your finger, handles too. Any shape works: purses, shoes, hats.
+- **Already in your closet?** Open the piece. The same button is under its picture.
 
 ## New outfit from pieces
 
