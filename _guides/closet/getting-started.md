@@ -3,7 +3,7 @@ title: "How do I get started?"
 app: closet
 category: getting-started
 order: 1
-tags: "siri, ask siri, voice, start, first time, new, add, photo, camera, photos, outfit, piece, tags, colors, type, notes, search, filter, favorites, pick for me, weather, plan, plan a day, duplicate, pieces, add a piece, purse, bag, cut out, background, draw around, hanger, laid flat, new outfit, sort, own order, occasion, zoom, day, night, trips, packing, place, forecast, high, low, weather app, packing list, icloud, ipad, privacy"
+tags: "siri, ask siri, voice, start, first time, new, add, photo, camera, photos, outfit, piece, tags, colors, type, notes, search, filter, favorites, pick for me, weather, plan, plan a day, duplicate, pieces, add a piece, purse, bag, cut out, background, draw around, hanger, laid flat, new outfit, sort, own order, occasion, zoom, day, night, trips, packing, place, forecast, high, low, weather app, packing list, icloud, ipad, privacy, how many, count, total, number of outfits"
 quick: "Tap + to photo an outfit. The phone tags the type and colors. Search, filter, or tap Pick for me."
 ---
 
@@ -26,6 +26,7 @@ quick: "Tap + to photo an outfit. The phone tags the type and colors. Search, fi
 - **Search** any color, piece or note word.
 - **Filter** by occasion, weather, pieces and color, several at once.
 - **Sort** by newest, A to Z, or your own order.
+- **How many:** the line above the pictures shows your total. Search or filter and it says how many you're looking at, like "2 of 6 outfits".
 - **Zoom:** open an outfit, tap the photo, then pinch or double-tap.
 
 ## Add a piece
