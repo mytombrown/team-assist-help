@@ -3,7 +3,7 @@ title: "How do I book a session?"
 app: trainerbooking
 category: getting-started
 order: 2
-tags: "parent, athlete, siri, ask siri, voice, book, booking, scan, code, add a trainer, schedule, full, cancel, special event, request a spot, 1-on-1, lesson, my bookings, my info, taken off, denied, reason, age, birthday, no age, today, green, glow, highlight, private, taken, history, past requests, declined, no answer, month, filter, delete"
+tags: "parent, athlete, siri, ask siri, voice, book, booking, scan, code, add a trainer, schedule, full, cancel, special event, request a spot, 1-on-1, lesson, my bookings, my info, taken off, denied, reason, age, birthday, no age, today, green, glow, highlight, private, taken, history, past requests, declined, no answer, month, filter, delete, android, beta, tester, google play"
 quick: "Tap Add a trainer and scan their code. Tap Book a Session, pick a time and athlete, then Book it."
 related:
   - getting-started
@@ -14,6 +14,13 @@ related:
 - **Tap Add a trainer.**
 - **Point your camera at the trainer's code,** or type it.
 - **Tap See schedule.**
+
+## On an Android phone
+
+- **The Android app is in beta.** To book without it, contact your trainer directly.
+- **Join the tester group:** [groups.google.com/g/trainerbook-testers](https://groups.google.com/g/trainerbook-testers).
+- **Then get the app:** [play.google.com/apps/testing/com.mytombrown.trainerbook](https://play.google.com/apps/testing/com.mytombrown.trainerbook).
+- **Use the same Google account for both.**
 
 ## Your info
 
@@ -55,7 +62,7 @@ related:
 - **Past 1-on-1 and event requests** move off Home to History, with how each ended.
 - **By month, newest first.** Each month shows how many sessions and how many attended. Tap an older month to open it.
 - **Filter** by trainer or athlete when you have more than one.
-- **Delete a row:** swipe left, tap **Delete**, confirm. On iPhone and iPad it leaves History on your other devices too; on Android, that phone only. Your trainer's record does not change.
+- **Delete a row:** swipe left, tap **Delete**, confirm. On Android, tap the trash can. On iPhone and iPad it leaves History on your other devices too; on Android, that phone only. Your trainer's record does not change.
 
 ## Have an idea, or something went wrong?
 
