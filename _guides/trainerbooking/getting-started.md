@@ -78,6 +78,7 @@ related:
 
 ## My schedule on my website
 
+- **Watch it:** [the website video]({{ "/trainerbooking/trainer-setup-videos/#step-12" | relative_url }}) shows both ways.
 - **My Code → My schedule on my website.** Turn on **Show my schedule on the web**.
 - **Copy the line for my website.** Paste it once where your site takes an embed or HTML.
 - **It keeps itself up to date.** Change a session in the app and your site changes too.

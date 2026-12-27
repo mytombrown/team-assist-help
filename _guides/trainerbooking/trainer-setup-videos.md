@@ -3,8 +3,8 @@ title: "How do I set up Trainer Booking as a trainer?"
 app: trainerbooking
 category: getting-started
 order: 2
-tags: "start, setup, first launch, trainer, video, how-to, account, plan, free trial, session, group, private, 1-on-1, event, camp, code, bookings, check in, requests, deny, reports, export"
-quick: "Follow the 11 short steps below, in order. Make your account (your 60-day free trial starts with it), add your sessions, then send parents your code. Each video shows the taps, with the steps written along the bottom."
+tags: "start, setup, first launch, trainer, video, how-to, account, plan, free trial, session, group, private, 1-on-1, event, camp, code, bookings, check in, requests, deny, reports, export, website, embed, html, schedule link"
+quick: "Follow the 11 short steps below, in order. Step 12 is extra: your schedule on your own website. Make your account (your 60-day free trial starts with it), add your sessions, then send parents your code. Each video shows the taps, with the steps written along the bottom."
 related:
   - getting-started
 ---
@@ -23,6 +23,7 @@ related:
   <li><a href="#step-9">Answer requests</a></li>
   <li><a href="#step-10">Take an athlete off a session</a></li>
   <li><a href="#step-11">Reports and export</a></li>
+  <li><a href="#step-12">Put your schedule on your website (extra)</a></li>
 </ol>
 
 <section class="vstep" id="step-1" markdown="1">
@@ -168,4 +169,18 @@ related:
 <p class="vfeature"><strong>That's it.</strong> You're set up. Parents can book you now.</p>
 
 <figure class="howto-video"><video src="{{ '/assets/video/trainerbooking/11-reports.mp4' | relative_url }}" poster="{{ '/assets/video/trainerbooking/11-reports.jpg' | relative_url }}" controls playsinline muted preload="none" aria-label="Video: reports and export"></video></figure>
+</section>
+
+<section class="vstep" id="step-12" markdown="1">
+## Step 12 · Put your schedule on your website
+
+- **This one is extra.** Do it if you have a website, or want a link to share.
+- **Tap My Code**, then **My schedule on my website**.
+- **Turn on Show my schedule on the web.**
+- **To show it on your page:** tap **Copy the line for my website**. Paste it once where your site takes an embed or HTML.
+- **To use a link instead:** tap **Send the link**. Good for a button, a text or your Instagram bio.
+
+<p class="vfeature"><strong>Good to know:</strong> parents see your sessions there, but they book in the app. Your site keeps itself up to date. It never shows athletes, parents or who booked.</p>
+
+<figure class="howto-video howto-wide"><video src="{{ '/assets/video/trainerbooking/12-website.mp4' | relative_url }}" poster="{{ '/assets/video/trainerbooking/12-website.jpg' | relative_url }}" controls playsinline preload="none" aria-label="Video: put your schedule on your website. Captions on screen, with music."></video></figure>
 </section>
