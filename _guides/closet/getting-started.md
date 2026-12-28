@@ -3,7 +3,7 @@ title: "How do I get started?"
 app: closet
 category: getting-started
 order: 1
-tags: "siri, ask siri, voice, start, first time, new, add, photo, camera, photos, outfit, piece, tags, colors, type, notes, search, filter, favorites, pick for me, weather, plan, plan a day, duplicate, pieces, add a piece, purse, bag, cut out, background, draw around, hanger, laid flat, new outfit, sort, own order, occasion, zoom, day, night, trips, packing, place, forecast, high, low, weather app, packing list, icloud, ipad, privacy, how many, count, total, number of outfits"
+tags: "siri, ask siri, voice, start, first time, new, add, photo, camera, photos, outfit, piece, tags, colors, type, notes, search, filter, favorites, pick for me, weather, plan, plan a day, duplicate, pieces, add a piece, purse, bag, cut out, background, draw around, hanger, laid flat, new outfit, sort, own order, occasion, zoom, day, night, trips, packing, place, forecast, high, low, weather app, packing list, icloud, ipad, privacy, how many, count, total, number of outfits, skort, skirt, top, bottoms, kind of piece, library, real size, scale, hat, shoes, export, back up, share, airdrop, zip"
 quick: "Tap + to photo an outfit. The phone tags the type and colors. Search, filter, or tap Pick for me."
 ---
 
@@ -40,7 +40,9 @@ quick: "Tap + to photo an outfit. The phone tags the type and colors. Search, fi
 ## New outfit from pieces
 
 - **Go to Pieces, tap New outfit from pieces.** Tap the pieces you want.
-- **See them together,** then save it as an outfit.
+- **Pieces are in sections** like Tops and Bottoms. The name you gave a piece decides first, then its kind.
+- **In the wrong section?** Open the piece and change **Kind of piece**. **Show all** lists every kind by section.
+- **See them together,** at real size: hat on top, shoes at the bottom, purse at the side. Then save it as an outfit.
 
 ## Pick for me
 
@@ -56,6 +58,12 @@ quick: "Tap + to photo an outfit. The phone tags the type and colors. Search, fi
 - **Where you're going:** start typing a place, tap one from the list.
 - **Trip weather:** each day shows the weather icon, High and Low. Tap it to open Apple's Weather app.
 - **Too far out?** The day says when its forecast arrives.
+
+## Export your closet
+
+- **Gear icon → Export.** **Export pieces** is just the clothes. **Export everything** adds outfit photos, notes, plans and trips.
+- **Then tap Share** and pick AirDrop, Files or Messages.
+- **It stays on your phone** until you share it.
 
 ## Ask Siri
 
