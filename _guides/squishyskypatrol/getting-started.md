@@ -15,7 +15,7 @@ related:
 
 ## What it is
 
-- **Pip's Arcade is DotVille,** a little paper town. On iPhone, and Apple TV for TV Party.
+- **Pip's Arcade is DotVille,** a little paper town. On iPhone.
 - **Every house is something to do.** Tap a house to go in.
 - **No ads.**
 - **This app used to be Squishy Sky Patrol.** Your Sky Patrol levels, stars and purchases are still here.
@@ -25,8 +25,8 @@ related:
 - **Sky Patrol:** fly a paper plane and pop grumpy clouds. See [Sky Patrol]({{ '/squishyskypatrol/sky-patrol/' | relative_url }}).
 - **Splat Defense:** build paint towers and splat the Blanks back into color. See [Splat Defense help]({{ '/squishysplatdefense/' | relative_url }}).
 - **Claw Machine:** grab a Dot for your room. See [Claw Machine]({{ '/squishyskypatrol/claw-machine/' | relative_url }}).
-- **Fishing Pond:** fish with Nika. Every catch pays tickets, even the silly ones.
-- **TV Party:** play on your Apple TV. See [TV Party](#tv-party) below.
+- **Fishing Pond (future feature, version 1.1):** fish with Nika. Every catch pays tickets, even the silly ones.
+- **TV Party (future feature, version 1.1):** play on your Apple TV. See [TV Party](#tv-party) below.
 - **Prize Counter:** trade tickets for prizes. See [Tickets and prizes]({{ '/squishyskypatrol/tickets-and-prizes/' | relative_url }}).
 - **My Room:** your Dot bedroom. See [My Room]({{ '/squishyskypatrol/my-room/' | relative_url }}).
 - **All games** in a game takes you back to the town. **Home** in My Room does too.
@@ -49,6 +49,7 @@ related:
 
 ## TV Party
 
+- **Future feature.** TV Party comes in version 1.1.
 - **Open Pip's Arcade on your Apple TV.** The TV is the arcade.
 - **Each phone is a controller.** Tap the **TV Party** sign in the town. Phones and TV must be on the same Wi-Fi.
 - **Pick a game.** The host picks on the phone, or use the Siri Remote.
