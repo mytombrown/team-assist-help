@@ -3,7 +3,7 @@ title: "Free to play, Today's board, leaderboards and iCloud"
 app: sightline
 category: getting-started
 order: 2
-tags: "free, free to play, trial, free trial, buy, purchase, price, full, unlock, locked, today, daily, daily board, one try, streak, countdown, leaderboard, leaderboards, game center, trophy, rank, best score, icloud, sync, new phone, two phones, endless, achievements, badges, second try"
+tags: "free, free to play, buy, purchase, price, today, daily, daily board, one try, streak, countdown, leaderboard, leaderboards, game center, trophy, rank, best score, icloud, sync, new phone, two phones, endless, achievements, badges, second try"
 quick: "Free to play: every mode and every look. Today is one board a day, the same for everyone, one try. The trophy opens the leaderboards. Your best score, Today results and settings follow your Apple ID."
 related:
   - getting-started
@@ -13,7 +13,7 @@ related:
 ## Free to play
 
 - **Everything is free.** Today, Endless, XL, Levels and all three looks.
-- **No trial, no unlock.** Nothing to buy to play.
+- **Nothing to buy to play.**
 - **Power Pack** ($2.99) is the only purchase: 5 of each power-up, for Levels.
 - **No ads.** Ever.
 

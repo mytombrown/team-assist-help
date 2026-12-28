@@ -13,7 +13,6 @@ related:
 
 - **Check the silent switch** and the volume.
 - **Check the sound button** at the top of the screen.
-- **Build 5 and older:** sound could stop after you lock and unlock the phone. Fixed in build 6.
 
 ## Three in a line did not pop
 
@@ -27,7 +26,6 @@ related:
 ## A tile is stuck in the air
 
 - **Drag the tile again** from the tray. It goes back and plays on.
-- **Build 5 and older:** a tile let go off the squares can stay floating. Fixed in build 6.
 
 ## No leaderboards
 
@@ -42,8 +40,8 @@ related:
 
 ## Something says it is locked
 
-- **Nothing is locked from build 16.** Sight Line is free to play.
-- **Update** to the newest build.
+- **Nothing is locked.** Sight Line is free to play.
+- **Update** to the newest version.
 
 ## Contact support
 

@@ -36,7 +36,7 @@ related:
 ## The star store
 
 - **Tap the star button** under the tray.
-- **Prices:** Shuffle 6, Paint 10, Hammer 16, Blast 24 stars (from build 16).
+- **Prices:** Shuffle 6, Paint 10, Hammer 16, Blast 24 stars.
 - **Spending stars never takes them off a level.**
 - **Power Pack:** 5 of each, $2.99.
 
