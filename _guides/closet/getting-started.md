@@ -3,7 +3,7 @@ title: "How do I get started?"
 app: closet
 category: getting-started
 order: 1
-tags: "siri, ask siri, voice, start, first time, new, add, photo, camera, photos, outfit, piece, tags, colors, type, notes, search, filter, favorites, pick for me, weather, plan, plan a day, duplicate, pieces, add a piece, purse, bag, cut out, background, draw around, hanger, laid flat, new outfit, sort, own order, occasion, zoom, day, night, trips, packing, place, forecast, high, low, weather app, packing list, icloud, ipad, privacy, how many, count, total, number of outfits, skort, skirt, top, bottoms, kind of piece, library, real size, scale, hat, shoes, export, back up, share, airdrop, zip"
+tags: "siri, ask siri, voice, start, first time, new, add, photo, camera, photos, outfit, piece, tags, colors, type, notes, search, filter, favorites, pick for me, weather, plan, plan a day, duplicate, pieces, add a piece, purse, bag, cut out, background, draw around, hanger, laid flat, new outfit, sort, own order, occasion, zoom, day, night, trips, packing, place, forecast, high, low, weather app, packing list, icloud, ipad, privacy, how many, count, total, number of outfits, skort, skirt, top, bottoms, kind of piece, library, real size, scale, hat, shoes, export, back up, share, share an outfit, send, text, message, airdrop, zip"
 quick: "Tap + to photo an outfit. The phone tags the type and colors. Search, filter, or tap Pick for me."
 ---
 
@@ -34,6 +34,7 @@ quick: "Tap + to photo an outfit. The phone tags the type and colors. Search, fi
 - **Photo just the clothes.** One thing at a time, laid flat or on a hanger.
 - **Go to Pieces, tap +,** and pick Piece at the top.
 - **The phone cuts it off the background and labels it:** what it is, and its color. Fix either one, then Save.
+- **Name it and the kind follows.** Type "Golf skort" and it becomes a Skort. A kind you picked yourself stays.
 - **Not cut out, or cut wrong?** Tap **Draw around it** (or **Fix the cut-out**) and circle it with your finger, handles too. Any shape works: purses, shoes, hats.
 - **Already in your closet?** Open the piece. The same button is under its picture.
 
@@ -43,6 +44,12 @@ quick: "Tap + to photo an outfit. The phone tags the type and colors. Search, fi
 - **Pieces are in sections** like Tops and Bottoms. The name you gave a piece decides first, then its kind.
 - **In the wrong section?** Open the piece and change **Kind of piece**. **Show all** lists every kind by section.
 - **See them together,** at real size: hat on top, shoes at the bottom, purse at the side. Then save it as an outfit.
+- **Occasion and weather come along.** The outfit gets what its clothes and shoes have in common. Change them any time.
+
+## Share an outfit
+
+- **Open the outfit, tap Share.** Pick Messages, Mail, AirDrop or Save Image.
+- **It sends one picture:** the outfit, its name and what's in it. Your notes stay out.
 
 ## Pick for me
 
@@ -76,5 +83,5 @@ quick: "Tap + to photo an outfit. The phone tags the type and colors. Search, fi
 - **Photos and tags stay on your phone** and in your own iCloud.
 - **Tagging is done on the phone.** Nothing is sent anywhere.
 - **Weather and place search come from Apple.** Only the place name is asked about.
-- **Clothing types** come from a small model on the phone, taught with public photos. [Photo credits](/closet/credits/).
+- **Clothing types** come from two small models on the phone, taught with public photos. [Photo credits](/closet/credits/).
 - **Same iCloud on iPhone and iPad?** Your closet matches on both.
