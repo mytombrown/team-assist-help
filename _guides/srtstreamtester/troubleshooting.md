@@ -44,8 +44,9 @@ The app says why under the button and in the **Event Log**.
 
 ## Sending: no camera or sound
 
-- **Camera permission denied** — turn on Camera for SRT Tester in Settings.
-- **Microphone permission denied** — turn on Microphone for SRT Tester in Settings.
+- **Run the camera and audio check:** first setup screen → **Check my camera and audio**. It says what is missing and the steps to fix it. See [check my camera and audio]({{ '/srtstreamtester/check-my-camera-and-audio/' | relative_url }}).
+- **Camera permission denied** — turn on SRT Tester in Settings > Privacy & Security > Camera (Mac: System Settings).
+- **Microphone permission denied** — turn on SRT Tester in Settings > Privacy & Security > Microphone (Mac: System Settings).
 
 ## An RTSP camera won't connect
 

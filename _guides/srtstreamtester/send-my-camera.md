@@ -20,6 +20,8 @@ related:
 4. **Next** through the steps, then **Connect**.
 5. **Allow** the camera and microphone when asked.
 
+Not sure your camera works? Tap **Check my camera and audio first** on step 2. See [check my camera and audio]({{ '/srtstreamtester/check-my-camera-and-audio/' | relative_url }}).
+
 ## Video settings
 
 These are in **Show all settings**, under **Video**.
