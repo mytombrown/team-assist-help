@@ -15,7 +15,7 @@ related:
 
 ## What it is
 
-- **Pip's Arcade is DotVille,** a little paper town. On iPhone.
+- **Pip's Arcade is DotVille,** a little paper town. On iPhone. On iPad too, from version 1.1 (future feature): every screen fills it, upright or sideways.
 - **Every house is something to do.** Tap a house to go in.
 - **No ads.**
 - **This app used to be Squishy Sky Patrol.** Your Sky Patrol levels, stars and purchases are still here.
@@ -70,6 +70,7 @@ related:
 
 ## What's new
 
+- **Made for iPad (build 21, version 1.1).** DotVille and every game fill an iPad, upright or sideways. Turn it in the middle of a level and keep playing. The Prize Counter says what stars pay: 1, 2 or 5 tickets.
 - **TV Party, better (build 20).** Pick the game you want. New game: Dot Tag. The Siri Remote pauses and goes back. Leave and come back in without losing your tickets.
 - **Pip's Arcade 1.1 (build 19).** New Fishing Pond with Nika. New TV Party: play on your Apple TV, phones are the controllers. On a half-open iPhone Duo, the Claw Machine's glass is on the top screen and the buttons on the bottom.
 - **Fits the iPhone Duo (build 18).** Open or closed, DotVille fills the screen and nothing sits under the camera. In Splat Defense on the open screen, your hearts are on the right.
