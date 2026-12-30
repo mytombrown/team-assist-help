@@ -35,7 +35,7 @@
   icon: /assets/icons/trainerbooking.png
   blurb: "Trainers list sessions; parents scan the trainer's code and book. Camps, clinics and 1-on-1s by request."
   privacy: https://legal.mytombrown.com/trainer-booking/privacy/
-  soon: true
+  appstore: https://apps.apple.com/app/id6838773327
 - id: squishyquest
   name: DotVille Quest
   icon: /assets/icons/squishyquest.png

@@ -9,6 +9,11 @@ related:
   - getting-started
 ---
 
+## Get the app
+
+- **iPhone:** scan your trainer's code with your camera, or go to [Trainer Booking on the App Store](https://apps.apple.com/app/id6838773327). Always free for parents.
+- **After it installs,** scan the code again and tap **Open the app**.
+
 ## Add your trainer
 
 - **Tap Add a trainer.**

@@ -17,6 +17,7 @@ related:
 
 ## Set up
 
+- **Get the app:** [Trainer Booking on the App Store](https://apps.apple.com/app/id6838773327). On your home screen it is called **Trainer Book**.
 - **Tap I'm a trainer.**
 - **Fill in Set up your account.** Your name is what parents see.
 - **Tap Create my account.**
