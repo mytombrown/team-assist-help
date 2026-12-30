@@ -50,6 +50,7 @@ quick: "Tap + to photo an outfit. The phone tags the type and colors. Search, fi
 
 - **Open the outfit, tap Share.** Pick Messages, Mail, AirDrop or Save Image.
 - **It sends one picture:** the outfit, its name and what's in it. Your notes stay out.
+- **"Made with My Closet"** runs along the bottom of the picture.
 
 ## Pick for me
 
