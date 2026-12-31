@@ -45,6 +45,7 @@ related:
 
 - **Tap a tower**, then **Upgrade**. It hits harder and reaches farther.
 - **Three levels each.** Repair has two.
+- **Mortars aim ahead.** The shell lands where the monster is going, not where it was.
 - **Sell** gives back part of what you spent. A damaged tower gives back less.
 
 ## Good habits
@@ -53,7 +54,7 @@ related:
 - **High ground** reaches farther.
 - **Build on bends.** Monsters pass twice.
 - **Keep a Pulse near the base.** Flyers go straight for it.
-- **Put Repair next to your busiest towers.** At level 2 its ring is twice as big.
+- **Put Repair next to your busiest towers.** At level 2 its ring is twice as big and it heals more than three times as fast.
 
 ## See every number
 

@@ -16,6 +16,7 @@ related:
 - **Open the menu** in a level. Turn **Softer picture** on.
 - **Still choppy?** Turn **Effects** off.
 - **Close other apps** and let a hot phone cool down.
+- **Between waves and in menus** the game draws less, to save battery. It is back to full speed when you touch the board.
 
 ## I bought it and it is still locked
 
