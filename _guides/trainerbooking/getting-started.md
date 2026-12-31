@@ -45,6 +45,7 @@ related:
 ## Bookings and reports
 
 - **Bookings** lists who is coming to each session.
+- **Add an athlete yourself** (future feature, version 1.0.1): on a session, tap **Add an athlete** and type a name.
 - **Reports** shows day, week or month. **Export** makes a spreadsheet file.
 
 ## Add to your calendar
