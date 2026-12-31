@@ -3,7 +3,7 @@ title: "How do I book a session?"
 app: trainerbooking
 category: getting-started
 order: 2
-tags: "parent, athlete, siri, ask siri, voice, book, booking, scan, copy, paste, code, add a trainer, schedule, full, cancel, special event, request a spot, 1-on-1, lesson, my bookings, my info, taken off, denied, reason, age, birthday, no age, today, green, glow, highlight, private, taken, history, past requests, declined, no answer, month, filter, delete, android, beta, tester, google play"
+tags: "parent, athlete, siri, ask siri, voice, book, booking, scan, copy, paste, code, add a trainer, remove a trainer, delete trainer, leave, schedule, full, cancel, special event, request a spot, 1-on-1, lesson, my bookings, my info, taken off, denied, reason, age, birthday, no age, today, green, glow, highlight, private, taken, history, past requests, declined, no answer, month, filter, delete, android, beta, tester, google play"
 quick: "Tap Add a trainer, then paste or scan their code. Tap Book a Session, pick a time and athlete, then Book it."
 related:
   - getting-started
@@ -22,6 +22,20 @@ related:
 - **Tap Add a trainer.**
 - **Paste the code in the box.** Or point your camera at the trainer's code, or type it.
 - **Tap See schedule.**
+- **Coming in the next update, 1.0.1:** a **Paste** button on the first screen and in Add a trainer. With the app installed, scanning the code opens the app on that trainer.
+
+## Remove a trainer
+
+- **Coming in the next update, 1.0.1,** on iPhone and iPad.
+- **Open the trainer's page → Remove trainer.** Or tap the **•••** button beside the trainer on Home.
+- **It asks first.** Your upcoming bookings are cancelled and the trainer is told.
+- **A 1-on-1 or event the trainer approved stays on.** If you can't come, tell the trainer.
+- **Past sessions stay in History.**
+- **Want them back?** Scan or paste the code again.
+
+<div class="shots">
+<figure><img src="{{ '/assets/trainerbooking/remove-trainer.jpg' | relative_url }}" alt="A trainer's page with the red Remove trainer button at the bottom" loading="lazy"><figcaption>Remove trainer, on the trainer's page</figcaption></figure>
+</div>
 
 ## On an Android phone
 
