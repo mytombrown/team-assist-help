@@ -21,6 +21,14 @@ quick: "Tap + to photo an outfit. The phone tags the type and colors. Search, fi
 - **Your words are remembered.** Type a new one once, then tap it next time.
 - **Tap Save.**
 
+## Edit or delete a tag
+
+- **On an outfit or piece:** open it, then hold a tag that is on. Pick **Edit** or **Remove**.
+- **Edit asks where:** just this one, or everywhere.
+- **All your tags:** gear icon → **Tags**. Each one shows how many items use it. Tap one for Edit or Delete.
+- **Deleting a tag** takes it off your items. The items stay.
+- **Weather tags stay as they are.** Pick for me and Trips use them.
+
 ## Find one
 
 - **Search** any color, piece or note word.
@@ -45,6 +53,7 @@ quick: "Tap + to photo an outfit. The phone tags the type and colors. Search, fi
 - **In the wrong section?** Open the piece and change **Kind of piece**. **Show all** lists every kind by section.
 - **See them together,** at real size: hat on top, shoes at the bottom, purse at the side. Then save it as an outfit.
 - **Occasion and weather come along.** The outfit gets what its clothes and shoes have in common. Change them any time.
+- **The picture follows the pieces.** Add, swap or remove a piece, or fix its cut-out, and the outfit's picture is drawn again. A photo you took wearing it stays.
 
 ## Share an outfit
 
@@ -84,5 +93,5 @@ quick: "Tap + to photo an outfit. The phone tags the type and colors. Search, fi
 - **Photos and tags stay on your phone** and in your own iCloud.
 - **Tagging is done on the phone.** Nothing is sent anywhere.
 - **Weather and place search come from Apple.** Only the place name is asked about.
-- **Clothing types** come from two small models on the phone, taught with public photos. [Photo credits](/closet/credits/).
+- **Clothing types** come from two small models on the phone, taught with public photos and our own photos of clothes. [Photo credits](/closet/credits/).
 - **Same iCloud on iPhone and iPad?** Your closet matches on both.
