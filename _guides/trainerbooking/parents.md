@@ -3,21 +3,24 @@ title: "How do I book a session?"
 app: trainerbooking
 category: getting-started
 order: 2
-tags: "parent, athlete, siri, ask siri, voice, book, booking, scan, code, add a trainer, schedule, full, cancel, special event, request a spot, 1-on-1, lesson, my bookings, my info, taken off, denied, reason, age, birthday, no age, today, green, glow, highlight, private, taken, history, past requests, declined, no answer, month, filter, delete, android, beta, tester, google play"
-quick: "Tap Add a trainer and scan their code. Tap Book a Session, pick a time and athlete, then Book it."
+tags: "parent, athlete, siri, ask siri, voice, book, booking, scan, copy, paste, code, add a trainer, schedule, full, cancel, special event, request a spot, 1-on-1, lesson, my bookings, my info, taken off, denied, reason, age, birthday, no age, today, green, glow, highlight, private, taken, history, past requests, declined, no answer, month, filter, delete, android, beta, tester, google play"
+quick: "Tap Add a trainer, then paste or scan their code. Tap Book a Session, pick a time and athlete, then Book it."
 related:
   - getting-started
 ---
 
 ## Get the app
 
-- **iPhone:** scan your trainer's code with your camera, or go to [Trainer Booking on the App Store](https://apps.apple.com/app/id6838773327). Always free for parents.
-- **After it installs,** scan the code again and tap **Open the app**.
+- **Scan your trainer's code** with your iPhone's camera. A page opens.
+- **Tap Copy code.**
+- **Tap Get it on the App Store.** Always free for parents.
+- **No code yet?** Go to [Trainer Booking on the App Store](https://apps.apple.com/app/id6838773327).
 
 ## Add your trainer
 
+- **Open the app.** New here? Tap **I'm booking for an athlete**.
 - **Tap Add a trainer.**
-- **Point your camera at the trainer's code,** or type it.
+- **Paste the code in the box.** Or point your camera at the trainer's code, or type it.
 - **Tap See schedule.**
 
 ## On an Android phone
