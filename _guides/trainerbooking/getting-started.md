@@ -45,8 +45,18 @@ related:
 ## Bookings and reports
 
 - **Bookings** lists who is coming to each session.
-- **Add an athlete yourself** (future feature, version 1.0.1): on a session, tap **Add an athlete** and type a name.
 - **Reports** shows day, week or month. **Export** makes a spreadsheet file.
+
+## Add an athlete yourself
+
+- **Coming in the next update, 1.0.1.**
+- **For a walk-in,** or a family without the app.
+- **Bookings:** on the session, tap **Add an athlete**.
+- **Type a name,** or pick one under **Athletes you've had**. Parent details are optional.
+- **Repeating session?** Turn on the weekly switch, like **Every Wednesday**. It adds them for up to 26 weeks.
+- **Tap Add.** They take a real spot. Parents see it as taken, with no name.
+- **Take them off:** swipe left on the athlete, then **Take off**. The spot opens back up. No one gets an alert.
+- **Watch it:** [the add an athlete video]({{ "/trainerbooking/trainer-setup-videos/#step-13" | relative_url }}).
 
 ## Add to your calendar
 
