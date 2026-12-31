@@ -26,7 +26,7 @@ related:
 - **Splat Defense:** build paint towers and splat the Blanks back into color. See [Splat Defense help]({{ '/squishysplatdefense/' | relative_url }}).
 - **Claw Machine:** grab a Dot for your room. See [Claw Machine]({{ '/squishyskypatrol/claw-machine/' | relative_url }}).
 - **Fishing Pond (future feature, version 1.1):** fish with Nika. Every catch pays tickets, even the silly ones.
-- **TV Party (future feature, version 1.1):** play on your Apple TV. See [TV Party](#tv-party) below.
+- **TV Party (coming soon):** play on your Apple TV. See [TV Party](#tv-party) below.
 - **Prize Counter:** trade tickets for prizes. See [Tickets and prizes]({{ '/squishyskypatrol/tickets-and-prizes/' | relative_url }}).
 - **My Room:** your Dot bedroom. See [My Room]({{ '/squishyskypatrol/my-room/' | relative_url }}).
 - **All games** in a game takes you back to the town. **Home** in My Room does too.
@@ -49,18 +49,8 @@ related:
 
 ## TV Party
 
-- **Future feature.** TV Party comes in version 1.1.
-- **Open Pip's Arcade on your Apple TV.** The TV is the arcade.
-- **Each phone is a controller.** Tap the **TV Party** sign in the town. Phones and TV must be on the same Wi-Fi.
-- **Pick a game.** The host picks on the phone, or use the Siri Remote.
-- **Dot Tag:** one Dot is IT. Steer into a Dot to tag it. Least time as IT wins.
-- **Ticket Catch:** slide left and right, catch the falling tickets.
-- **Dot Bumpers:** steer your Dot, grab tickets, bump Dots off the ring.
-- **Siri Remote:** Play/Pause pauses. Menu opens Resume, Pick another game, End the party.
-- **Left by mistake?** Tap TV Party again. You keep your Dot and your tickets.
-- **Two Apple TVs at home?** Your phone asks which one the first time.
-- **Tickets you win** land in your own phone's arcade, after every game.
-- **Game controllers** can play too.
+- **Coming soon.** The TV Party sign in the town does not open yet.
+- **The idea:** your Apple TV is the arcade, and each phone is a controller.
 
 ## Saving
 
@@ -71,8 +61,7 @@ related:
 ## What's new
 
 - **Made for iPad (build 21, version 1.1).** DotVille and every game fill an iPad, upright or sideways. Turn it in the middle of a level and keep playing. The Prize Counter says what stars pay: 1, 2 or 5 tickets.
-- **TV Party, better (build 20).** Pick the game you want. New game: Dot Tag. The Siri Remote pauses and goes back. Leave and come back in without losing your tickets.
-- **Pip's Arcade 1.1 (build 19).** New Fishing Pond with Nika. New TV Party: play on your Apple TV, phones are the controllers. On a half-open iPhone Duo, the Claw Machine's glass is on the top screen and the buttons on the bottom.
+- **Pip's Arcade 1.1 (build 19).** New Fishing Pond with Nika. On a half-open iPhone Duo, the Claw Machine's glass is on the top screen and the buttons on the bottom.
 - **Fits the iPhone Duo (build 18).** Open or closed, DotVille fills the screen and nothing sits under the camera. In Splat Defense on the open screen, your hearts are on the right.
 - **New ticket pay (build 17).** Missions pay 1, 2 or 5 tickets for 1, 2 or 3 stars. An extra Claw win pays 1 ticket. Every prize costs about a quarter of what it did.
 - **The Claw Machine is harder (build 16).** On the Dot Pile, line the claw up dead centre: even then it wins about 1 in 4. Off-centre, the Dot almost always slips. The Learn to Grab lesson is still a sure win.
