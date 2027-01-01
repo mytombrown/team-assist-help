@@ -11,6 +11,13 @@ related:
   - shop-and-squishy-pack
 ---
 
+## When your child misses one (future feature, version 2.1.6)
+
+- **The same problem comes back** 3 to 5 questions later.
+- **Right this time?** It is gone.
+- **Missed again?** They see it worked out, and it comes back once more.
+- **Where:** Trail Game, Flashcards, Story Trail and Squishy Fishing.
+
 ## Trail Game
 
 - **1 or 2 players.** Pick both on the home screen first.

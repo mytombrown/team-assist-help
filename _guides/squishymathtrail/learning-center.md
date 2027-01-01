@@ -23,6 +23,8 @@ related:
 - **At the end:** **All done!** shows a level per skill. Tap **To the Learning Center**.
 - **Run it again** any time: **Check again (1 minute)**.
 
+- **On iPad, from version 2.1.6 (future feature):** the lesson card fills the space under the map.
+
 ## The worlds
 
 - **Pick a skill to learn.** Each skill is a world. The squishy wears a costume.
