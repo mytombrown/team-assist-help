@@ -4,10 +4,8 @@ app: closet
 category: how-to
 order: 8
 tags: "colors, palette, color analysis, season, warm, cool, selfie, filter, shopping"
-quick: "Future feature, build 17. Settings, My colors. Take a selfie, answer three questions, or pick your own. Tap any color to change it."
+quick: "Settings, My colors. Take a selfie, answer three questions, or pick your own. Tap any color to change it."
 ---
-
-**Future feature, build 17.**
 
 - **Open it:** tap the gear, then **My colors.** It's on the Try On tab too, under the palette.
 - **Take a selfie** in daylight, **answer three questions,** or **pick your own.**

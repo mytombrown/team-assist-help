@@ -4,10 +4,8 @@ app: closet
 category: how-to
 order: 7
 tags: "try on, figure, mannequin, dress up, photo, body, move, swipe, combine, pieces"
-quick: "Future feature, build 17. Tap Try On. Tap a kind of clothes, then a piece. Swipe the figure to change it. Save makes it an outfit."
+quick: "Tap Try On. Tap a kind of clothes, then a piece. Swipe the figure to change it. Save makes it an outfit."
 ---
-
-**Future feature, build 17.**
 
 - **Tap Try On,** then **Top, Bottom, Dress, Layer, Shoes, Bag or Hat.** Tap a piece to put it on.
 - **Swipe across the figure** for the next piece.
