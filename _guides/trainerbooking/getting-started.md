@@ -49,7 +49,6 @@ related:
 
 ## Add an athlete yourself
 
-- **Coming in the next update, 1.0.1.**
 - **For a walk-in,** or a family without the app.
 - **Bookings:** on the session, tap **Add an athlete**.
 - **Type a name,** or pick one under **Athletes you've had**. Parent details are optional.

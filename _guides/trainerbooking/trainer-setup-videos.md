@@ -4,7 +4,7 @@ app: trainerbooking
 category: getting-started
 order: 2
 tags: "start, setup, first launch, trainer, video, how-to, account, plan, free trial, session, group, private, 1-on-1, event, camp, code, bookings, check in, requests, deny, reports, export, website, embed, html, schedule link"
-quick: "Follow the 11 short steps below, in order. Step 12 is extra: your schedule on your own website. Step 13 comes in the next update, 1.0.1: add an athlete yourself. Make your account (your 60-day free trial starts with it), add your sessions, then send parents your code. Each video shows the taps, with the steps written along the bottom."
+quick: "Follow the 11 short steps below, in order. Step 12 is extra: your schedule on your own website. Step 13 is extra too: add an athlete yourself. Make your account (your 60-day free trial starts with it), add your sessions, then send parents your code. Each video shows the taps, with the steps written along the bottom."
 related:
   - getting-started
 ---
@@ -24,7 +24,7 @@ related:
   <li><a href="#step-10">Take an athlete off a session</a></li>
   <li><a href="#step-11">Reports and export</a></li>
   <li><a href="#step-12">Put your schedule on your website (extra)</a></li>
-  <li><a href="#step-13">Add an athlete yourself (next update, 1.0.1)</a></li>
+  <li><a href="#step-13">Add an athlete yourself (extra)</a></li>
 </ol>
 
 <section class="vstep" id="step-1" markdown="1">
@@ -189,7 +189,6 @@ related:
 <section class="vstep" id="step-13" markdown="1">
 ## Step 13 · Add an athlete yourself
 
-- **Coming in the next update, 1.0.1.**
 - **Tap Bookings.** On the session, tap **Add an athlete**.
 - **Type a name,** or pick one under **Athletes you've had**.
 - **Every week?** Turn on the weekly switch, like **Every Wednesday**.

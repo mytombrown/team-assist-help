@@ -22,11 +22,11 @@ related:
 - **Tap Add a trainer.**
 - **Paste the code in the box.** Or point your camera at the trainer's code, or type it.
 - **Tap See schedule.**
-- **Coming in the next update, 1.0.1:** a **Paste** button on the first screen and in Add a trainer. With the app installed, scanning the code opens the app on that trainer.
+- **Paste is one tap.** The button is on the first screen and in Add a trainer.
+- **Already have the app?** Scan the code with your camera and the app opens on that trainer.
 
 ## Remove a trainer
 
-- **Coming in the next update, 1.0.1,** on iPhone and iPad.
 - **Open the trainer's page → Remove trainer.** Or tap the **•••** button beside the trainer on Home.
 - **It asks first.** Your upcoming bookings are cancelled and the trainer is told.
 - **A 1-on-1 or event the trainer approved stays on.** If you can't come, tell the trainer.
