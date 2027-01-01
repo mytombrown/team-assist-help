@@ -4,10 +4,8 @@ app: closet
 category: how-to
 order: 6
 tags: "suggest, outfit, what to wear, today, idea, change, weather, learn, start over, did you wear"
-quick: "Future feature, build 16. Settings, Suggest outfit. One idea a day shows at the top of your closet. Tap Wear it or Change."
+quick: "Settings, Suggest outfit. One idea a day shows at the top of your closet. Tap Wear it or Change."
 ---
-
-**Future feature, build 16.**
 
 - **Turn it on:** tap the gear, then **Suggest outfit.** It is off until you do.
 - **One idea a day** shows at the top of your closet, with a short reason.
