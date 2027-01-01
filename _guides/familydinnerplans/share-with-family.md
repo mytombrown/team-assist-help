@@ -2,7 +2,7 @@
 title: "How do I share the plan with my family?"
 app: familydinnerplans
 category: how-to
-order: 4
+order: 10
 tags: "share, invite, family, partner, spouse, iCloud, join, sync, together, manage sharing, remove person"
 quick: "Go to Settings and tap Invite Family. Everyone you invite can see and edit meals, the weekly plan, and the grocery list."
 related:
@@ -15,7 +15,8 @@ related:
 - **Open Settings.**
 - **Under Family Sharing, tap Invite Family.**
 - **Send the invite** with the share screen that opens.
-- **They open the invite** on their iPhone to join.
+- **They install Family Dinner Plans first,** then open the invite on their iPhone to join.
+- **Everyone signs in to their own iCloud** on their own phone.
 
 ## What they can do
 

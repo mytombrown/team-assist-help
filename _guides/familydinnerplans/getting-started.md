@@ -6,7 +6,7 @@ order: 1
 tags: "start, setup, first launch, welcome, tabs, breakfast, lunch, dinner, meal slots, new, begin"
 quick: "On first launch, pick which meals you plan (Breakfast, Lunch, Dinner) and tap Get Started. Then add meals in the Meals tab and plan your week in the Plan tab."
 related:
-  - add-meals
+  - save-from-web
   - plan-your-week
   - share-with-family
 ---
@@ -29,6 +29,6 @@ Family Dinner Plans helps your family pick meals for the week, build a grocery l
 
 ## What to do next
 
-- **Add a few meals.** See [adding meals]({{ '/familydinnerplans/add-meals/' | relative_url }}).
+- **Add a few meals.** [Type one in]({{ '/familydinnerplans/add-meals/' | relative_url }}), [save one from the web]({{ '/familydinnerplans/save-from-web/' | relative_url }}), or [scan one]({{ '/familydinnerplans/scan-a-recipe/' | relative_url }}).
 - **Plan the week.** See [planning your week]({{ '/familydinnerplans/plan-your-week/' | relative_url }}).
 - **Invite your family.** See [sharing with family]({{ '/familydinnerplans/share-with-family/' | relative_url }}).

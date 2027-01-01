@@ -2,7 +2,7 @@
 title: "How do I make a grocery list?"
 app: familydinnerplans
 category: how-to
-order: 3
+order: 9
 tags: "grocery, groceries, shopping, list, ingredients, store, check off, refresh, build list, siri, ask siri, voice, aisle, produce, dairy, type, add item, milk, paper towels"
 quick: "Plan meals for the week, then open Groceries and tap Build Grocery List. Tap an item to check it off."
 related:

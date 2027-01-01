@@ -2,7 +2,7 @@
 title: "How do I plan the week?"
 app: familydinnerplans
 category: how-to
-order: 2
+order: 8
 tags: "plan, week, schedule, widget, tonight, home screen, calendar, day, suggest, suggestions, AI, Apple Intelligence, add to calendar, next week, remove, siri, ask siri, voice, what's for dinner"
 quick: "In the Plan tab, tap a slot on any day and pick a meal. Use the arrows to move between weeks."
 related:
