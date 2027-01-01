@@ -21,7 +21,7 @@ related:
 - **A cover** with your title and up to four photos.
 - **A list of every recipe** by kind, with page numbers. Tap a name to go to its page.
 - **Each recipe:** photo, servings, time, ingredients and steps. A saved recipe keeps the link it came from.
-- **No photo?** It gets the same colored pot as in the app.
+- **No photo?** It gets the same drawing as in the app.
 - **Letter or A4 paper,** by your iPhone's region.
 
 The book is made on your device. Nothing is sent anywhere unless you share it.
