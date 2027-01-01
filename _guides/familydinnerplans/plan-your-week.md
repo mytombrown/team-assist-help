@@ -11,6 +11,8 @@ related:
   - troubleshooting
 ---
 
+<figure><img src="{{ '/assets/familydinnerplans/plan.jpg' | relative_url }}" alt="The Plan tab: a week of dinners" loading="lazy" style="max-width:280px;width:100%;border-radius:18px"></figure>
+
 ## Pick a meal for a day
 
 - **Open the Plan tab.** Each day has a card.

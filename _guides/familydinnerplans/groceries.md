@@ -10,6 +10,8 @@ related:
   - add-meals
 ---
 
+<figure><img src="{{ '/assets/familydinnerplans/groceries.jpg' | relative_url }}" alt="The Groceries tab: items by aisle" loading="lazy" style="max-width:280px;width:100%;border-radius:18px"></figure>
+
 ## Build the list
 
 - **Plan meals for the week first.**

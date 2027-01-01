@@ -4,7 +4,7 @@ app: familydinnerplans
 category: how-to
 order: 3
 tags: "share menu, share sheet, share settings, missing, not there, can't find, more, edit, favorites, Safari, front, first"
-quick: "In Safari tap Share, swipe the app icons all the way left, tap More, then Edit. Tap + next to Family Dinner Plans and drag it to the top."
+quick: "In Safari tap the ••• button, then Share. Swipe the app icons all the way left, tap More, then Edit. Tap the green + by Family Dinner Plans and drag it up under AirDrop."
 related:
   - save-from-web
   - troubleshooting
@@ -12,11 +12,16 @@ related:
 
 ## Move it to the front
 
-- **Open any recipe in Safari** and tap **Share**.
+- **Open any recipe in Safari.** Tap **•••** by the address, then **Share**.
 - **Swipe the row of app icons** all the way left. Tap **More**.
 - **Tap Edit.**
-- **Tap the +** next to **Family Dinner Plans**.
-- **Drag it to the top,** then tap **Done**.
+- **Tap the green +** by **Family Dinner Plans**. It moves up to Favorites.
+- **Hold the three lines** on its right and drag it up, just under AirDrop. AirDrop always stays first.
+- **Tap the blue check mark.**
+- **In the app (future feature, build 25):** Settings, **Put the App in the Share Menu** shows these steps with pictures.
+
+<figure><img src="{{ '/assets/familydinnerplans/share-menu.jpg' | relative_url }}" alt="The steps in the app, with a small picture each" loading="lazy" style="max-width:280px;width:100%;border-radius:18px"></figure>
+
 
 ## In Instagram, TikTok or YouTube
 

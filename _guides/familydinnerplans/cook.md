@@ -10,6 +10,8 @@ related:
   - groceries
 ---
 
+<figure><img src="{{ '/assets/familydinnerplans/cook.jpg' | relative_url }}" alt="Cook mode: one big step at a time" loading="lazy" style="max-width:280px;width:100%;border-radius:18px"></figure>
+
 ## Cook step by step
 
 - **Open the recipe, tap Start Cooking.**

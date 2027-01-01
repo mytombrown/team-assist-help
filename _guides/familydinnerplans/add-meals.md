@@ -11,6 +11,10 @@ related:
   - plan-your-week
 ---
 
+<figure><img src="{{ '/assets/familydinnerplans/meals.jpg' | relative_url }}" alt="The Meals tab: recipes as photo tiles" loading="lazy" style="max-width:280px;width:100%;border-radius:18px"></figure>
+
+<figure><img src="{{ '/assets/familydinnerplans/recipe.jpg' | relative_url }}" alt="A recipe: photo, servings, Start Cooking, ingredients" loading="lazy" style="max-width:280px;width:100%;border-radius:18px"></figure>
+
 ## Add a meal by hand
 
 - **Open the Meals tab.**
