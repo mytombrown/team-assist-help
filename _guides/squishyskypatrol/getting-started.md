@@ -26,7 +26,6 @@ related:
 - **Splat Defense:** build paint towers and splat the Blanks back into color. See [Splat Defense help]({{ '/squishysplatdefense/' | relative_url }}).
 - **Claw Machine:** grab a Dot for your room. See [Claw Machine]({{ '/squishyskypatrol/claw-machine/' | relative_url }}).
 - **Fishing Pond (future feature, version 1.1):** fish with Nika. Every catch pays tickets, even the silly ones.
-- **TV Party (coming soon):** play on your Apple TV. See [TV Party](#tv-party) below.
 - **Prize Counter:** trade tickets for prizes. See [Tickets and prizes]({{ '/squishyskypatrol/tickets-and-prizes/' | relative_url }}).
 - **My Room:** your Dot bedroom. See [My Room]({{ '/squishyskypatrol/my-room/' | relative_url }}).
 - **All games** in a game takes you back to the town. **Home** in My Room does too.
@@ -46,11 +45,6 @@ related:
 
 - **Each day, one game is picked.** Earn 2 new stars in it.
 - **Done = 3 bonus stars** for Pip's closet.
-
-## TV Party
-
-- **Coming soon.** The TV Party sign in the town does not open yet.
-- **The idea:** your Apple TV is the arcade, and each phone is a controller.
 
 ## Saving
 
