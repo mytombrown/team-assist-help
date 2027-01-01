@@ -3,7 +3,7 @@ title: "How do I get started?"
 app: closet
 category: getting-started
 order: 1
-tags: "siri, ask siri, voice, start, first time, new, add, photo, camera, photos, outfit, piece, tags, colors, type, notes, search, filter, favorites, pick for me, weather, plan, plan a day, duplicate, pieces, add a piece, purse, bag, cut out, background, draw around, hanger, laid flat, new outfit, sort, own order, occasion, zoom, day, night, trips, packing, place, forecast, high, low, weather app, packing list, icloud, ipad, privacy, how many, count, total, number of outfits, skort, skirt, top, bottoms, kind of piece, library, real size, scale, hat, shoes, export, back up, share, share an outfit, send, text, message, airdrop, zip"
+tags: "new look, old look, design, siri, ask siri, voice, start, first time, new, add, photo, camera, photos, outfit, piece, tags, colors, type, notes, search, filter, favorites, pick for me, weather, plan, plan a day, duplicate, pieces, add a piece, purse, bag, cut out, background, draw around, hanger, laid flat, new outfit, sort, own order, occasion, zoom, day, night, trips, packing, place, forecast, high, low, weather app, packing list, icloud, ipad, privacy, how many, count, total, number of outfits, skort, skirt, top, bottoms, kind of piece, library, real size, scale, hat, shoes, export, back up, share, share an outfit, send, text, message, airdrop, zip"
 quick: "Tap + to photo an outfit. The phone tags the type and colors. Search, filter, or tap Pick for me."
 ---
 
@@ -11,6 +11,18 @@ quick: "Tap + to photo an outfit. The phone tags the type and colors. Search, fi
 
 - **Your closet on your phone.** Photo each outfit, find it later.
 - **Outfits and pieces.** Whole outfits are the usual. Settings picks which one Add starts on.
+
+## Try the new look
+
+- **Tap New look** at the top of My Closet. Your clothes, plans and trips stay the same.
+- **Go back any time:** gear icon → **Go back to the old look**.
+- **It changes this phone only.**
+- **Closet:** today's outfit is at the top. Tap it for Pick for me. Favorites and the occasions you use most are one tap. **More** has every filter.
+- **Hearts:** tap one right on the picture.
+- **Pieces:** they sit on shelves. Slide one sideways, or tap **See all**.
+- **Open an outfit to look at it.** Tap **Edit** to change its name, tags or notes.
+- **Plan:** the next seven days are across the top. A dot means something is planned.
+- **Trips:** slide through the days. Tap **•••** on a picture to add another outfit, label it or remove it.
 
 ## Add an outfit
 
