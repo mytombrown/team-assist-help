@@ -32,7 +32,7 @@ related:
 - **Check it, fix anything wrong, tap Save.** Nothing saves until you do.
 - **A private post** can't be read.
 
-**Videos that link to the recipe (future feature, build 25)**
+**Videos that link to the recipe**
 
 - **Recipe on another page?** The app finds the link in the video's description and reads the recipe there.
 - **More than one fits?** It asks **Which recipe?**

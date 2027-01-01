@@ -27,8 +27,8 @@ related:
 - **Adding a photo?** Tap **Position Photo** under it in the form.
 - **Your picture is not cropped.** You can move it again any time.
 
-## No photo? (future feature, build 25)
+## No photo?
 
-- **The app shows a drawing** that fits the recipe's name: tacos for Beef Tacos, a pie for Apple Pie.
+- **The app shows a drawing** that fits the recipe's name: tacos for Beef Tacos, a pie for Apple Pie. The Home Screen widget shows it too.
 - **Add a photo any time.** Your photo always shows instead.
 - **The drawing is only shown.** It is never saved as your recipe's photo.

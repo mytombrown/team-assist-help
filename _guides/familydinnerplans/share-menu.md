@@ -18,7 +18,7 @@ related:
 - **Tap the green +** by **Family Dinner Plans**. It moves up to Favorites.
 - **Hold the three lines** on its right and drag it up, just under AirDrop. AirDrop always stays first.
 - **Tap the blue check mark.**
-- **In the app (future feature, build 25):** Settings, **Put the App in the Share Menu** shows these steps with pictures.
+- **In the app:** Settings, **Put the App in the Share Menu** shows these steps with pictures.
 
 <figure><img src="{{ '/assets/familydinnerplans/share-menu.jpg' | relative_url }}" alt="The steps in the app, with a small picture each" loading="lazy" style="max-width:280px;width:100%;border-radius:18px"></figure>
 

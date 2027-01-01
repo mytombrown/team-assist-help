@@ -4,13 +4,11 @@ app: familydinnerplans
 category: how-to
 order: 9
 tags: "pdf, cookbook, export, print, book, save, backup, share, files, all recipes"
-quick: "Future feature, build 25. Settings, Export My Cookbook, Make My Cookbook. Then print it, save it or send it."
+quick: "Settings, Export My Cookbook, Make My Cookbook. Then print it, save it or send it."
 related:
   - share-a-recipe
   - add-meals
 ---
-
-**Future feature, build 25.**
 
 - **Open Settings,** then **Export My Cookbook.**
 - **Type a title** for the cover.

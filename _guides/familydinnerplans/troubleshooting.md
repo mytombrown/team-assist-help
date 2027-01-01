@@ -52,6 +52,6 @@ related:
 - **Email [{{ site.support_email }}](mailto:{{ site.support_email }}).**
 - **Include** your app version (**Settings** > **About** > **Version**) and what you tapped.
 
-## Help in the app (future feature, build 25)
+## Help in the app
 
-- **Settings, Help** opens these pages inside the app.
+- **Settings, Help** opens these pages inside the app. It needs the internet.
