@@ -33,6 +33,8 @@ related:
 - **Past sessions stay in History.**
 - **Want them back?** Scan or paste the code again.
 
+<figure class="howto-video"><video src="{{ '/assets/video/trainerbooking/remove-trainer.mp4' | relative_url }}" poster="{{ '/assets/video/trainerbooking/remove-trainer.jpg' | relative_url }}" controls playsinline muted preload="none" aria-label="Video: remove a trainer"></video></figure>
+
 <div class="shots">
 <figure><img src="{{ '/assets/trainerbooking/remove-trainer.jpg' | relative_url }}" alt="A trainer's page with the red Remove trainer button at the bottom" loading="lazy"><figcaption>Remove trainer, on the trainer's page</figcaption></figure>
 </div>
