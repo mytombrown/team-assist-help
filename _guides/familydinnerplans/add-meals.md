@@ -54,6 +54,13 @@ related:
 - **Check it, fix anything wrong, tap Save.** Nothing saves until you do.
 - **A private post** can't be read.
 
+**Videos that link to the recipe (future feature, build 25)**
+
+- **Recipe on another page?** The app finds the link in the video's description and reads the recipe there.
+- **More than one fits?** It asks **Which recipe?**
+- **The notes keep both links:** the recipe's page and the video.
+- **"Link in bio":** on TikTok the app looks there. Instagram keeps that link behind its login, so open it yourself and share the recipe's page.
+
 ## Change how many it serves
 
 - **Open the recipe.** Use **−** and **+** next to **Serves**.
