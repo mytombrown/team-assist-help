@@ -3,7 +3,7 @@ title: "How do I make a grocery list?"
 app: familydinnerplans
 category: how-to
 order: 3
-tags: "grocery, groceries, shopping, list, ingredients, store, check off, refresh, build list, siri, ask siri, voice"
+tags: "grocery, groceries, shopping, list, ingredients, store, check off, refresh, build list, siri, ask siri, voice, aisle, produce, dairy, type, add item, milk, paper towels"
 quick: "Plan meals for the week, then open Groceries and tap Build Grocery List. Tap an item to check it off."
 related:
   - plan-your-week
@@ -18,7 +18,14 @@ related:
 - **Ingredients come from the week's planned meals.**
 - **The same ingredient in more than one meal** is combined into one line. "1 tbsp" and "1 tablespoon" now combine too.
 
+## Add your own items
+
+- **Type in Add milk, paper towels…** and tap **+**.
+- **They stay** when you refresh the list from the plan.
+
 ## Shop
+
+- **Grouped by store aisle:** Produce, Bakery, Meat & Seafood, Dairy & Eggs, Pantry, Frozen, Drinks, Household, Other.
 
 - **Tap an item** to check it off. Tap again to uncheck.
 - **The header** shows how many are left, or **All done!**

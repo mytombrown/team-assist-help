@@ -17,14 +17,15 @@ related:
 - **Tap a slot** (**Add a meal**, or **Add dinner** if you plan more than one meal).
 - **Pick a meal** from the list. Use **Search meals** to find it.
 - **Change it:** tap the slot again and pick another meal.
-- **Remove it:** tap the **x** on the slot.
+- **Remove it:** swipe the meal left, then tap **Remove**. Or touch and hold it.
+- **Serves:** set how many that night's meal is for. Groceries follow.
 
 ## Mix a meal: main, side, dessert
 
 - **Tap a slot.** The list has **Main**, **Side**, and **Dessert** tabs.
 - **Tick one or more** in any tab. Then tap **Add**.
 - **They make one meal.** Hot dogs + corn + pie is one dinner, one calendar event.
-- **Remove one dish:** tap its **x**. The rest stay.
+- **Remove one dish:** swipe it left, then tap **Remove**. The rest stay.
 
 ## Move between weeks
 

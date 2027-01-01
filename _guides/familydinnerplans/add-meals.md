@@ -3,7 +3,7 @@ title: "How do I add a meal or scan a recipe?"
 app: familydinnerplans
 category: how-to
 order: 1
-tags: "add meal, new meal, recipe, scan, photo, camera, web page, link, url, html, website, share, send, AirDrop, Messages, ingredients, instructions, edit, delete, remove, import, OCR, Siri, Spotlight, voice, Shortcuts, open recipe, get recipe, read recipe, HomeView, show on HomeView, tiles, grid, iPad, iPhone Duo, unfolded, wide screen"
+tags: "add meal, new meal, recipe, scan, photo, camera, web page, link, url, html, website, share, send, AirDrop, Messages, ingredients, instructions, edit, delete, remove, import, OCR, Siri, Spotlight, voice, Shortcuts, open recipe, get recipe, read recipe, HomeView, show on HomeView, tiles, grid, iPad, iPhone Duo, unfolded, wide screen, Instagram, TikTok, YouTube, reel, post, video, screenshot, servings, serves, cook mode, start cooking, step by step"
 quick: "In the Meals tab, tap Add Meal to type one in, or Scan Recipe to turn a photo of a recipe into a meal you can edit."
 related:
   - plan-your-week
@@ -45,6 +45,29 @@ related:
 - **Check it, tap Save.** Nothing saves until you do.
 - **Didn't work?** The app says why. Try the recipe's own page, or scan a photo of it.
 
+## Save a recipe from Instagram, TikTok or YouTube
+
+- **In the other app, tap Share on the post,** then pick **Family Dinner Plans**. A New Meal form opens, filled in.
+- **Or copy the post's link.** In Meals, tap **+**, **From a Web Link**, **Paste**.
+- **It reads what the person wrote under the post:** name, ingredients, steps and the picture. The post's link stays at the end of the steps.
+- **No recipe written in the post?** The app says so. Take a screenshot of the recipe in the video and tap **Scan a Screenshot**.
+- **Check it, fix anything wrong, tap Save.** Nothing saves until you do.
+- **A private post** can't be read.
+
+## Change how many it serves
+
+- **Open the recipe.** Use **−** and **+** next to **Serves**.
+- **The amounts change to match.** The saved recipe stays the same.
+- **For one night only:** set **Serves** on that meal in the **Plan**. Groceries and the calendar use it.
+- **No Serves there?** Edit the recipe and fill in how many it serves.
+
+## Cook step by step
+
+- **Open the recipe, tap Start Cooking.**
+- **One big step at a time.** Tap **Next** and **Back**. **Done** on the last one.
+- **Tap Ingredients** to see what goes in, at the amount you picked.
+- **The screen stays on** while you cook.
+
 ## Share a recipe
 
 - **Open the recipe, tap Share** (the box with the arrow).
@@ -80,19 +103,19 @@ related:
 ## Edit or delete a meal
 
 - **Edit:** tap the meal, then tap **Edit**.
-- **Delete:** swipe left on the meal in the list. In tiles, touch and hold the meal, then tap **Delete**.
+- **Delete:** touch and hold the meal, then tap **Delete**.
 - **Deleting a meal** also removes it from any planned days, and their calendar events.
 
 ## Tiles on an iPad or an open iPhone Duo
 
-- **Meals, Plan and Groceries show as tiles** when the screen is wide.
-- **Tap a meal tile** to open the recipe.
-- **Touch and hold a meal tile** to delete it.
-- **Close the Duo,** or use a regular iPhone, and you get the lists.
+- **Meals shows photo tiles on every screen.** Tap one to open the recipe.
+- **Plan and Groceries show as tiles too** when the screen is wide.
+- **Close the Duo,** or use a regular iPhone, and those two are lists.
 
 ## Find a meal
 
-- **Use Search meals** at the top of the Meals list.
+- **Use Search meals** at the top of Meals.
+- **All, Mains, Sides, Dessert:** tap one to see just those.
 
 ## Open a recipe with Siri or Spotlight
 
