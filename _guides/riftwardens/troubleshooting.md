@@ -50,6 +50,7 @@ related:
 ## My stars are gone
 
 - **Stars and scores live on the device.** Deleting the app deletes them.
+- **Future feature, build 35:** stars and scores are also kept in your own iCloud. Your other iPhone or iPad on the same Apple Account shows the same ones, and they come back after deleting the app.
 - **What you bought** comes back with **Restore purchases**.
 
 ## Classic: "Lvl cap" on an upgrade
