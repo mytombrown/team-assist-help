@@ -48,7 +48,7 @@ related:
 
 - **Tap Restore purchases.** It is on every buy screen.
 - **Use the same Apple Account** you bought it with.
-- **What you bought comes back.** Stars and scores do not: they live on the device.
+- **What you bought comes back.** Stars and scores come back by themselves, from your iCloud.
 
 ## Refunds
 
