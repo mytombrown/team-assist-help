@@ -3,7 +3,7 @@ title: "What is new in version 3.0?"
 app: squishymathtrail
 category: how-to
 order: 0
-tags: "3.0, new look, trail, map, home, stops, river, first check, counting, levels, progress, grown-up, help, campfire"
+tags: "3.0, new look, trail, map, home, stops, worlds, balloon ride, starter test, first check, iPad, iPhone Duo, delete player, counting, levels, progress, grown-up, help, campfire"
 quick: "Future feature, version 3.0. Home is a trail with three stops a day. Every game is open at every age. Levels are behind the grown-up check."
 related:
   - getting-started
@@ -16,15 +16,20 @@ related:
 ## Home is a trail
 
 - **Three stops a day.** Tap **Go!** for the next one. New stops come tomorrow.
-- **Or tap any place on the map.** Nothing is locked.
+- **Tap Worlds** to pick any math world. Nothing is locked.
 - **Tap Games** for every game.
 - **Tap the name** at the top left to change players, or to turn the sound or the voice on or off.
 - **Tap the coins** at the top right for the shop and badges.
 
-## A new player crosses the river
+## Every screen is a place
 
-- **It starts right after you add a player.** No timer.
-- **Every answer adds a stone,** right or wrong. **I don't know yet** is fine too.
+- **Your squishy stands in the world** you are playing in. The picture hangs in its sky, and the answers are on a card.
+- **iPhone Duo and iPad:** the game fills the whole screen, upright or sideways.
+
+## A new player takes a balloon ride
+
+- **Tap Start the balloon ride** after you pick a name, an age and a squishy. No timer.
+- **Every answer is a balloon,** right or wrong. **I don't know yet** is fine too. The balloons fly the squishy to its trail.
 - **At the end:** **Look what you can do!** shows only what your child can do.
 - **Later** leaves early. It keeps what it found so far.
 
@@ -43,7 +48,7 @@ related:
 
 - **Tap the coins,** then **How (name) is doing**. A grown-up check comes first.
 - **It shows** where they started in each skill, where they are now, what they are practicing and which help works best.
-- **Run the first check again** is there too.
+- **Run the first check again** and **Delete player** are there too.
 - **Your child never sees a level or a score for a skill.**
 
 ## What stays
