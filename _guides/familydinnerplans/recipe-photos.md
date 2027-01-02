@@ -32,3 +32,4 @@ related:
 - **The app shows a drawing** that fits the recipe's name: tacos for Beef Tacos, a pie for Apple Pie. The Home Screen widget shows it too.
 - **Add a photo any time.** Your photo always shows instead.
 - **The drawing is only shown.** It is never saved as your recipe's photo.
+- **Want a different drawing? (future feature, build 26)** Tap **Edit**, then **Choose a Drawing.**
