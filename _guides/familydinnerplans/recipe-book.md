@@ -4,13 +4,11 @@ app: familydinnerplans
 category: how-to
 order: 8
 tags: "recipe book, community, submit, send in, share with everyone, heart, like, favorite, version, copy, credit, name, report, approve, waiting"
-quick: "Future feature, build 26. Meals, Recipe Book. Tap a recipe to heart it, add it or make your own version. To send yours in, open it and tap Submit to Recipe Book."
+quick: "Meals, Recipe Book. Tap a recipe to heart it, add it or make your own version. To send yours in, open it and tap Submit to Recipe Book."
 related:
   - add-meals
   - recipe-photos
 ---
-
-**Future feature, build 26.**
 
 ## Cook from the book
 
