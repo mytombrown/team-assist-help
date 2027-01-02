@@ -23,13 +23,13 @@ related:
 - **It changes at midnight**, US Central time.
 - **Your towers**, plus that rift's tower lent at level 1. You do not need to own the rift.
 - **Try as often as you like.** Your best score of the day counts.
-- **TODAY ON THIS DEVICE** lists your own tries.
+- **YOUR TRIES TODAY** lists your own tries, from all your devices.
 
 ## World leaderboard
 
 - **Uses Apple's Game Center.** The app asks only when you open the Daily.
 - **Signed in?** Your score goes on that day's board. Tap **WORLD LEADERBOARD** to see it.
-- **Not signed in?** The Daily plays the same. Your scores stay on the device.
+- **Not signed in?** The Daily plays the same. Your scores stay on your own devices and in your iCloud.
 - **Turn it off:** iPhone **Settings**, then **Game Center**.
 
 ## Endless
@@ -37,4 +37,4 @@ related:
 - **Enemies from every rift you own**, mixed.
 - **No last wave.** Each one is harder, until your base falls.
 - **RUN** sends waves back to back. Tap again to get the break back.
-- **Your top 10 runs** are kept on the device.
+- **Your top 10 runs** are kept on the device and in your iCloud.
