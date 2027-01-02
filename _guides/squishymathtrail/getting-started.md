@@ -48,7 +48,7 @@ related:
 ## Version
 
 - **3.0 (build 29, future feature):** home is a trail, and a whole new look. [What is new in 3.0]({{ '/squishymathtrail/new-look/' | relative_url }}).
-- **2.1.6 (build 28, future feature):** a missed problem comes back a few questions later. Lesson cards are bigger on iPad.
+- **2.1.6:** a missed problem comes back a few questions later. Lesson cards are bigger on iPad.
 - **2.1.5:** easier to find in the App Store. The game is the same as 2.1.4.
 - **Help for grown-ups:** on the player screen, behind the grown-up check.
 

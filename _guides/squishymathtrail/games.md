@@ -11,7 +11,7 @@ related:
   - shop-and-squishy-pack
 ---
 
-## When your child misses one (future feature, version 2.1.6)
+## When your child misses one
 
 - **The same problem comes back** 3 to 5 questions later.
 - **Right this time?** It is gone.
