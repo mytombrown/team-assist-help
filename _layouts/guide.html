@@ -8,8 +8,8 @@ layout: default
 
 <nav class="crumbs" aria-label="Breadcrumb">
   <a href="{{ home | relative_url }}">{{ gapp.name }} Help</a>
-  <span aria-hidden="true">›</span>
-  <a href="{{ home | append: '#' | append: page.category | relative_url }}">{{ cat.title | default: page.category }}</a>
+  {% unless gapp.css %}<span aria-hidden="true">›</span>
+  <a href="{{ home | append: '#' | append: page.category | relative_url }}">{{ cat.title | default: page.category }}</a>{% endunless %}
 </nav>
 
 <article class="article">
