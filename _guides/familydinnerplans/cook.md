@@ -1,27 +1,27 @@
 ---
-title: "How do I cook from a recipe or change how many it serves?"
+title: "How do I cook from a recipe?"
 app: familydinnerplans
 category: how-to
-order: 6
-tags: "cook mode, start cooking, step by step, screen stays on, servings, serves, double, half, scale, amounts"
-quick: "Open the recipe. Use − and + next to Serves to change the amounts. Tap Start Cooking for one big step at a time."
+order: 13
+tags: "cook mode, start cooking, step by step, screen stays on, servings, serves, double, half, scale, amounts, more people"
+quick: "Open the recipe and tap Start Cooking. It shows one big step at a time."
 related:
   - plan-your-week
-  - groceries
+  - change-a-recipe
 ---
 
-<figure><img src="{{ '/assets/familydinnerplans/cook.jpg' | relative_url }}" alt="Cook mode: one big step at a time" loading="lazy" style="max-width:280px;width:100%;border-radius:18px"></figure>
+## One step at a time
+<ol class="steps">
+<li><div><p><b>Open the recipe. Tap Start Cooking.</b></p></div>{% include fd.html p="recipe" a="A recipe with a big Start Cooking button" x="50" y="48" w="w" %}</li>
+<li><div><p><b>Do the step. Tap Next.</b> Tap Back to see the last one.</p><p>Your screen stays on.</p></div>{% include fd.html p="cook" a="One big step on the screen" x="74.7" y="91" %}</li>
+<li><div><p><b>Forgot how much?</b> Tap the list at the top right.</p></div>{% include fd.html p="cook-ingredients" a="The ingredients, without leaving the step" %}</li>
+<li><div><p><b>Tap Done</b> on the last step.</p></div></li>
+</ol>
 
-## Cook step by step
+## Cook for more or fewer people
+<ol class="steps">
+<li><div><p><b>Open the recipe.</b> Tap <b>−</b> or <b>+</b> next to Serves.</p><p>The amounts change for you. The saved recipe stays the same.</p></div>{% include fd.html p="recipe-six" a="Beef Tacos changed to serve six" x="88.6" y="40.5" %}</li>
+</ol>
 
-- **Open the recipe, tap Start Cooking.**
-- **One big step at a time.** Tap **Next** and **Back**. **Done** on the last one.
-- **Tap Ingredients** to see what goes in, at the amount you picked.
-- **The screen stays on** while you cook.
-
-## Change how many it serves
-
-- **Open the recipe.** Use **−** and **+** next to **Serves**.
-- **The amounts change to match.** The saved recipe stays the same.
-- **For one night only:** set **Serves** on that meal in the **Plan**. Groceries and the calendar use it.
-- **No Serves there?** Edit the recipe and fill in how many it serves.
+- **The steps don't change.** If a step says "add 2 cups", do the math for that one.
+- **No Serves there?** Tap **Edit** and fill in how many it serves.

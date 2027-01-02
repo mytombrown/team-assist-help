@@ -1,47 +1,38 @@
 ---
-title: "How do I add, edit or delete a meal?"
+title: "How do I add or delete a meal?"
 app: familydinnerplans
 category: how-to
 order: 1
-tags: "add meal, new meal, recipe, type, ingredients, instructions, edit, delete, remove, search, find, main, side, dessert, units, fractions, tiles, grid, iPad, iPhone Duo, unfolded, wide screen"
-quick: "In the Meals tab, tap + then New Meal. Type the name and tap Save. Everything else is optional."
+tags: "add meal, new meal, recipe, type, ingredients, instructions, delete, remove, search, find, main, side, dessert, units, fractions, tiles, iPad, iPhone Duo"
+quick: "On Meals, tap +, then New Meal. Type a name and tap Save. Everything else can wait."
 related:
+  - change-a-recipe
   - save-from-web
   - scan-a-recipe
-  - plan-your-week
 ---
 
-<figure><img src="{{ '/assets/familydinnerplans/meals.jpg' | relative_url }}" alt="The Meals tab: recipes as photo tiles" loading="lazy" style="max-width:280px;width:100%;border-radius:18px"></figure>
+## Type in a meal
+<ol class="steps">
+<li><div><p><b>Tap Meals</b> at the bottom.</p></div></li>
+<li><div><p><b>Tap the +</b> at the top right.</p></div>{% include fd.html p="meals" a="The Meals screen, with the plus button at the top right" x="90.6" y="9.8" %}</li>
+<li><div><p><b>Tap New Meal.</b></p></div>{% include fd.html p="plus-menu" a="The plus menu: New Meal, From a Web Link, From a Photo, From a Web Page File" x="63" y="10.7" w="m" %}</li>
+<li><div><p><b>Type the name.</b> It is the only thing you have to fill in.</p><p><b>Pick Main, Side or Dessert.</b></p><p><b>Tap Save.</b> Done!</p></div>{% include fd.html p="new-named" a="A new meal called Grandma's Meatballs, ready to save" x="87" y="11.6" %}</li>
+</ol>
 
-<figure><img src="{{ '/assets/familydinnerplans/recipe.jpg' | relative_url }}" alt="A recipe: photo, servings, Start Cooking, ingredients" loading="lazy" style="max-width:280px;width:100%;border-radius:18px"></figure>
+## Fill in the rest, if you want
+<ol class="steps">
+<li><div><p><b>Set the time and how many it serves.</b> Tap − or +.</p></div></li>
+<li><div><p><b>Tap Add Ingredient.</b> Type how much, then the unit, then the food. Like <b>1</b>, <b>lb</b>, <b>ground beef</b>.</p><p>Tap it again for the next one.</p><p>For a half, type <b>1/2</b>. For one and a half, type <b>1 1/2</b>.</p></div>{% include fd.html p="new-lower" a="The lower part of the form: Add Ingredient and the cooking instructions box" x="50" y="67" w="w" %}</li>
+<li><div><p><b>Type the steps</b> in the box under Recipe &amp; Cooking Instructions.</p><p>Put each step on its own line. Cook mode shows them one at a time.</p></div></li>
+<li><div><p><b>Tap Save.</b> Nothing is kept until you do.</p></div></li>
+</ol>
 
-## Add a meal by hand
-
-- **Open the Meals tab.**
-- **Tap +, then New Meal.**
-- **Type the Meal name.** This is the only thing you must fill in.
-- **Pick Main, Side, or Dessert** under the name. Older meals are Mains.
-- **Photo:** **Take Photo** or **Choose Photo**. Optional.
-- **Time & Servings:** set the time in minutes and how many it serves.
-- **Ingredients:** fill in **Qty**, **Unit**, **Ingredient**. Tap **Add Ingredient** for more rows.
-- **Amounts like ½ or 1½:** type **1/2** or **1 1/2**. The app shows them as fractions. A range like **2-3** saves as **3**.
-- **Units show short:** tablespoon shows as **tbsp**, teaspoon **tsp**, pound **lb**, ounce **oz**. Same on the meal page, the edit form, scans and Groceries.
-- **Recipe & Cooking Instructions:** type the steps. Web links in it can be tapped.
-- **Tap Save.**
-
-## Edit or delete a meal
-
-- **Edit:** tap the meal, then tap **Edit**.
-- **Delete:** touch and hold the meal, then tap **Delete**.
-- **Deleting a meal** also removes it from any planned days, and their calendar events.
+## Delete a meal
+<ol class="steps">
+<li><div><p><b>On Meals, hold your finger on the meal.</b></p></div></li>
+<li><div><p><b>Tap Delete.</b></p><p>It also comes off any days you planned it.</p><p>If you share with family, it is deleted for everyone.</p></div>{% include fd.html p="meal-delete" a="Holding a meal shows a Delete button" x="67" y="61.6" w="m" %}</li>
+</ol>
 
 ## Find a meal
-
-- **Use Search meals** at the top of Meals.
-- **All, Mains, Sides, Dessert:** tap one to see just those.
-
-## Tiles on an iPad or an open iPhone Duo
-
-- **Meals shows photo tiles on every screen.** Tap one to open the recipe.
-- **Plan and Groceries show as tiles too** when the screen is wide.
-- **Close the Duo,** or use a regular iPhone, and those two are lists.
+- **Pull the Meals screen down a little** to see the search box. Type part of the name.
+- **Or tap Mains, Sides or Dessert** to see only those.

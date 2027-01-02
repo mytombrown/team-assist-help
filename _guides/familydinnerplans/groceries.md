@@ -2,48 +2,33 @@
 title: "How do I make a grocery list?"
 app: familydinnerplans
 category: how-to
-order: 9
-tags: "grocery, groceries, shopping, list, ingredients, store, check off, refresh, build list, siri, ask siri, voice, aisle, produce, dairy, type, add item, milk, paper towels"
-quick: "Plan meals for the week, then open Groceries and tap Build Grocery List. Tap an item to check it off."
+order: 8
+tags: "grocery, groceries, shopping, list, ingredients, store, check off, refresh, build list, aisle, produce, dairy, type, add item, milk, paper towels, delete"
+quick: "Plan your meals first. Then tap Groceries, and tap Build Grocery List."
 related:
   - plan-your-week
-  - add-meals
+  - share-with-family
 ---
 
-<figure><img src="{{ '/assets/familydinnerplans/groceries.jpg' | relative_url }}" alt="The Groceries tab: items by aisle" loading="lazy" style="max-width:280px;width:100%;border-radius:18px"></figure>
+<ol class="steps">
+<li><div><p><b>Plan some meals first.</b> The list comes from your plan. <a href="{{ '/familydinnerplans/plan-your-week/' | relative_url }}">See how</a>.</p></div></li>
+<li><div><p><b>Tap Groceries</b> at the bottom.</p></div></li>
+<li><div><p><b>Tap Build Grocery List.</b></p></div></li>
+<li><div><p><b>At the store, tap each thing</b> as you put it in the cart. Tap again to uncheck it.</p></div>{% include fd.html p="groceries" a="The grocery list, sorted by aisle" x="87.6" y="42.3" %}</li>
+</ol>
 
-## Build the list
+## Add milk, paper towels, anything
+<ol class="steps">
+<li><div><p><b>Type it in the box at the top.</b> Tap the red <b>+</b>.</p></div>{% include fd.html p="groceries-typing" a="Typing Paper towels into the grocery list" x="90" y="27.3" %}</li>
+</ol>
 
-- **Plan meals for the week first.**
-- **Open the Groceries tab.**
-- **Tap Build Grocery List.**
-- **Ingredients come from the week's planned meals.**
-- **The same ingredient in more than one meal** is combined into one line. "1 tbsp" and "1 tablespoon" now combine too.
+## Changed your plan?
+- **Tap the round arrow** at the top right. The list updates.
+- **What you checked stays checked.** What you typed stays too.
 
-## Add your own items
-
-- **Type in Add milk, paper towels…** and tap **+**.
-- **They stay** when you refresh the list from the plan.
-
-## Shop
-
-- **Grouped by store aisle:** Produce, Bakery, Meat & Seafood, Dairy & Eggs, Pantry, Frozen, Drinks, Household, Other.
-
-- **Tap an item** to check it off. Tap again to uncheck.
-- **The header** shows how many are left, or **All done!**
-
-## Ask Siri
-
-- **Needs iOS 27.3 or later** and Apple Intelligence on.
-- **Ask Siri** to add things to this week's list, or read what's still to buy.
-- **Things Siri adds** say "Added with Siri". Check them off like any other.
-
-## Change the week or update the list
-
-- **Arrows** at the top pick which week to shop for.
-- **Changed the plan?** Tap **Refresh from plan**.
-- **Items you already checked** stay checked after a refresh.
-
-## Shared lists
-
-- **If your family shares the plan,** everyone sees the same list. See [sharing with family]({{ '/familydinnerplans/share-with-family/' | relative_url }}).
+## Good to know
+- **It is sorted by aisle,** like the store.
+- **Same thing in two recipes?** It adds them together.
+- **Take something off:** swipe it left, then tap **Delete**.
+- **Shopping for next week?** Tap the arrows by the dates.
+- **Your family sees the same list.** One of you can shop while the other adds.

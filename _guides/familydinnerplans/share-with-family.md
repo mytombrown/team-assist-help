@@ -1,36 +1,48 @@
 ---
-title: "How do I share the plan with my family?"
+title: "How do I share with my family?"
 app: familydinnerplans
 category: how-to
-order: 10
-tags: "share, invite, family, partner, spouse, iCloud, join, sync, together, manage sharing, remove person"
-quick: "Go to Settings and tap Invite Family. Everyone you invite can see and edit meals, the weekly plan, and the grocery list."
+order: 9
+tags: "share, invite, family, partner, spouse, husband, wife, kids, iCloud, join, sync, together, manage sharing, remove person, leave"
+quick: "One person taps Settings, then Invite Family, and sends the invite. Everyone else opens it on their iPhone."
 related:
-  - getting-started
   - troubleshooting
+  - groceries
+  - settings
 ---
 
-## Invite your family
+<div class="must"><b>Only one person sends the invite.</b><p>Pick who. That person's meals, plan and list become the family's. Do this before everyone starts adding recipes.</p></div>
 
-- **Open Settings.**
-- **Under Family Sharing, tap Invite Family.**
-- **Send the invite** with the share screen that opens.
-- **They install Family Dinner Plans first,** then open the invite on their iPhone to join.
-- **Everyone signs in to their own iCloud** on their own phone.
+## The person who invites
+<ol class="steps">
+<li><div><p><b>Tap Settings.</b></p></div></li>
+<li><div><p><b>Tap Invite Family.</b></p></div>{% include fd.html p="settings-1" a="Settings with Invite Family" x="50" y="73" w="w" %}</li>
+<li><div><p><b>Pick how to send it.</b> Messages is easiest.</p></div></li>
+<li><div><p><b>Pick the person and send.</b></p></div></li>
+</ol>
 
-## What they can do
+## The person who joins
+<ol class="steps">
+<li><div><p><b>Get the app first.</b> <a href="{{ '/familydinnerplans/install/' | relative_url }}">See how</a>. Open it once.</p></div></li>
+<li><div><p><b>Open the invite</b> on your iPhone. Tap it.</p></div></li>
+<li><div><p><b>Tap Open</b> if it asks. The app opens.</p></div></li>
+<li><div><p><b>Wait a minute.</b> The family's meals show up.</p></div></li>
+</ol>
 
-- **See and edit** meals, the weekly plan, and the grocery list.
-- **Meal Slots** are the same for everyone.
-- **Calendar settings** are not shared. Each person picks their own calendar.
+## What everyone shares
+<div class="yn">
+<div class="y"><h3>Everyone sees and can change</h3><ul><li>Meals and recipes</li><li>The plan</li><li>The grocery list</li><li>Which meals you plan (Breakfast, Lunch, Dinner)</li></ul></div>
+<div class="n"><h3>Just yours</h3><ul><li>Your calendar choice and meal times</li><li>Your hearts in the Recipe Book</li><li>Recipes you added before you joined</li></ul></div>
+</div>
 
-## See who has joined
+## See who is in
+- **Settings, Family Sharing** lists everyone.
+- **Joined** means they are in. **Invited** means they have not opened the invite yet.
 
-- **Settings > Family Sharing** lists each person.
-- **Owner:** the person who shared.
-- **Joined:** accepted the invite.
-- **Invited:** has not accepted yet.
+## Add or remove someone
+- **Tap Manage Sharing** in Settings. Only the person who sent the invite can remove people.
 
-## Change who is in
-
-- **Tap Manage Sharing** to add or remove people, or stop sharing.
+## Not working?
+- **Everyone must be signed in to their own iCloud,** not the same one.
+- **Open the app on both phones** and wait a minute.
+- **Still no?** See [Something isn't working]({{ '/familydinnerplans/troubleshooting/' | relative_url }}).

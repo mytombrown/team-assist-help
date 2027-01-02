@@ -9,7 +9,8 @@
 <meta name="description" content="{% if page.quick %}{{ page.quick | strip_html | truncate: 155 }}{% else %}{{ site.description }}{% endif %}">
 <link rel="canonical" href="{{ page.url | absolute_url }}">
 <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
-<link rel="icon" href="{% if app %}{{ app.icon | relative_url }}{% else %}{{ '/assets/team-assist-icon.png' | relative_url }}{% endif %}">
+{% if app.css %}<link rel="stylesheet" href="{{ app.css | relative_url }}">
+{% endif %}<link rel="icon" href="{% if app %}{{ app.icon | relative_url }}{% else %}{{ '/assets/team-assist-icon.png' | relative_url }}{% endif %}">
 </head>
 <body data-baseurl="{{ site.baseurl }}">
 

@@ -1,27 +1,28 @@
 ---
-title: "How do I send someone a recipe?"
+title: "How do I send a recipe to a friend?"
 app: familydinnerplans
 category: how-to
-order: 7
-tags: "share, send, AirDrop, Messages, Mail, link, card, friend, HomeView, show on HomeView, transfer"
-quick: "Open the recipe and tap Share. They get a picture card and a link that works even without the app."
+order: 14
+tags: "share, send, AirDrop, Messages, text, Mail, link, card, friend, HomeView, transfer"
+quick: "Open the recipe and tap the Share button. They can read it even without the app."
 related:
+  - submit-a-recipe
   - share-with-family
-  - siri
 ---
 
-## Share a recipe
+<ol class="steps">
+<li><div><p><b>Open the recipe. Tap Share.</b> It is the box with an arrow.</p></div>{% include fd.html p="recipe" a="The Share button at the top of a recipe" x="75.5" y="9.8" %}</li>
+<li><div><p><b>Pick Messages, Mail or AirDrop.</b> Send it.</p></div></li>
+</ol>
 
-- **Open the recipe, tap Share** (the box with the arrow).
-- **Pick Messages, Mail, AirDrop** or anything else.
-- **They get a recipe card picture and one link.**
-- **Someone with Family Dinner Plans** taps the link. The recipe opens in their app, filled in. They tap **Save**.
-- **Someone without the app** taps the link and reads the recipe on a web page.
-- **The recipe's photo** shows on the card picture.
+## What they get
+- **A picture card and a link.**
+- **They have the app?** Tapping the link opens the recipe there. They tap **Save**.
+- **They don't?** The link opens a web page they can read.
 
-## Send a recipe to HomeView
+## Is this the Recipe Book?
+- **No.** This sends one recipe to one person you pick. [The Recipe Book]({{ '/familydinnerplans/submit-a-recipe/' | relative_url }}) is for everyone.
 
-- **Open the recipe, tap the HomeView button** (next to Share).
-- **Safari opens the recipe as a web page:** name, ingredients, times, steps.
-- **Top of the page: "Tap against your HomeView to transfer."** Do that to send it over.
-- **Or ask Siri** (iOS 27.3 or later): **"Show Beef Tacos on HomeView in Family Dinner Plans"**. The same page opens, no taps in the app. Then tap your phone against HomeView.
+## Show it on a HomeView
+- **Tap the small screen button** next to Share. The recipe opens in Safari.
+- **Tap your phone against your HomeView** to send it over.

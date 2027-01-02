@@ -1,35 +1,36 @@
 ---
-title: "How do I put the app at the front of the share menu?"
+title: "How do I put the app in the share menu?"
 app: familydinnerplans
 category: how-to
 order: 3
 tags: "share menu, share sheet, share settings, missing, not there, can't find, more, edit, favorites, Safari, front, first"
-quick: "In Safari tap the ••• button, then Share. Swipe the app icons all the way left, tap More, then Edit. Tap the green + by Family Dinner Plans and drag it up under AirDrop."
+quick: "In the share menu, swipe the apps all the way left, tap More, then Edit, then the green + by Family Dinner Plans."
 related:
   - save-from-web
   - troubleshooting
 ---
 
-## Move it to the front
+<p>Do this once. After that, saving a recipe takes two taps.</p>
+<ol class="steps">
+<li><div><p><b>Open any recipe in Safari.</b> Tap <b>•••</b>, then <b>Share</b>.</p></div></li>
+<li><div><p><b>Swipe the row of apps</b> all the way left. Tap <b>More</b>.</p></div></li>
+<li><div><p><b>Tap Edit.</b></p></div></li>
+<li><div><p><b>Tap the green +</b> by Family Dinner Plans.</p></div></li>
+<li><div><p><b>Hold the three lines</b> next to it. Drag it up, just under AirDrop.</p></div></li>
+<li><div><p><b>Tap the blue check mark.</b></p></div></li>
+</ol>
 
-- **Open any recipe in Safari.** Tap **•••** by the address, then **Share**.
-- **Swipe the row of app icons** all the way left. Tap **More**.
-- **Tap Edit.**
-- **Tap the green +** by **Family Dinner Plans**. It moves up to Favorites.
-- **Hold the three lines** on its right and drag it up, just under AirDrop. AirDrop always stays first.
-- **Tap the blue check mark.**
-- **In the app:** Settings, **Put the App in the Share Menu** shows these steps with pictures.
-
-<figure><img src="{{ '/assets/familydinnerplans/share-menu.jpg' | relative_url }}" alt="The steps in the app, with a small picture each" loading="lazy" style="max-width:280px;width:100%;border-radius:18px"></figure>
-
+## See these steps in the app
+<ol class="steps">
+<li><div><p><b>Tap Settings,</b> then <b>Put the App in the Share Menu</b>.</p></div>{% include fd.html p="settings-1" a="Settings with Put the App in the Share Menu" x="50" y="60.5" w="w" %}</li>
+<li><div><p><b>Follow the pictures.</b> Tap <b>Done</b> at the end.</p></div>{% include fd.html p="share-menu" a="The six steps with small pictures" %}</li>
+</ol>
 
 ## In Instagram, TikTok or YouTube
-
-- **Those apps show their own share screen first.** Look for **More** or **Share to** to get to the iPhone one.
-- **Can't find it?** Copy the post's link. In the app's **Meals** tab, tap **+**, **From a Web Link**, **Paste**.
+- **They show their own share screen first.** Look for **More** or **Share to**.
+- **Can't find it?** Copy the link and [paste it in the app]({{ '/familydinnerplans/save-from-web/' | relative_url }}).
 
 ## It's not in the list
-
-- **Open Family Dinner Plans once,** then try Share again.
-- **Still missing?** Restart the iPhone.
-- **It shows when you share a link or text,** not a photo. For a photo, see [scanning a recipe]({{ '/familydinnerplans/scan-a-recipe/' | relative_url }}).
+- **Open Family Dinner Plans once,** then try again.
+- **Still missing?** Turn the iPhone off and on.
+- **It shows for links, not photos.** For a photo, [scan it]({{ '/familydinnerplans/scan-a-recipe/' | relative_url }}).
