@@ -1,25 +1,21 @@
 ---
-title: "How do I make a PDF of my whole cookbook?"
+title: "How do I print or save my whole cookbook?"
 app: familydinnerplans
 category: how-to
-order: 9
-tags: "pdf, cookbook, export, print, book, save, backup, share, files, all recipes"
-quick: "Settings, Export My Cookbook, Make My Cookbook. Then print it, save it or send it."
+order: 15
+tags: "pdf, cookbook, export, print, book, save, backup, files, all recipes"
+quick: "Tap Settings, Export My Cookbook, then Make My Cookbook. Then print it, save it or send it."
 related:
   - share-a-recipe
-  - add-meals
+  - settings
 ---
 
-- **Open Settings,** then **Export My Cookbook.**
-- **Type a title** for the cover.
-- **Tap Make My Cookbook.** When it is ready, the share menu opens: print it, save it to Files or send it.
+<ol class="steps">
+<li><div><p><b>Tap Settings.</b> Scroll down. Tap <b>Export My Cookbook</b>.</p></div>{% include fd.html p="settings-2" a="Settings with Export My Cookbook" x="50" y="54" w="w" %}</li>
+<li><div><p><b>Type a title</b> for the cover. Tap <b>Make My Cookbook</b>.</p></div>{% include fd.html p="cookbook" a="The title, and Make My Cookbook" x="50" y="34" w="w" %}</li>
+<li><div><p><b>Pick what to do with it.</b> Tap <b>Print</b>, or <b>Save to Files</b>, or send it to someone.</p></div>{% include fd.html p="cookbook-share" a="The finished cookbook, ready to print or send" %}</li>
+</ol>
 
 ## What is in it
-
-- **A cover** with your title and up to four photos.
-- **A list of every recipe** by kind, with page numbers. Tap a name to go to its page.
-- **Each recipe:** photo, servings, time, ingredients and steps. A saved recipe keeps the link it came from.
-- **No photo?** It gets the same drawing as in the app.
-- **Letter or A4 paper,** by your iPhone's region.
-
-The book is made on your device. Nothing is sent anywhere unless you share it.
+- **A cover,** then a list of your recipes, then every recipe with its picture.
+- **It is made on your phone.** Nothing is sent anywhere unless you send it.

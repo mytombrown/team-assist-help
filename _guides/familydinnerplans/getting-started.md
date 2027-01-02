@@ -2,33 +2,43 @@
 title: "How do I get started?"
 app: familydinnerplans
 category: getting-started
-order: 1
-tags: "start, setup, first launch, welcome, tabs, breakfast, lunch, dinner, meal slots, new, begin"
-quick: "On first launch, pick which meals you plan (Breakfast, Lunch, Dinner) and tap Get Started. Then add meals in the Meals tab and plan your week in the Plan tab."
+order: 2
+tags: "start, setup, first launch, welcome, tabs, buttons, breakfast, lunch, dinner, meal slots, new, begin, icons, what do the buttons do"
+quick: "Pick which meals you plan, tap Get Started, add a few meals, then plan your week."
 related:
-  - save-from-web
+  - add-meals
   - plan-your-week
   - share-with-family
 ---
 
-Family Dinner Plans helps your family pick meals for the week, build a grocery list, and share it all.
+## The first time you open it
+<ol class="steps">
+<li><div><p><b>Pick the meals you plan.</b> Breakfast, Lunch, Dinner. Dinner is already on.</p><p>You can change this later in Settings.</p></div></li>
+<li><div><p><b>Tap Get Started.</b></p></div>{% include fd.html p="welcome" a="The welcome screen with Breakfast, Lunch and Dinner switches" x="50" y="88.4" w="w" %}</li>
+</ol>
 
-## First launch
+## The four buttons at the bottom
+- **Meals:** all your recipes. The Recipe Book is here too.
+- **Plan:** what you are eating this week.
+- **Groceries:** your shopping list.
+- **Settings:** family sharing, calendar, help and more.
 
-- **Welcome screen:** it asks which meals your family plans.
-- **Turn on what you plan:** **Breakfast**, **Lunch**, **Dinner**. Dinner is on to start.
-- **Tap Get Started.** You need at least one meal turned on.
-- **Change it later:** **Settings** > **Meal Slots**.
+## What the small buttons mean
+<table>
+<tr><td>+</td><td>Add something new.</td></tr>
+<tr><td>Square with corners (on Meals)</td><td>Scan a recipe from a photo.</td></tr>
+<tr><td>Box with an arrow pointing up</td><td>Share.</td></tr>
+<tr><td>Heart</td><td>Keep a Recipe Book recipe you like.</td></tr>
+<tr><td>Three dots •••</td><td>More choices.</td></tr>
+<tr><td>Four arrows on a photo</td><td>Move or zoom the photo.</td></tr>
+<tr><td>Sparkles (on Plan)</td><td>Suggest meals for empty days.</td></tr>
+<tr><td>Calendar with a + (on Plan)</td><td>Put the week on your calendar.</td></tr>
+<tr><td>Round arrow (on Groceries)</td><td>Update the list after the plan changes.</td></tr>
+<tr><td>Arrow pointing left</td><td>Go back.</td></tr>
+</table>
 
-## The four tabs
-
-- **Meals:** your family's meal list. Add, scan, search, edit.
-- **Plan:** the week, one card per day. Tap a slot to pick a meal.
-- **Groceries:** a shopping list built from the week's plan.
-- **Settings:** meal slots, **Family Sharing**, **Calendar**, and the app **Version**.
-
-## What to do next
-
-- **Add a few meals.** [Type one in]({{ '/familydinnerplans/add-meals/' | relative_url }}), [save one from the web]({{ '/familydinnerplans/save-from-web/' | relative_url }}), or [scan one]({{ '/familydinnerplans/scan-a-recipe/' | relative_url }}).
-- **Plan the week.** See [planning your week]({{ '/familydinnerplans/plan-your-week/' | relative_url }}).
-- **Invite your family.** See [sharing with family]({{ '/familydinnerplans/share-with-family/' | relative_url }}).
+## Do these next
+- **1.** [Add a meal]({{ '/familydinnerplans/add-meals/' | relative_url }}).
+- **2.** [Plan your week]({{ '/familydinnerplans/plan-your-week/' | relative_url }}).
+- **3.** [Make your grocery list]({{ '/familydinnerplans/groceries/' | relative_url }}).
+- **4.** [Invite your family]({{ '/familydinnerplans/share-with-family/' | relative_url }}).

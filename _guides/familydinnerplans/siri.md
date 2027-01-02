@@ -2,34 +2,42 @@
 title: "What can I ask Siri?"
 app: familydinnerplans
 category: how-to
-order: 11
-tags: "Siri, ask siri, Hey Siri, voice, Spotlight, Shortcuts, Apple Intelligence, what's for dinner, shopping list, open recipe, get recipe, read recipe, log"
-quick: "Ask what's for dinner, put a recipe on a day, add to the shopping list, or save a recipe. In the app, Settings > What Siri Can Do lists them all."
+order: 18
+tags: "Siri, Siri AI, ask siri, Hey Siri, voice, talk, Spotlight, Shortcuts, Apple Intelligence, what's for dinner, shopping list, read recipe, log"
+quick: "You must be using Siri AI. Then ask things like \"What's for dinner tonight?\""
 related:
+  - settings
   - plan-your-week
   - groceries
-  - troubleshooting
 ---
 
-## Things you can say
+<div class="must"><b>You must be using Siri AI.</b><p>That means iOS 27.3 or later, with Apple Intelligence turned on. Without it, these won't work. Everything else in the app still works.</p></div>
 
-- **What's planned:** "What's for dinner tonight?"
-- **Plan a recipe:** "Put Beef Tacos on Friday."
-- **Add to the list:** "Add milk and eggs to my shopping list."
-- **Read the list:** "What's on my shopping list?"
-- **Save a recipe:** with the recipe open in Safari, "Save this recipe to Family Dinner Plans."
-- **Find a recipe:** "Find a chicken recipe in Family Dinner Plans."
-- **These need iOS 27.3 or later** and Apple Intelligence on. Use your own recipes' names.
+## Check if you have it
+<ol class="steps">
+<li><div><p><b>Open the app. Tap Settings</b> and scroll down.</p></div></li>
+<li><div><p><b>Look for What Siri Can Do.</b> Not there? Your iPhone needs a newer iOS.</p></div>{% include fd.html p="settings-2" a="What Siri Can Do in Settings" x="50" y="66.6" w="w" %}</li>
+<li><div><p><b>Then open your iPhone's own Settings.</b> Make sure Apple Intelligence is on. Some older iPhones don't have it.</p></div></li>
+</ol>
 
-## Open a recipe with Siri or Spotlight
+## Things to say
+- **"What's for dinner tonight?"**
+- **"Put Beef Tacos on Friday."** Use the name of your own recipe.
+- **"Add milk and eggs to my shopping list."**
+- **"What's on my shopping list?"**
+- **"Save this recipe to Family Dinner Plans."** Say it with the recipe open in Safari.
+- **"Find a chicken recipe in Family Dinner Plans."**
+- **"Show Beef Tacos in Family Dinner Plans."** It opens the recipe.
+- **"Get the recipe for Beef Tacos in Family Dinner Plans."** Siri reads it to you.
+- **"Show Beef Tacos on HomeView in Family Dinner Plans."**
 
-- **Siri:** say **"Hey Siri, show Beef Tacos in Family Dinner Plans"** (use your recipe's name). The recipe's page opens.
-- **Not sure of the name?** Say **"Open a recipe in Family Dinner Plans"** and pick one from the list.
-- **Spotlight:** swipe down on the Home Screen, type the recipe's name (or a word in it), tap it.
-- **Search from Siri or Spotlight:** search for a recipe in Family Dinner Plans and Meals opens, filtered to what matches.
-- **Have Siri read it to you:** say **"Get the recipe for Beef Tacos in Family Dinner Plans"** or **"What's in Beef Tacos in Family Dinner Plans"**. Siri says the ingredients, then the steps.
-- **Shortcuts app:** **Open Recipe** and **Get Recipe** are there to use in your own shortcuts.
-- **New recipes** show up in Siri and Spotlight a few seconds after you save them.
-- **Save a recipe with Siri** (iOS 27.3 or later): give Siri a recipe web link or a photo of a recipe. It goes straight into Meals. From a web link, the page's link and food picture come too.
-- **Settings → Ask Siri → What Siri Can Do** lists what you can say, with examples (iOS 27.3 or later).
-- **Siri didn't do it?** Open **Settings → About → Siri log**. It lists each step Siri took. Tap Share to send it.
+## More in the app
+- **Tap Settings, then What Siri Can Do,** to see the whole list.
+
+## Siri didn't do it?
+- **Say "in Family Dinner Plans" at the end.**
+- **Use the recipe's exact name.**
+- **Just saved it?** Wait a few seconds and try again.
+
+## Find a recipe without Siri
+- **Swipe down on your Home Screen** and type the recipe's name.

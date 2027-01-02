@@ -1,35 +1,35 @@
 ---
-title: "How do I add or position a recipe's photo?"
+title: "How do I add, move or change a picture?"
 app: familydinnerplans
 category: how-to
-order: 5
-tags: "photo, picture, position, crop, zoom, pinch, drag, move, reset, remove photo"
-quick: "Open the recipe and tap the arrows on the photo. Drag to move it, pinch to zoom, then tap Done."
+order: 6
+tags: "photo, picture, position, crop, zoom, pinch, drag, move, reset, remove photo, drawing"
+quick: "Open the recipe, tap Edit, then Choose Photo. To move it, tap the four arrows on the picture."
 related:
+  - change-a-recipe
   - add-meals
-  - scan-a-recipe
 ---
 
-## Add or remove a photo
+## Add your own photo
+<ol class="steps">
+<li><div><p><b>Open the recipe. Tap Edit.</b></p></div></li>
+<li><div><p><b>Tap Take Photo or Choose Photo.</b></p></div>{% include fd.html p="edit" a="Edit Meal with Choose Photo and Choose a Drawing" x="50" y="41.6" w="w" %}</li>
+<li><div><p><b>Tap Save.</b></p></div></li>
+</ol>
 
-- **Open the meal, tap Edit.**
-- **Under Photo,** tap **Take Photo** or **Choose Photo**.
-- **Take it off:** tap **Remove Photo**.
-- **Tap Save.**
+## Move or zoom it
+<ol class="steps">
+<li><div><p><b>Open the recipe.</b> Tap the four arrows on the photo.</p></div></li>
+<li><div><p><b>Drag the photo</b> to move it. <b>Pinch</b> with two fingers to zoom.</p></div></li>
+<li><div><p><b>Tap Done.</b> Made a mess? Tap Reset.</p></div></li>
+</ol>
 
-## Position a recipe's photo
+## No photo? Pick a drawing
+<ol class="steps">
+<li><div><p><b>The app picks a drawing for you,</b> from the recipe's name.</p></div></li>
+<li><div><p><b>Want another one?</b> Tap Edit, then Choose a Drawing. Tap the one you like.</p></div>{% include fd.html p="drawings" a="The drawings to choose from" %}</li>
+<li><div><p><b>Tap Save.</b> Your own photo always wins over a drawing.</p></div></li>
+</ol>
 
-- **Open the recipe. Tap the arrows** in the corner of the photo.
-- **Drag the picture** until the food sits where you want it. **Pinch** to zoom.
-- **The small picture under it** shows how it looks in your lists.
-- **Tap Done.** The recipe, the Meals list, the week plan and shared cards all show that part.
-- **Reset** centers it again. **Cancel** changes nothing.
-- **Adding a photo?** Tap **Position Photo** under it in the form.
-- **Your picture is not cropped.** You can move it again any time.
-
-## No photo?
-
-- **The app shows a drawing** that fits the recipe's name: tacos for Beef Tacos, a pie for Apple Pie. The Home Screen widget shows it too.
-- **Add a photo any time.** Your photo always shows instead.
-- **The drawing is only shown.** It is never saved as your recipe's photo.
-- **Want a different drawing?** Tap **Edit**, then **Choose a Drawing.**
+## Take a photo off
+- **Tap Edit,** then **Remove Photo,** then **Save**.

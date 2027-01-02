@@ -1,7 +1,57 @@
 ---
-layout: app_home
+layout: default
 app: familydinnerplans
 app_home: true
 title: Help
 permalink: /familydinnerplans/
+groups:
+  - title: New here? Do these in order
+    pages: [install, getting-started, add-meals, plan-your-week, groceries, share-with-family]
+  - title: Save recipes
+    pages: [save-from-web, scan-a-recipe, share-menu, change-a-recipe, recipe-photos]
+  - title: The Recipe Book
+    pages: [recipe-book, make-it-your-own, submit-a-recipe]
+  - title: Cook and share
+    pages: [cook, share-a-recipe, export-cookbook]
+  - title: Settings, calendar and Siri
+    pages: [settings, calendar, siri]
+  - title: Something wrong?
+    pages: [troubleshooting]
 ---
+<div class="fdhero">
+  <div>
+    <h1>Family Dinner Plans Help</h1>
+    <p>Short steps with pictures. The blue ring shows you where to tap.</p>
+    <a class="go" href="{{ '/familydinnerplans/install/' | relative_url }}">Start here</a>
+  </div>
+  {% include fd.html p="plan" a="A week of dinners in the app" %}
+</div>
+<input id="find" type="search" placeholder="What do you need help with?" aria-label="Find a help page" autocomplete="off">
+<div id="groups">
+{% for g in page.groups %}
+<section class="fdgroup">
+  <h2>{{ g.title }}</h2>
+  <div class="fdtiles">
+  {% for slug in g.pages %}{% assign u = '/familydinnerplans/' | append: slug | append: '/' %}{% assign a = site.guides | where: "url", u | first %}
+    <a href="{{ a.url | relative_url }}" data-t="{{ a.title | escape }} {{ a.tags | escape }}"><b>{{ a.title }}</b><span>{{ a.quick }}</span></a>
+  {% endfor %}
+  </div>
+</section>
+{% endfor %}
+</div>
+<p id="none" hidden>Nothing matches. Try one word, like "grocery" or "share".</p>
+<script>
+{
+  const q = document.getElementById('find'), groups = [...document.querySelectorAll('.fdgroup')];
+  q.addEventListener('input', () => {
+    const words = q.value.toLowerCase().split(/\s+/).filter(Boolean);
+    let any = false;
+    for (const g of groups) {
+      let on = false;
+      for (const a of g.querySelectorAll('a')) { const hit = words.every(w => (a.dataset.t + ' ' + a.textContent).toLowerCase().includes(w)); a.hidden = !hit; a.style.display = hit ? '' : 'none'; on = on || hit; }
+      g.hidden = !on; any = any || on;
+    }
+    document.getElementById('none').hidden = any;
+  });
+}
+</script>

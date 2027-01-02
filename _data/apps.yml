@@ -98,6 +98,8 @@
   name: Family Dinner Plans
   icon: /assets/icons/familydinnerplans.png
   blurb: Plan the week's meals, build the grocery list, and share it with family.
+  about: https://mytombrown.com/family-dinner-plans/
+  css: /assets/familydinnerplans/fd.css
   privacy: https://legal.mytombrown.com/family-dinner-plans/privacy/
   soon: true
 - id: familychores

@@ -1,57 +1,58 @@
 ---
-title: "Something isn't working — what do I do?"
+title: "Something isn't working. What do I do?"
 app: familydinnerplans
 category: help
 order: 1
-tags: "help, problem, error, broken, not working, calendar, permission, camera, scan, sharing, iCloud, sync, support, contact"
-quick: "Most problems are a permission that is off or an iCloud issue. Check the fixes below, then email support if it still isn't working."
+tags: "help, problem, error, broken, not working, calendar, permission, camera, scan, sharing, iCloud, sync, support, contact, email, lost, missing, empty"
+quick: "Close the app and open it again. Check you have internet and are signed in to iCloud. Then look below."
 related:
-  - plan-your-week
-  - save-from-web
   - share-with-family
+  - save-from-web
+  - calendar
 ---
 
+## Try these three first
+<ol class="steps">
+<li><div><p><b>Close the app and open it again.</b></p></div></li>
+<li><div><p><b>Check your internet.</b> Can you open a web page?</p></div></li>
+<li><div><p><b>Check iCloud.</b> Open your iPhone's Settings. Your name should be at the top.</p></div></li>
+</ol>
+
+## My family can't see my changes
+- **Open the app on both phones.** Wait a minute.
+- **Check they joined.** Settings, Family Sharing. It should say **Joined**.
+- **Both of you need your own iCloud,** and internet.
+- **"Sharing Problem":** sign in to iCloud, then tap **Invite Family** again.
+
+## I can't send my recipe to the Recipe Book
+- **It came from a website, video, photo or friend.** Those can't be sent. [See why]({{ '/familydinnerplans/submit-a-recipe/' | relative_url }}).
+
+## The app isn't in the share menu
+- **[Put it there]({{ '/familydinnerplans/share-menu/' | relative_url }}).** You only do it once.
+
+## A web recipe won't save
+- **"That page doesn't look like a recipe":** open the recipe's own page, not a list of recipes.
+- **"That site wouldn't send the page":** take a screenshot of the recipe, then [scan it]({{ '/familydinnerplans/scan-a-recipe/' | relative_url }}).
+- **"The recipe isn't written in that post":** take a screenshot where the recipe shows. Tap **Scan a Screenshot**.
+
+## The scan is wrong or empty
+- **Take a new photo.** Straight on, good light.
+- **Fix it by hand** before you tap Save.
+- **Camera won't open:** iPhone **Settings**, **Apps**, **Family Dinner Plans**. Turn on Camera.
+
+## My grocery list is empty
+- **Plan meals first.** Then tap **Build Grocery List**.
+- **Check the week.** Tap the arrows by the dates.
+
 ## Calendar problems
+- **"Calendar access is off":** iPhone **Settings**, **Apps**, **Family Dinner Plans**. Allow Calendars.
+- **"Choose a calendar first":** in the app, tap **Settings**, then **Calendar**, and pick one.
+- **"Couldn't write to the calendar":** pick another calendar.
 
-- **"Calendar access is off":** open iPhone **Settings** > **Apps** > **Family Dinner Plans** and allow Calendars.
-- **"Choose a calendar first":** in the app, go to **Settings** > **Calendar** and pick one.
-- **"Couldn't write to the calendar":** pick a different calendar you can edit, then try **Add to Calendar** again.
+## No Suggest Meals button
+- **Your phone needs Apple Intelligence.** You can still plan by hand.
 
-## Saving from a web link
-
-- **Not in the share menu:** see [the share menu]({{ '/familydinnerplans/share-menu/' | relative_url }}).
-- **"That page doesn't look like a recipe":** open the recipe's own page, not a list of recipes. Or scan a photo of it.
-- **"That site wouldn't send the page":** save the page as a file in Safari, then tap **+** > **From a Web Page File**.
-- **"The recipe isn't written in that post":** take a screenshot where the recipe shows, then tap **Scan a Screenshot**.
-
-## Scanning problems
-
-- **"Couldn't read any text in that photo":** take a sharper photo, straight on, in good light.
-- **No Take Photo option:** this device has no camera. Use **Choose Photo**.
-- **Camera blocked:** iPhone **Settings** > **Apps** > **Family Dinner Plans**, allow Camera.
-- **Scan got something wrong:** fix it in the form before tapping **Save**.
-
-## Suggest Meals problems
-
-- **No Suggest Meals button:** it needs a device with Apple Intelligence.
-- **Button greyed out:** add meals first, and leave at least one empty slot this week.
-- **"No Suggestions":** add more meals to your list.
-
-## Sharing problems
-
-- **"Sharing Problem" or "iCloud couldn't save the share":** make sure you're signed in to iCloud, then try **Invite Family** again.
-- **Family can't see changes:** everyone needs to be signed in to iCloud and online. Open the app on both phones and give it a minute.
-
-## Grocery list is empty
-
-- **Plan meals for that week first,** then tap **Build Grocery List**.
-- **Check the week** with the arrows at the top.
-
-## Contact support
-
+## Ask a person
 - **Email [{{ site.support_email }}](mailto:{{ site.support_email }}).**
-- **Include** your app version (**Settings** > **About** > **Version**) and what you tapped.
-
-## Help in the app
-
-- **Settings, Help** opens these pages inside the app. It needs the internet.
+- **Tell us what you tapped** and what happened. A screenshot helps a lot.
+- **Tell us your version.** It is in **Settings**, under **About**.

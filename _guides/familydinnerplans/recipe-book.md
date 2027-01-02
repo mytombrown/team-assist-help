@@ -1,36 +1,37 @@
 ---
-title: "What is the Recipe Book, and how do I send in a recipe?"
+title: "What is the Recipe Book?"
 app: familydinnerplans
 category: how-to
-order: 8
-tags: "recipe book, community, submit, send in, share with everyone, heart, like, favorite, version, copy, credit, name, report, approve, waiting"
-quick: "Meals, Recipe Book. Tap a recipe to heart it, add it or make your own version. To send yours in, open it and tap Submit to Recipe Book."
+order: 10
+tags: "recipe book, community, everyone, heart, like, favorite, credit, name, report, search, add to my meals"
+quick: "Recipes from people who use the app. Tap Meals, then Recipe Book. Tap one, then Add to My Meals."
 related:
-  - add-meals
-  - recipe-photos
+  - make-it-your-own
+  - submit-a-recipe
 ---
 
-## Cook from the book
+<p>It is a cookbook everyone shares. Each recipe shows who it is from. We check every one before it goes in.</p>
 
-- **Open Meals,** then tap **Recipe Book** at the top.
-- **Every recipe says who it is by.** Search finds a dish or a name.
-- **The heart** keeps the ones you like. **Hearted** shows only those.
-- **Add to My Meals** puts it with your own. The name stays on it.
-- **Make My Own Version** gives you a copy to change. It says what it is based on.
+## Use a recipe from the book
+<ol class="steps">
+<li><div><p><b>Tap Meals.</b> Then tap <b>Recipe Book</b> at the top.</p></div>{% include fd.html p="book" a="The Recipe Book, next to My Meals" x="73" y="22" %}</li>
+<li><div><p><b>Tap a recipe</b> to read it.</p></div></li>
+<li><div><p><b>Tap Add to My Meals.</b> Now you can plan it and shop for it.</p></div>{% include fd.html p="book-recipe" a="A recipe in the book with Add to My Meals" x="50" y="61" w="w" %}</li>
+</ol>
 
-## Send in your own
+## Keep the ones you like
+<ol class="steps">
+<li><div><p><b>Tap the heart</b> at the top of a recipe.</p></div>{% include fd.html p="book-recipe" a="The heart at the top of the recipe" x="76.5" y="9.8" %}</li>
+<li><div><p><b>To see them again, tap Hearted.</b></p><p>Only you can see your hearts.</p></div>{% include fd.html p="book-hearted" a="Only the hearted recipes" x="28.5" y="34.5" %}</li>
+</ol>
 
-- **Open one of your recipes** and tap **Submit to Recipe Book.**
-- **Type the name to show on it,** like Anna or Grandma Jo.
-- **Tap Submit.** We read every recipe first, so it can take a little while to show up.
-- **Everyone who uses the app** can see the recipe, its photo and that name.
-- **Only your own recipes.** One saved from a website, a video or a photo has no Submit button.
+## Find one
+- **Pull down a little** to see the search box. Type a food or a person's name.
 
 ## Something wrong with a recipe?
-
-- **Open it, tap the ••• button,** then **Report This Recipe.** We look at it and take it out if it should not be there.
-- **Want yours taken out?** Email [support](https://legal.mytombrown.com/family-dinner-plans/support/) with its name.
+<ol class="steps">
+<li><div><p><b>Open it. Tap •••,</b> then <b>Report This Recipe</b>. We will look at it.</p></div>{% include fd.html p="book-more" a="The menu with Report This Recipe" x="63" y="10.7" w="m" %}</li>
+</ol>
 
 ## It won't open
-
-- **The book needs the internet,** and you need to be signed in to iCloud. Tap **Try Again.**
+- **You need the internet,** and you need to be signed in to iCloud. Then tap **Try Again**.
